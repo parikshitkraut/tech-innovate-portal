@@ -3,179 +3,213 @@ import { icons } from '../icons.js';
 
 export function renderHero() {
   return `
-    <section class="relative pt-36 pb-24 md:pt-44 md:pb-36 overflow-hidden" id="hero">
+    <section class="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden" id="hero">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
-        <!-- Apple-Style Dynamic Island Pill Announcement -->
-        <div class="flex justify-center mb-8 px-2">
-          <div class="dynamic-island cursor-pointer group" onclick="window.openEnquiryModal('General Admission / Technology Consultation')">
-            <span class="w-2.5 h-2.5 rounded-full bg-cyan-400 animate-ping shrink-0"></span>
-            <span class="text-[11px] sm:text-sm font-semibold text-white tracking-tight text-center">
-              Next-Gen IT & AI Education &bull; Guided by Dr. Pravin Kale & Dr. Sandeep Kale
-            </span>
-            <span class="text-cyan-400 group-hover:translate-x-1 transition-transform text-xs shrink-0">
-              ${icons.arrowRight}
-            </span>
+        <!-- Executive Badge Announcement -->
+        <div class="flex justify-center mb-6 px-2">
+          <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs sm:text-sm font-semibold tracking-tight shadow-lg shadow-amber-500/5 cursor-pointer hover:bg-amber-500/15 transition-all"
+               onclick="window.openEnquiryModal('Invite Us to Your Institution')">
+            <span class="w-2.5 h-2.5 rounded-full bg-amber-400 animate-ping shrink-0"></span>
+            <span>Bridging Academic Education & Industrial Expectations</span>
+            <span class="text-amber-400 text-xs hidden sm:inline">&bull; 26 Years of Industrial Experience</span>
+            <span class="text-amber-400 text-xs ml-1">${icons.arrowRight}</span>
           </div>
         </div>
 
-        <!-- Main Apple-Style Cinematic Headline -->
-        <div class="text-center max-w-4xl mx-auto space-y-6">
-          <h1 class="apple-display text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-black text-white tracking-tighter leading-[1.04]">
-            Build Your Future. <br />
-            <span class="iridescent-text">Learn. Innovate. Grow.</span>
+        <!-- Main Display Headline -->
+        <div class="text-center max-w-4xl mx-auto space-y-5">
+          <h1 class="apple-display text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-[1.08]">
+            Bridge The Academic Gap. <br />
+            <span class="gold-gradient-text">Build Industry-Ready Talent.</span>
           </h1>
 
-          <p class="text-lg sm:text-2xl text-slate-300 max-w-2xl mx-auto font-normal leading-relaxed tracking-tight">
+          <p class="text-base sm:text-xl text-slate-300 max-w-3xl mx-auto font-normal leading-relaxed tracking-tight">
             ${siteConfig.subtitle}
           </p>
 
-          <!-- Apple Action Buttons -->
-          <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
-            <a href="#courses" data-nav="courses" class="apple-btn-primary w-full sm:w-auto text-base">
-              <span>Explore The Lineup</span>
+          <!-- Core Call to Action Buttons -->
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 pt-4">
+            <button onclick="window.openEnquiryModal('Invite Us to Your Institution')" 
+                    class="apple-btn-gold w-full sm:w-auto text-sm sm:text-base py-3.5 px-7">
+              <span>Invite Us to Your Institution</span>
               ${icons.arrowRight}
-            </a>
-            <a href="#contact" data-nav="contact" class="apple-btn-secondary w-full sm:w-auto text-base">
-              <span>Connect With Us</span>
-              ${icons.externalLink}
+            </button>
+            <button onclick="window.openEnquiryModal('Book a Training Session')" 
+                    class="apple-btn-primary w-full sm:w-auto text-sm sm:text-base py-3.5 px-7">
+              <span>Book a Training Session</span>
+              ${icons.calendar || icons.zap}
+            </button>
+            <button onclick="window.openEnquiryModal('Contact for Campus Placement Training')" 
+                    class="apple-btn-secondary w-full sm:w-auto text-sm sm:text-base py-3.5 px-6">
+              <span>Campus Placement Training</span>
+              ${icons.graduationCap}
+            </button>
+          </div>
+
+          <!-- Secondary Quick Action Links -->
+          <div class="flex items-center justify-center gap-6 pt-2 text-xs font-medium text-slate-400">
+            <button onclick="window.openEnquiryModal('Enquire About Corporate Training')" class="hover:text-amber-300 transition-colors flex items-center gap-1.5 underline decoration-slate-600 underline-offset-4">
+              <span>Enquire About Corporate Training</span>
+              <span>&rarr;</span>
+            </button>
+            <span class="text-slate-600">&bull;</span>
+            <a href="#trainer" class="hover:text-amber-300 transition-colors flex items-center gap-1.5 underline decoration-slate-600 underline-offset-4">
+              <span>Meet Trainer Pravin (26 Yrs Exp)</span>
+              <span>&darr;</span>
             </a>
           </div>
 
-          <!-- Apple Spec Numbers Banner -->
-          <div class="pt-12 grid grid-cols-3 gap-6 max-w-2xl mx-auto border-t border-white/10">
-            <div>
-              <div class="spec-number text-3xl sm:text-4xl text-white">4x</div>
-              <div class="text-xs sm:text-sm text-slate-400 mt-1 font-medium tracking-tight">Deeper Practical Coding</div>
+          <!-- Key Institutional Impact Metrics -->
+          <div class="pt-10 grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 max-w-4xl mx-auto border-t border-white/10">
+            <div class="p-3 rounded-2xl bg-white/[0.02] border border-white/5">
+              <div class="spec-number text-2xl sm:text-4xl text-amber-300 font-bold">26 Yrs</div>
+              <div class="text-xs sm:text-sm text-slate-300 mt-1 font-semibold">Industrial Experience</div>
+              <div class="text-[11px] text-slate-400">Direct Senior Leadership</div>
             </div>
-            <div>
-              <div class="spec-number text-3xl sm:text-4xl iridescent-text">100%</div>
-              <div class="text-xs sm:text-sm text-slate-400 mt-1 font-medium tracking-tight">Hands-on Production Code</div>
+            <div class="p-3 rounded-2xl bg-white/[0.02] border border-white/5">
+              <div class="spec-number text-2xl sm:text-4xl text-white font-bold">5 Tracks</div>
+              <div class="text-xs sm:text-sm text-slate-300 mt-1 font-semibold">Training Programs</div>
+              <div class="text-[11px] text-slate-400">Soft Skills to Placement</div>
             </div>
-            <div>
-              <div class="spec-number text-3xl sm:text-4xl text-cyan-400">&lt; 18ms</div>
-              <div class="text-xs sm:text-sm text-slate-400 mt-1 font-medium tracking-tight">Neural Model Inference</div>
+            <div class="p-3 rounded-2xl bg-white/[0.02] border border-white/5">
+              <div class="spec-number text-2xl sm:text-4xl text-cyan-400 font-bold">5 Types</div>
+              <div class="text-xs sm:text-sm text-slate-300 mt-1 font-semibold">Target Institutions</div>
+              <div class="text-[11px] text-slate-400">Engg, MBA, Pharma & Biotech</div>
+            </div>
+            <div class="p-3 rounded-2xl bg-white/[0.02] border border-white/5">
+              <div class="spec-number text-2xl sm:text-4xl text-emerald-400 font-bold">100%</div>
+              <div class="text-xs sm:text-sm text-slate-300 mt-1 font-semibold">Industry Aligned</div>
+              <div class="text-[11px] text-slate-400">Placement Conversion Focus</div>
             </div>
           </div>
         </div>
 
-        <!-- Apple-Style "Pro Studio" Interactive Showcase Window -->
-        <div class="mt-16 max-w-5xl mx-auto relative">
+        <!-- Institutional Showcase Interactive Window -->
+        <div class="mt-14 max-w-5xl mx-auto relative">
           
           <!-- Outer Ambient Glow Aura -->
-          <div class="absolute -inset-4 bg-gradient-to-r from-blue-600/30 via-purple-600/25 to-cyan-400/30 rounded-[2.5rem] blur-3xl -z-10 opacity-70"></div>
+          <div class="absolute -inset-4 bg-gradient-to-r from-amber-500/20 via-blue-600/20 to-cyan-400/20 rounded-[2.5rem] blur-3xl -z-10 opacity-60"></div>
 
-          <!-- Studio Titanium Chassis -->
-          <div class="bento-card p-6 sm:p-10 border border-white/20 shadow-2xl relative overflow-hidden">
+          <!-- Studio Chassis Card -->
+          <div class="bento-card p-6 sm:p-8 md:p-10 border border-white/15 shadow-2xl relative overflow-hidden bg-[#0A0F24]/90">
             <div class="hologram-glare"></div>
-            <div class="hologram-scan"></div>
 
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
               
-              <!-- Left: Tech Ring Holographic Gyroscope Core -->
+              <!-- Left: Target Institutions Radar -->
               <div class="lg:col-span-5 flex flex-col items-center justify-center text-center">
-                <div class="tech-cube-wrapper scale-95 sm:scale-105 my-4">
-                  <div class="tech-ring-1"></div>
-                  <div class="tech-ring-2"></div>
+                <div class="tech-cube-wrapper scale-90 sm:scale-100 my-2">
+                  <div class="tech-ring-1" style="border-color: rgba(212, 175, 55, 0.4);"></div>
+                  <div class="tech-ring-2" style="border-color: rgba(56, 107, 255, 0.4);"></div>
                   
                   <!-- Central Glowing Core -->
-                  <div class="tech-core">
+                  <div class="tech-core bg-[#0E162F] border border-amber-400/40">
                     <div class="text-center p-3">
-                      <div class="text-cyan-400 mx-auto mb-1 flex justify-center">
-                        ${icons.cpu}
+                      <div class="text-amber-400 mx-auto mb-1 flex justify-center">
+                        ${icons.award}
                       </div>
-                      <div class="text-xs font-mono font-bold tracking-wider text-white">PRO / CORE</div>
-                      <div class="text-[9px] font-mono text-cyan-300">NEURAL ENGINE</div>
+                      <div class="text-xs font-mono font-bold tracking-wider text-white">INDUSTRY</div>
+                      <div class="text-[9px] font-mono text-amber-300 font-semibold">READINESS CORE</div>
                     </div>
                   </div>
 
-                  <!-- Floating Badges -->
-                  <div class="floating-badge badge-top-left">
-                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping"></span>
-                    <span class="text-white font-bold font-mono text-xs">GenAI / LLMs</span>
+                  <!-- Floating Badges representing the 5 key focus sectors -->
+                  <div class="floating-badge badge-top-left" style="border-color: rgba(56, 107, 255, 0.4);">
+                    <span class="w-2 h-2 rounded-full bg-blue-400 animate-pulse"></span>
+                    <span class="text-white font-bold font-mono text-xs">Engineering</span>
                   </div>
 
-                  <div class="floating-badge badge-top-right">
-                    <span class="text-cyan-400">${icons.atom}</span>
-                    <span class="text-white font-bold font-mono text-xs">React & Next</span>
+                  <div class="floating-badge badge-top-right" style="border-color: rgba(212, 175, 55, 0.4);">
+                    <span class="text-amber-400">${icons.trendingUp}</span>
+                    <span class="text-white font-bold font-mono text-xs">MBA & Mgmt</span>
                   </div>
 
-                  <div class="floating-badge badge-bottom-left">
-                    <span class="text-blue-400">${icons.server}</span>
-                    <span class="text-white font-bold font-mono text-xs">Full Stack</span>
+                  <div class="floating-badge badge-bottom-left" style="border-color: rgba(16, 185, 129, 0.4);">
+                    <span class="text-emerald-400">${icons.shield}</span>
+                    <span class="text-white font-bold font-mono text-xs">Pharmacy</span>
                   </div>
 
-                  <div class="floating-badge badge-bottom-right">
-                    <span class="text-purple-400">${icons.terminal}</span>
-                    <span class="text-white font-bold font-mono text-xs">Python & ML</span>
+                  <div class="floating-badge badge-bottom-right" style="border-color: rgba(168, 85, 247, 0.4);">
+                    <span class="text-purple-400">${icons.atom}</span>
+                    <span class="text-white font-bold font-mono text-xs">Biotech/Biochem</span>
                   </div>
                 </div>
 
-                <div class="mt-4 text-xs font-mono text-slate-400 flex items-center gap-2">
-                  <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
-                  <span>ACTIVE HARDWARE ACCELERATION</span>
+                <div class="mt-4 text-xs font-mono text-amber-300/90 flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
+                  <span>BRIDGING CAMPUS TO CORPORATE</span>
                 </div>
               </div>
 
-              <!-- Right: Interactive Live Execution Kernel -->
-              <div class="lg:col-span-7">
-                <div class="code-terminal scanline-container neon-glow-border rounded-2xl overflow-hidden shadow-2xl">
-                  
-                  <!-- Studio Header Bar -->
-                  <div class="terminal-header bg-[#0B0F1D]/95 px-4 py-3 flex items-center justify-between border-b border-white/10">
-                    <div class="flex items-center gap-2">
-                      <div class="terminal-dots">
-                        <span class="terminal-dot bg-rose-500/80"></span>
-                        <span class="terminal-dot bg-amber-500/80"></span>
-                        <span class="terminal-dot bg-emerald-500/80"></span>
-                      </div>
-                      <span class="text-xs font-mono text-slate-300 pl-2">aitech-kernel.sh</span>
-                    </div>
-                    <div class="text-[10px] font-mono text-cyan-400 flex items-center gap-1.5">
-                      <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-ping"></span>
-                      <span>STREAM: READY</span>
-                    </div>
-                  </div>
-
-                  <!-- Interactive Preset Buttons -->
-                  <div class="bg-[#080C1B] px-3 py-2 border-b border-white/10 flex items-center gap-2 overflow-x-auto">
-                    <span class="text-[10px] font-mono uppercase text-slate-500 shrink-0">EXECUTE:</span>
-                    <button data-preset="ai_inference" class="terminal-preset-btn px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-400 border border-cyan-500/40 text-xs font-mono font-medium hover:bg-cyan-500/30 transition-all shrink-0">
-                      1. AI Inference (LLM / RAG)
-                    </button>
-                    <button data-preset="neural_train" class="terminal-preset-btn px-3 py-1 rounded-full bg-white/5 text-slate-300 border border-white/10 text-xs font-mono font-medium hover:bg-white/10 hover:text-white transition-all shrink-0">
-                      2. Train Neural Net
-                    </button>
-                    <button data-preset="fullstack_pipeline" class="terminal-preset-btn px-3 py-1 rounded-full bg-white/5 text-slate-300 border border-white/10 text-xs font-mono font-medium hover:bg-white/10 hover:text-white transition-all shrink-0">
-                      3. Deploy Web Stack
-                    </button>
-                  </div>
-
-                  <!-- Active Command Display -->
-                  <div class="px-4 py-2 bg-[#060913] border-b border-white/5 font-mono text-xs text-white" id="terminalActiveCommand">
-                    <span class="text-cyan-400">$</span> python -m aitech.core --inference --model llm-v4-instruct
-                  </div>
-
-                  <!-- Output Console -->
-                  <div class="p-4 font-mono text-xs space-y-1.5 text-slate-300 bg-[#060913]/95 h-44 overflow-y-auto" id="terminalOutput">
-                    <!-- Streamed dynamically by terminal.js -->
-                  </div>
-
-                  <!-- Status Bar -->
-                  <div class="px-4 py-2 bg-[#080B18] border-t border-white/10 flex items-center justify-between text-[11px] font-mono text-slate-400">
-                    <span class="text-cyan-400 flex items-center gap-1.5">
-                      <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span> GPU TENSORS: OPTIMIZED
+              <!-- Right: Academic vs Industry Comparison Terminal -->
+              <div class="lg:col-span-7 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between pb-3 mb-4 border-b border-white/10 text-xs font-mono">
+                    <span class="text-amber-300 font-semibold flex items-center gap-1.5">
+                      <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+                      THE CORE CHALLENGE & OUR SOLUTION
                     </span>
-                    <span>CLICK PRESETS ABOVE TO RUN</span>
+                    <span class="text-slate-400 text-[11px]">Academic-Industry Bridge</span>
                   </div>
 
+                  <div class="space-y-3">
+                    <div class="p-3.5 rounded-xl bg-rose-500/10 border border-rose-500/20">
+                      <div class="text-xs font-bold font-mono text-rose-300 uppercase tracking-wider mb-1 flex items-center gap-1.5">
+                        <span class="w-1.5 h-1.5 rounded-full bg-rose-400"></span>
+                        Academic Challenge Today:
+                      </div>
+                      <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                        Curriculums emphasize theoretical syllabi, leaving students unfamiliar with actual workplace expectations, client handling, corporate interview etiquette, and corporate communication hierarchies.
+                      </p>
+                    </div>
+
+                    <div class="p-3.5 rounded-xl bg-emerald-500/10 border border-emerald-500/25">
+                      <div class="text-xs font-bold font-mono text-emerald-300 uppercase tracking-wider mb-1 flex items-center gap-1.5">
+                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                        AI Tech Industry Transformation:
+                      </div>
+                      <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                        Direct training by Trainer Pravin (26 years industrial experience), instilling modern workplace readiness, STAR-based interview performance, high-impact sales/marketing techniques, and professional behaviour.
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- Quick Institutional Highlights -->
+                  <div class="grid grid-cols-2 gap-2 mt-4 text-[11px] font-mono text-slate-300">
+                    <div class="flex items-center gap-1.5">
+                      <span class="text-amber-400">&check;</span>
+                      <span>Mock HR & Technical Panels</span>
+                    </div>
+                    <div class="flex items-center gap-1.5">
+                      <span class="text-amber-400">&check;</span>
+                      <span>Resume & CV Transformation</span>
+                    </div>
+                    <div class="flex items-center gap-1.5">
+                      <span class="text-amber-400">&check;</span>
+                      <span>Group Discussion Mastery</span>
+                    </div>
+                    <div class="flex items-center gap-1.5">
+                      <span class="text-amber-400">&check;</span>
+                      <span>Workplace Ethics & Etiquette</span>
+                    </div>
+                  </div>
                 </div>
+
+                <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
+                  <div class="text-xs text-slate-400">
+                    Interested in an on-campus seminar or workshop?
+                  </div>
+                  <button onclick="window.openEnquiryModal('Invite Us to Your Institution')" 
+                          class="apple-btn-gold text-xs py-2 px-4">
+                    <span>Invite Us &rarr;</span>
+                  </button>
+                </div>
+
               </div>
 
             </div>
-
           </div>
-
         </div>
 
       </div>

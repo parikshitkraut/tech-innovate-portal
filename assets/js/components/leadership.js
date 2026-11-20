@@ -2,155 +2,191 @@ import { siteConfig } from '../config.js';
 import { icons } from '../icons.js';
 
 export function renderLeadershipSection() {
+  const trainer = siteConfig.trainer;
+
   return `
-    <section class="py-24 relative z-10" id="leadership">
+    <section class="py-28 relative z-10 border-t border-white/[0.08] bg-[#0A0E23]/80" id="trainer">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
+        <!-- Header -->
         <div class="text-center max-w-3xl mx-auto mb-16">
-          <div class="badge-pill mb-4">
-            <span>Executive Leadership & Vision</span>
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-mono font-semibold tracking-wider uppercase mb-4">
+            <span>Senior Corporate Trainer & Industry Consultant</span>
           </div>
-          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight mb-4">
-            Guided by Visionary <br />
-            <span class="gradient-text">Founders & Innovators</span>
+          <h2 class="apple-display text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight mb-4">
+            Meet Trainer Pravin. <br />
+            <span class="gold-gradient-text">26 Years of Industrial Experience.</span>
           </h2>
-          <p class="text-slate-300 text-base sm:text-lg">
-            Dedicated to advancing practical IT education and intelligent digital solutions for the next generation of engineers and enterprises.
+          <p class="text-slate-300 text-base sm:text-lg font-normal tracking-tight">
+            An experienced industry professional with multidisciplinary academic qualifications and extensive industrial exposure across management, commercial strategy, technical systems, and life sciences.
           </p>
         </div>
 
-        <!-- Founder & Co-Founder Hologram Cyber Cards -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-5xl mx-auto">
-          ${siteConfig.founders.map(founder => `
-            <div class="glass-panel p-8 sm:p-10 flex flex-col justify-between group relative overflow-hidden border border-white/10 hover:border-cyan-500/50 tilt-card cyber-box scanline-container">
+        <!-- Master Profile Bento Showcase -->
+        <div class="max-w-5xl mx-auto bento-card p-6 sm:p-10 md:p-12 border border-white/15 bg-[#0C122B]/95 shadow-2xl rounded-3xl relative overflow-hidden">
+          <div class="hologram-glare"></div>
+
+          <!-- Ambient corner glow -->
+          <div class="absolute -top-20 -right-20 w-80 h-80 bg-amber-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+          <div class="relative z-10">
+            
+            <!-- Top Bar: Milestone Banner -->
+            <div class="flex flex-wrap items-center justify-between gap-4 pb-6 mb-8 border-b border-white/10 text-xs font-mono">
+              <div class="flex items-center gap-2 text-amber-300 font-bold tracking-wider uppercase">
+                <span class="w-2.5 h-2.5 rounded-full bg-amber-400 animate-pulse"></span>
+                <span>MAJOR STRENGTH: 26 YEARS INDUSTRIAL EXPERIENCE</span>
+              </div>
+              <div class="flex items-center gap-2 text-slate-400">
+                <span class="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-amber-300 font-semibold">
+                  Multidisciplinary Master Trainer
+                </span>
+              </div>
+            </div>
+
+            <!-- Profile Overview: Image / Avatar, Title, Narrative -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-10">
               
-              <!-- Holographic Glare Overlay that reacts to mouse -->
-              <div class="hologram-glare"></div>
-
-              <!-- Top Hologram Laser Scan Line -->
-              <div class="hologram-scan"></div>
-
-              <!-- Corner Ambient Light -->
-              <div class="absolute -top-12 -right-12 w-40 h-40 bg-blue-500/15 rounded-full blur-2xl group-hover:bg-cyan-400/25 transition-all"></div>
-
-              <div class="relative z-10">
+              <!-- Left Column: Trainer Visual & Contact Direct -->
+              <div class="lg:col-span-4 flex flex-col items-center sm:items-start text-center sm:text-left">
                 
-                <!-- Biometric Header Tag -->
-                <div class="flex items-center justify-between pb-4 mb-6 border-b border-white/10 text-[10px] font-mono">
-                  <span class="text-cyan-400 flex items-center gap-1.5 font-bold uppercase tracking-wider">
-                    <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse"></span>
-                    ${founder.role === 'Founder' ? 'FOUNDER EXEC ID: PK-001' : 'CO-FOUNDER EXEC ID: SK-002'}
-                  </span>
-                  <span class="text-slate-400 uppercase tracking-widest bg-white/[0.04] px-2 py-0.5 rounded border border-white/5">
-                    LEVEL-5 CLEARANCE
-                  </span>
+                <div class="w-36 h-36 sm:w-44 sm:h-44 rounded-3xl bg-gradient-to-tr from-amber-400 via-yellow-500 to-amber-600 p-[2px] shadow-2xl shadow-amber-500/20 mb-6 group-hover:scale-105 transition-transform">
+                  <div class="w-full h-full bg-[#0E162F] rounded-[22px] overflow-hidden flex flex-col items-center justify-center relative">
+                    <span class="text-5xl sm:text-6xl font-black font-heading text-white bg-gradient-to-r from-amber-300 to-yellow-400 bg-clip-text text-transparent">
+                      ${trainer.initials}
+                    </span>
+                    <span class="text-[10px] font-mono uppercase tracking-widest text-amber-300 mt-2 font-bold">
+                      TRAINER PRAVIN
+                    </span>
+                  </div>
                 </div>
 
-                <!-- Top Row: Photo Frame & Role Badge -->
-                <div class="flex items-center gap-6 mb-6">
-                  
-                  <!-- Photo Container / Hologram Frame -->
-                  <div class="relative shrink-0">
-                    <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl bg-gradient-to-tr from-blue-600 via-indigo-500 to-cyan-400 p-[2px] shadow-xl shadow-blue-500/25 group-hover:shadow-cyan-400/40 transition-all duration-300">
-                      <div class="w-full h-full bg-[#0E1428] rounded-[14px] overflow-hidden flex flex-col items-center justify-center relative">
-                        ${founder.image ? `
-                          <img src="${founder.image}" alt="${founder.name}" class="w-full h-full object-cover rounded-[14px]" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-                          <div class="hidden w-full h-full flex flex-col items-center justify-center">
-                            <span class="text-2xl sm:text-3xl font-extrabold font-heading text-white bg-gradient-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent">
-                              ${founder.initials}
-                            </span>
-                            <span class="text-[9px] font-mono uppercase tracking-wider text-slate-400 mt-1">
-                              [PHOTO SLOT]
-                            </span>
-                          </div>
-                        ` : `
-                          <span class="text-2xl sm:text-3xl font-extrabold font-heading text-white bg-gradient-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent">
-                            ${founder.initials}
-                          </span>
-                          <span class="text-[9px] font-mono uppercase tracking-wider text-slate-400 mt-1">
-                            [PHOTO SLOT]
-                          </span>
-                        `}
-                      </div>
-                    </div>
-                  </div>
-
-                  <!-- Name & Role -->
-                  <div>
-                    <span class="inline-block text-xs font-mono uppercase tracking-wider px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/30 text-cyan-400 font-semibold mb-2">
-                      ${founder.role}
-                    </span>
-                    <h3 class="text-2xl sm:text-3xl font-bold text-white tracking-tight group-hover:text-cyan-400 transition-colors">
-                      ${founder.name}
-                    </h3>
-                    <div class="text-xs sm:text-sm text-slate-400 font-medium mt-1">
-                      ${founder.tagline}
-                    </div>
-                  </div>
-
+                <h3 class="apple-display text-3xl font-extrabold text-white">
+                  ${trainer.name}
+                </h3>
+                <div class="text-sm text-amber-300 font-semibold mt-1">
+                  ${trainer.title}
+                </div>
+                <div class="text-xs text-slate-400 mt-1 font-mono">
+                  ${trainer.experienceYears}
                 </div>
 
-                <!-- Biography Placeholder -->
-                <div class="space-y-4 mb-6">
-                  <div class="text-xs font-mono uppercase tracking-wider text-slate-400 flex items-center justify-between">
-                    <span class="flex items-center gap-2">
-                      <span class="text-cyan-400 font-bold">&gt;&gt;</span>
-                      <span>Biography & Vision:</span>
-                    </span>
-                    <span class="text-[10px] text-cyan-400 bg-cyan-500/10 px-2 py-0.5 rounded border border-cyan-500/20 font-mono">Verified Profile</span>
-                  </div>
+                <!-- Direct Phone Button for Trainer Pravin -->
+                <div class="mt-6 w-full space-y-2">
+                  <a href="tel:${trainer.phone}" class="apple-btn-gold text-xs py-2.5 px-4 w-full justify-center">
+                    <span>Call Pravin: ${trainer.phone}</span>
+                  </a>
+                  <button onclick="window.openEnquiryModal('Invite Trainer Pravin to Campus')" 
+                          class="apple-btn-secondary text-xs py-2 px-4 w-full justify-center">
+                    <span>Invite to Your Institution</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Right Column: Professional Experience Narrative & Expertise -->
+              <div class="lg:col-span-8 space-y-6">
+                <div>
+                  <h4 class="text-xs font-mono uppercase tracking-wider text-amber-300 font-bold mb-2 flex items-center gap-1.5">
+                    <span>${icons.award}</span>
+                    <span>Professional Background & Industrial Profile:</span>
+                  </h4>
                   <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-                    ${founder.bio}
+                    ${trainer.summary}
                   </p>
                 </div>
 
-                <!-- Areas of Focus -->
-                <div class="mb-6">
-                  <div class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-3 flex items-center gap-1.5">
-                    <span class="text-purple-400">${icons.zap}</span>
-                    <span>Executive Focus Areas:</span>
-                  </div>
+                <!-- Core Expertise Areas -->
+                <div>
+                  <h4 class="text-xs font-mono uppercase tracking-wider text-slate-300 font-bold mb-3">
+                    Multidisciplinary Expertise Areas:
+                  </h4>
                   <div class="flex flex-wrap gap-2">
-                    ${founder.expertise.map(area => `
-                      <span class="text-xs font-mono px-3 py-1.5 rounded-lg bg-white/[0.04] border border-white/10 text-slate-300 group-hover:border-cyan-500/30 transition-colors">
-                        ${area}
+                    ${trainer.expertiseAreas.map(area => `
+                      <span class="px-3 py-1.5 rounded-xl bg-white/[0.04] border border-white/10 text-xs text-slate-200 font-medium hover:border-amber-400/40 hover:text-amber-300 transition-colors">
+                        &bull; ${area}
                       </span>
                     `).join('')}
                   </div>
                 </div>
 
-                <!-- Direct Phone Contact Badge -->
-                <div class="mb-6 p-3.5 rounded-2xl bg-white/[0.03] border border-white/10 flex items-center justify-between text-xs">
-                  <span class="text-slate-400 font-mono text-[11px] flex items-center gap-1.5">
-                    <span class="text-cyan-400">${icons.phone}</span>
-                    <span>Direct Helpline:</span>
-                  </span>
-                  <a href="tel:${founder.phone.replace(/[^0-9]/g, '')}" class="text-cyan-400 hover:text-cyan-300 font-mono font-bold tracking-wider hover:underline">
-                    ${founder.phone}
-                  </a>
+                <!-- Academic Credibility for Colleges Note -->
+                <div class="p-4 rounded-xl bg-amber-500/10 border border-amber-500/25">
+                  <p class="text-xs text-amber-200/90 leading-relaxed font-sans">
+                    <strong class="font-bold text-amber-300">Why Institutions Rely on Trainer Pravin:</strong> 
+                    Having worked extensively across industrial administration and technical domains for over 26 years, he bridges the exact skill deficiencies observed when fresh graduates join corporate, engineering, pharma, and business enterprises.
+                  </p>
                 </div>
-
-              </div>
-
-              <!-- Footer with Direct Action -->
-              <div class="pt-6 border-t border-white/10 flex items-center justify-between text-xs text-slate-400 relative z-10">
-                <span class="font-mono text-[11px] text-emerald-400 flex items-center gap-1">
-                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Active Mentorship
-                </span>
-                <button onclick="window.openEnquiryModal('Leadership Advisory: ${founder.name}')" 
-                        class="text-cyan-400 hover:text-cyan-300 font-semibold font-mono flex items-center gap-1 transition-colors">
-                  <span>Connect With ${founder.name}</span>
-                  ${icons.arrowRight}
-                </button>
               </div>
 
             </div>
-          `).join('')}
-        </div>
 
-        <!-- Note to User -->
-        <div class="mt-12 text-center text-xs text-slate-500 font-mono max-w-xl mx-auto">
-          * Note: Founder biographies and photo paths are centrally configured in <code class="text-cyan-400">assets/js/config.js</code> for seamless verification and updates.
+            <!-- Academic Qualifications Matrix (EXACT 5 DEGREES PROVIDED) -->
+            <div class="border-t border-white/10 pt-8">
+              <div class="flex items-center justify-between mb-6">
+                <div>
+                  <span class="text-xs font-mono uppercase tracking-wider text-amber-300 font-bold block">
+                    VERIFIED ACADEMIC CREDENTIALS
+                  </span>
+                  <h4 class="text-xl sm:text-2xl font-bold text-white tracking-tight mt-0.5">
+                    Multidisciplinary Academic Qualifications
+                  </h4>
+                </div>
+                <span class="hidden sm:inline-block text-xs font-mono text-slate-400 bg-white/5 px-3 py-1 rounded-full border border-white/10">
+                  5 Advanced Degrees & Technical Diplomas
+                </span>
+              </div>
+
+              <!-- Degrees Grid -->
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                ${trainer.academicQualifications.map((qual, idx) => `
+                  <div class="p-5 rounded-2xl bg-white/[0.03] border border-white/10 hover:border-amber-400/40 transition-all flex flex-col justify-between">
+                    <div>
+                      <div class="flex items-center justify-between mb-3">
+                        <span class="text-[10px] font-mono uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 font-bold">
+                          ${qual.badge}
+                        </span>
+                        <span class="text-xs font-mono text-slate-500">#0${idx + 1}</span>
+                      </div>
+                      <h5 class="text-base font-bold text-white mb-1.5 leading-snug">
+                        ${qual.degree}
+                      </h5>
+                      <p class="text-xs text-slate-300 leading-relaxed">
+                        ${qual.field}
+                      </p>
+                    </div>
+                    <div class="pt-3 mt-3 border-t border-white/5 flex items-center justify-between text-[11px] font-mono text-amber-400">
+                      <span>VERIFIED QUALIFICATION</span>
+                      <span>&check;</span>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+
+            <!-- Institutional Coordination Liaison Note -->
+            <div class="mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center font-bold text-white text-xs">
+                  SK
+                </div>
+                <div>
+                  <span class="text-white font-semibold">Institutional Admissions & Coordination: </span>
+                  <span>Dr. Sandeep Kale</span> &bull; 
+                  <a href="tel:${siteConfig.contact.phoneSandeep}" class="text-amber-300 hover:underline font-mono">
+                    ${siteConfig.contact.phoneSandeep}
+                  </a>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <button onclick="window.openEnquiryModal('Invite Us to Your Institution')" 
+                        class="apple-btn-gold text-xs py-2 px-4 whitespace-nowrap">
+                  <span>Enquire For College Placement Training &rarr;</span>
+                </button>
+              </div>
+            </div>
+
+          </div>
         </div>
 
       </div>

@@ -1,7 +1,7 @@
 /**
  * ===================================================================
- * CORE APPLICATION CONTROLLER (CYBERNETIC EDITION)
- * Routing, 3D Tilt Physics, Neural Canvas, Terminal Engine, SFX Audio
+ * CORE APPLICATION CONTROLLER - CORPORATE & INSTITUTIONAL TRAINING
+ * Routing, 3D Tilt Physics, Neural Canvas, Audio FX & Forms
  * ===================================================================
  */
 
@@ -9,19 +9,19 @@ import { siteConfig } from './config.js';
 import { sound } from './audio.js';
 import { NeuralCanvas } from './canvas.js';
 import { init3DTilt } from './tilt.js';
-import { initInteractiveTerminal } from './terminal.js';
 
 import { renderNavbar } from './components/navbar.js';
 import { renderHero } from './components/hero.js';
 import { renderTrustSection, renderWhyChooseUs } from './components/trustWhy.js';
 import { renderCoursesSection } from './components/courses.js';
-import { renderTechStack, renderServicesSection } from './components/servicesTech.js';
+import { renderInstitutionsSection } from './components/institutions.js';
+import { renderIndustryReadinessSection } from './components/industryReadiness.js';
 import { renderLeadershipSection } from './components/leadership.js';
 import { renderCTA, renderFooter } from './components/ctaFooter.js';
 import { renderEnquiryModal } from './components/modal.js';
+
 import { renderAboutPage } from './pages/aboutPage.js';
 import { renderCoursesPage } from './pages/coursesPage.js';
-import { renderServicesPage } from './pages/servicesPage.js';
 import { renderContactPage } from './pages/contactPage.js';
 
 class App {
@@ -50,26 +50,43 @@ class App {
 
   handleRoute() {
     const rawHash = window.location.hash.replace('#', '').trim();
-    const validPages = ['home', 'about', 'courses', 'services', 'leadership', 'contact'];
     
-    this.currentPage = validPages.includes(rawHash) ? rawHash : 'home';
+    // Map aliases
+    const routeMap = {
+      '': 'home',
+      'home': 'home',
+      'hero': 'home',
+      'about': 'about',
+      'trainer': 'trainer',
+      'leadership': 'trainer',
+      'programs': 'programs',
+      'courses': 'programs',
+      'institutions': 'institutions',
+      'readiness': 'readiness',
+      'industry-readiness': 'readiness',
+      'why-choose-us': 'why-choose-us',
+      'why': 'why-choose-us',
+      'contact': 'contact'
+    };
 
-    // Update document title for SEO & clarity
+    const targetRoute = routeMap[rawHash] || 'home';
+    this.currentPage = targetRoute;
+
+    // Update document title
     const pageTitles = {
-      home: `${siteConfig.companyName} | IT Services & Technology Training`,
-      about: `About Us | ${siteConfig.companyName} - Founded by Dr. Pravin Kale & Dr. Sandeep Kale`,
-      courses: `Courses & Training Programs | ${siteConfig.companyName}`,
-      services: `IT & AI Solutions | ${siteConfig.companyName}`,
-      leadership: `Leadership & Founders | ${siteConfig.companyName}`,
-      contact: `Contact & Admissions | ${siteConfig.companyName}`
+      home: `${siteConfig.companyName} | Professional Training, Corporate Development & Industry Readiness`,
+      about: `About Us | Bridging Academic Education & Industry - ${siteConfig.companyName}`,
+      trainer: `About Trainer Pravin | 26 Years Industrial Experience - ${siteConfig.companyName}`,
+      programs: `Training Programs Offered | Soft Skills, Sales, Marketing, Placements - ${siteConfig.companyName}`,
+      institutions: `Institutions We Serve | Engineering, MBA, Pharmacy, Biotech - ${siteConfig.companyName}`,
+      readiness: `Industry Readiness Training | ${siteConfig.companyName}`,
+      'why-choose-us': `Why Choose Our Training? | 26 Years Proven Depth - ${siteConfig.companyName}`,
+      contact: `Institutional Booking & Contact Desk | ${siteConfig.companyName}`
     };
     document.title = pageTitles[this.currentPage] || siteConfig.companyName;
 
     // Render the view
-    this.render();
-
-    // Scroll to top smoothly
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    this.render(rawHash);
 
     // Close mobile drawer if open
     const drawer = document.getElementById('mobileMenuDrawer');
@@ -78,7 +95,7 @@ class App {
     }
   }
 
-  render() {
+  render(rawHash = '') {
     const root = document.getElementById('app');
     if (!root) return;
 
@@ -88,32 +105,57 @@ class App {
       case 'about':
         pageContent = renderAboutPage();
         break;
-      case 'courses':
-        pageContent = renderCoursesPage();
-        break;
-      case 'services':
-        pageContent = renderServicesPage();
-        break;
-      case 'leadership':
+
+      case 'trainer':
         pageContent = `
           <div class="pt-28 pb-12">
             ${renderLeadershipSection()}
           </div>
         `;
         break;
+
+      case 'programs':
+        pageContent = renderCoursesPage();
+        break;
+
+      case 'institutions':
+        pageContent = `
+          <div class="pt-28 pb-12">
+            ${renderInstitutionsSection()}
+          </div>
+        `;
+        break;
+
+      case 'readiness':
+        pageContent = `
+          <div class="pt-28 pb-12">
+            ${renderIndustryReadinessSection()}
+          </div>
+        `;
+        break;
+
+      case 'why-choose-us':
+        pageContent = `
+          <div class="pt-28 pb-12">
+            ${renderWhyChooseUs()}
+          </div>
+        `;
+        break;
+
       case 'contact':
         pageContent = renderContactPage();
         break;
+
       case 'home':
       default:
         pageContent = `
           ${renderHero()}
           ${renderTrustSection()}
-          ${renderCoursesSection(false)}
-          ${renderWhyChooseUs()}
-          ${renderTechStack()}
-          ${renderServicesSection(false)}
           ${renderLeadershipSection()}
+          ${renderCoursesSection(false)}
+          ${renderInstitutionsSection()}
+          ${renderIndustryReadinessSection()}
+          ${renderWhyChooseUs()}
           ${renderCTA()}
         `;
         break;
@@ -129,25 +171,34 @@ class App {
       <div id="toastNotification" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none"></div>
     `;
 
-    // Initialize interactive cyber features
+    // Handle scroll position or section target
+    if (this.currentPage === 'home' && rawHash && rawHash !== 'home') {
+      const targetElem = document.getElementById(rawHash);
+      if (targetElem) {
+        setTimeout(() => {
+          targetElem.scrollIntoView({ behavior: 'smooth' });
+        }, 80);
+      } else {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    } else {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Initialize interactive features
     this.initCourseFilters();
     this.initMobileMenu();
     this.initNavbarScrollEffect();
 
-    // Initialize 3D tilt physics and holographic glare
+    // Initialize 3D tilt physics
     init3DTilt();
 
-    // Initialize live interactive terminal on home
-    if (this.currentPage === 'home') {
-      initInteractiveTerminal();
-    }
-
-    // Attach cyber audio feedback to all buttons and anchors
+    // Attach audio feedback
     this.attachAudioTriggers();
   }
 
   attachAudioTriggers() {
-    const interactiveElements = document.querySelectorAll('button, a, .glass-panel');
+    const interactiveElements = document.querySelectorAll('button, a, .bento-card');
     interactiveElements.forEach(el => {
       el.addEventListener('mouseenter', () => sound.playHover());
       el.addEventListener('click', () => sound.playClick());
@@ -160,9 +211,9 @@ class App {
 
     window.addEventListener('scroll', () => {
       if (window.scrollY > 40) {
-        navbar.classList.add('shadow-2xl', 'shadow-black/70', 'bg-[#080B18]/95');
+        navbar.classList.add('shadow-2xl', 'shadow-black/70', 'bg-[#080B18]/98');
       } else {
-        navbar.classList.remove('shadow-2xl', 'shadow-black/70', 'bg-[#080B18]/95');
+        navbar.classList.remove('shadow-2xl', 'shadow-black/70', 'bg-[#080B18]/98');
       }
     });
   }
@@ -186,9 +237,9 @@ class App {
       btn.addEventListener('click', () => {
         sound.playClick();
         filterBtns.forEach(b => {
-          b.className = 'course-filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-300 bg-white/[0.06] text-slate-300 border border-white/10 hover:bg-white/15 hover:text-white';
+          b.className = 'course-filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all duration-300 bg-white/[0.06] text-slate-300 border border-white/10 hover:bg-white/15 hover:text-white';
         });
-        btn.className = 'course-filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-300 bg-white text-black shadow-lg shadow-white/20';
+        btn.className = 'course-filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all duration-300 bg-amber-400 text-black shadow-lg shadow-amber-400/20';
 
         const filter = btn.getAttribute('data-filter');
         cards.forEach(card => {
@@ -214,7 +265,7 @@ class App {
         if (active) eq.classList.add('eq-active');
         else eq.classList.remove('eq-active');
       }
-      this.showToast(active ? 'Cyber SFX Synthesizer Activated 🔊' : 'Cyber SFX Synthesizer Muted 🔇');
+      this.showToast(active ? 'Audio Sound FX Activated 🔊' : 'Audio Sound FX Muted 🔇');
     };
 
     // Modal Open Helper
@@ -240,7 +291,7 @@ class App {
             }
           }
           if (!found) {
-            select.value = "General Admission / Technology Consultation";
+            select.selectedIndex = 0;
           }
         }
       }
@@ -262,113 +313,55 @@ class App {
       const form = e.target;
       const formData = new FormData(form);
       const data = {
-        name: formData.get('name'),
-        email: formData.get('email'),
-        phone: formData.get('phone'),
-        program: formData.get('program'),
+        name: formData.get('name') || '',
+        designation: formData.get('designation') || '',
+        institution: formData.get('institution') || '',
+        email: formData.get('email') || '',
+        phone: formData.get('phone') || '',
+        institutionType: formData.get('institutionType') || '',
+        program: formData.get('program') || '',
+        batchSize: formData.get('batchSize') || '',
+        preferredTimeline: formData.get('preferredTimeline') || '',
         message: formData.get('message') || ''
       };
 
-      const whatsappText = `*New Admission / Service Enquiry*\n` +
-        `*Name:* ${data.name}\n` +
+      const whatsappText = `*Institutional Training Enquiry*\n` +
+        `*Name:* ${data.name} (${data.designation})\n` +
+        `*Institution:* ${data.institution}\n` +
+        `*Category:* ${data.institutionType}\n` +
         `*Email:* ${data.email}\n` +
         `*Phone:* ${data.phone}\n` +
-        `*Program/Service:* ${data.program}\n` +
+        `*Program:* ${data.program}\n` +
+        `*Batch Size:* ${data.batchSize}\n` +
+        (data.preferredTimeline ? `*Timeline:* ${data.preferredTimeline}\n` : '') +
         (data.message ? `*Notes:* ${data.message}` : '');
 
-      const waCleanNumber = siteConfig.contact.whatsapp.replace(/[^0-9]/g, '');
+      const waCleanNumber = siteConfig.contact.whatsappPravin.replace(/[^0-9]/g, '');
       const waLink = `https://wa.me/${waCleanNumber}?text=${encodeURIComponent(whatsappText)}`;
 
       const formEl = document.getElementById('modalEnquiryForm');
       const successView = document.getElementById('modalSuccessView');
-      const waButton = document.getElementById('modalWhatsAppLink');
-      const successMsg = document.getElementById('modalSuccessMessage');
 
       if (formEl && successView) {
         formEl.classList.add('hidden');
         successView.classList.remove('hidden');
-        if (waButton) waButton.href = waLink;
-        if (successMsg) {
-          successMsg.innerText = `Thank you, ${data.name}. Your enquiry for "${data.program}" has been validated. You can chat immediately on WhatsApp or await our response.`;
-        }
       }
 
       form.reset();
-      this.showToast(`Enquiry for "${data.program}" validated & formatted!`);
+      this.showToast(`Training request for "${data.institution}" logged successfully!`);
     };
 
-    // Contact Page Form Submit Handler
-    window.handleContactFormSubmit = (e) => {
+    // Page Form Submit Handler
+    window.handlePageContactSubmit = (e) => {
       e.preventDefault();
       sound.playSuccess();
       const form = e.target;
-      const formData = new FormData(form);
-      const data = {
-        name: formData.get('name'),
-        email: formData.get('email'),
-        phone: formData.get('phone'),
-        subject: formData.get('subject'),
-        message: formData.get('message')
-      };
-
-      const whatsappText = `*Website Contact Inquiry*\n` +
-        `*From:* ${data.name}\n` +
-        `*Phone:* ${data.phone}\n` +
-        `*Email:* ${data.email}\n` +
-        `*Subject:* ${data.subject}\n` +
-        `*Message:* ${data.message}`;
-
-      const waCleanNumber = siteConfig.contact.whatsapp.replace(/[^0-9]/g, '');
-      const waLink = `https://wa.me/${waCleanNumber}?text=${encodeURIComponent(whatsappText)}`;
-
-      const mailtoLink = `mailto:${siteConfig.contact.email}?subject=${encodeURIComponent(data.subject + ' - Inquiry from ' + data.name)}&body=${encodeURIComponent('From: ' + data.name + '\nPhone: ' + data.phone + '\nEmail: ' + data.email + '\n\nMessage:\n' + data.message)}`;
-
-      const formEl = document.getElementById('contactPageForm');
-      const successEl = document.getElementById('contactSuccessState');
-      const waDispatch = document.getElementById('contactWhatsAppDispatch');
-      const mailDispatch = document.getElementById('contactEmailDispatch');
-      const summaryEl = document.getElementById('contactSuccessSummary');
-
-      if (formEl && successEl) {
-        formEl.classList.add('hidden');
-        successEl.classList.remove('hidden');
-        if (waDispatch) waDispatch.href = waLink;
-        if (mailDispatch) mailDispatch.href = mailtoLink;
-        if (summaryEl) {
-          summaryEl.innerText = `Inquiry from ${data.name} for "${data.subject}" formatted successfully. Direct transmission options ready below.`;
-        }
+      const successMsg = document.getElementById('pageFormSuccess');
+      if (successMsg) {
+        successMsg.classList.remove('hidden');
       }
-
       form.reset();
-      this.showToast('Contact message validated & formatted!');
-    };
-
-    // Reset contact form handler
-    window.resetContactForm = () => {
-      sound.playClick();
-      const formEl = document.getElementById('contactPageForm');
-      const successEl = document.getElementById('contactSuccessState');
-      if (formEl && successEl) {
-        formEl.classList.remove('hidden');
-        successEl.classList.add('hidden');
-      }
-    };
-
-    // FAQ Accordion Toggle
-    window.toggleFaq = (idx) => {
-      sound.playClick();
-      const answer = document.getElementById(`faqAnswer-${idx}`);
-      const icon = document.getElementById(`faqIcon-${idx}`);
-      if (answer && icon) {
-        const isHidden = answer.classList.contains('hidden');
-        if (isHidden) {
-          answer.classList.remove('hidden');
-          icon.style.transform = 'rotate(90deg)';
-        } else {
-          answer.classList.add('hidden');
-          icon.style.transform = 'rotate(0deg)';
-        }
-      }
+      this.showToast('Institutional training request received!');
     };
   }
 
@@ -377,8 +370,8 @@ class App {
     if (!toast) return;
 
     toast.innerHTML = `
-      <div class="px-5 py-3 rounded-xl bg-[#0F172A] border border-cyan-500/40 text-white shadow-2xl flex items-center gap-3">
-        <span class="w-2.5 h-2.5 rounded-full bg-cyan-400 animate-ping"></span>
+      <div class="px-5 py-3 rounded-xl bg-[#0F172A] border border-amber-500/40 text-white shadow-2xl flex items-center gap-3">
+        <span class="w-2.5 h-2.5 rounded-full bg-amber-400 animate-ping"></span>
         <span class="text-sm font-medium font-mono">${message}</span>
       </div>
     `;

@@ -15,6 +15,10 @@
   --electric-blue: #386BFF;
   --neon-purple: #8B5CF6;
   --neon-cyan: #00D4FF;
+  --gold-primary: #D4AF37;
+  --gold-light: #F6E05E;
+  --gold-dark: #B7791F;
+  --gold-glow: rgba(212, 175, 55, 0.35);
   --text-main: #FFFFFF;
   --text-muted: #94A3B8;
   --text-dim: #64748B;
@@ -773,6 +777,56 @@ code, pre, .font-mono {
   .bento-card {
     padding: 2rem;
   }
+}
+
+/* ===================================================================
+   CORPORATE GOLD ACCENTS & EXECUTIVE STYLING
+   =================================================================== */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #FFF8DB 0%, #D4AF37 50%, #B7791F 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-badge {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.15) 0%, rgba(183, 121, 31, 0.08) 100%);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  color: #F6E05E;
+}
+
+.gold-glow {
+  box-shadow: 0 0 30px rgba(212, 175, 55, 0.25);
+}
+
+.border-gold {
+  border-color: rgba(212, 175, 55, 0.35);
+}
+
+.border-gold-hover:hover {
+  border-color: rgba(212, 175, 55, 0.6);
+  box-shadow: 0 8px 30px rgba(212, 175, 55, 0.15);
+}
+
+.apple-btn-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.75rem;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #F6E05E 0%, #D4AF37 50%, #B7791F 100%);
+  color: #080B18;
+  font-weight: 700;
+  font-size: 0.875rem;
+  letter-spacing: -0.01em;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 20px rgba(212, 175, 55, 0.3);
+  text-decoration: none;
+}
+.apple-btn-gold:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 8px 30px rgba(212, 175, 55, 0.45);
+  color: #000000;
 }
 
 /* ===================================================================

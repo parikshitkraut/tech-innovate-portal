@@ -1,27 +1,29 @@
 /**
  * ====================================================================
- * CENTRAL WEBSITE CONFIGURATION FILE
+ * CENTRAL WEBSITE CONFIGURATION FILE - CORPORATE & INSTITUTIONAL TRAINING
  * ====================================================================
- * You can easily customize the company name, founders, contact details,
- * courses, and services right here without editing HTML or styles!
+ * Industry-Oriented Skill Development, Corporate Development & Campus Readiness
  */
 
 export const siteConfig = {
-  // 1. BRANDING & COMPANY DETAILS
+  // 1. BRANDING & PURPOSE
   companyName: "AI Tech",
   companyShortName: "AI Tech",
-  companyLegalName: "AI Tech Solutions",
+  companyLegalName: "AI Tech Corporate & Institutional Training Solutions",
   tagline: "Brings Every Solution Towards You",
-  subtitle: "Brings every solution towards you — empowering students, professionals and businesses with next-generation skills in Web Development, Artificial Intelligence and emerging technologies.",
+  subtitle: "Bridging the gap between academic education and modern industrial expectations through professional training, corporate development, and employability programs.",
   foundedYear: "2024",
 
-  // 2. CONTACT INFORMATION
+  // 2. MISSION & CORE OBJECTIVE
+  missionStatement: "To equip students and professionals with practical, industry-aligned competencies, bridging the divide between academic curricula and actual workplace demands.",
+  
+  // 3. CONTACT INFORMATION
   contact: {
     email: "contact@aitech.in",
-    admissionsEmail: "admissions@aitech.in",
+    admissionsEmail: "training@aitech.in",
     phone: "+91 90494 73739",                  // Dr. Sandeep Kale
     phoneSandeep: "+91 90494 73739",           // Dr. Sandeep Kale
-    phonePravin: "+91 96075 04226",            // Dr. Pravin Kale
+    phonePravin: "+91 96075 04226",            // Trainer Pravin
     altPhone: "+91 96075 04226",
     whatsapp: "+91 90494 73739",              // Instant WhatsApp chat
     whatsappPravin: "+91 96075 04226",
@@ -44,321 +46,307 @@ export const siteConfig = {
     }
   },
 
-  // 3. LEADERSHIP & FOUNDERS
-  // Verified founders: Dr. Pravin Kale and Dr. Sandeep Kale
-  founders: [
-    {
-      id: "pravin-kale",
-      name: "Dr. Pravin Kale",
-      role: "Founder",
-      phone: "+91 96075 04226",
-      tagline: "Visionary Leader in Technology Education & Enterprise Solutions",
-      image: "assets/images/founder-pravin.svg",
-      initials: "PK",
-      bio: "Dr. Pravin Kale is the Founder of AI Tech, dedicated to transforming technology education and driving digital transformation. With a passion for practical, real-world skill-building and innovation, he leads the organization's strategic vision, academic rigor, and technology initiatives.",
-      expertise: [
-        "Strategic Leadership",
-        "Technology Education",
-        "Innovation & Research",
-        "Curriculum Architecture"
-      ],
-      social: {
-        linkedin: "#",
-        twitter: "#",
-        email: "pravin.kale@aitech.in",
-        phone: "+91 96075 04226"
+  // 4. TRAINER PROFILE - PRAVIN
+  trainer: {
+    name: "Pravin",
+    title: "Senior Corporate Trainer & Industry Consultant",
+    experienceYears: "26 Years of Industrial Experience",
+    summary: "An experienced industry professional with multidisciplinary academic qualifications and extensive industrial exposure spanning over 26 years. He brings an in-depth understanding of modern corporate requirements, industrial relations, commercial marketing, technical operations, and applied sciences.",
+    image: "assets/images/founder-pravin.svg",
+    initials: "P",
+    phone: "+91 96075 04226",
+    email: "pravin.kale@aitech.in",
+    academicQualifications: [
+      {
+        degree: "Ph.D. in Business Administration",
+        field: "Business Administration & Strategic Management",
+        badge: "Doctorate",
+        color: "from-amber-500 to-yellow-600"
+      },
+      {
+        degree: "MBA in Marketing",
+        field: "Commercial Strategy, Sales Management & Brand Leadership",
+        badge: "Postgraduate",
+        color: "from-blue-600 to-indigo-600"
+      },
+      {
+        degree: "M.Sc. in Biotechnology and Biochemistry",
+        field: "Life Sciences, Applied Biochemistry & Scientific Research",
+        badge: "Postgraduate Science",
+        color: "from-emerald-500 to-teal-600"
+      },
+      {
+        degree: "MIRTM – Master in Industrial Relations and Personnel Management",
+        field: "Human Resources, Labor Relations, Organizational Dynamics & Team Leadership",
+        badge: "Industrial Relations",
+        color: "from-purple-600 to-indigo-700"
+      },
+      {
+        degree: "Diploma in Electrical Service",
+        field: "Technical Engineering, Electrical Systems & Applied Services",
+        badge: "Technical Engineering",
+        color: "from-cyan-500 to-blue-600"
       }
-    },
-    {
-      id: "sandeep-kale",
-      name: "Dr. Sandeep Kale",
-      role: "Co-Founder",
-      phone: "+91 90494 73739",
-      tagline: "Innovator in AI Solutions & Professional Technical Skill Development",
-      image: "assets/images/founder-sandeep.svg",
-      initials: "SK",
-      bio: "Dr. Sandeep Kale is the Co-Founder of AI Tech, bringing forward-thinking leadership to IT training and software engineering solutions. He focuses on empowering students and working professionals with modern, industry-relevant competencies in artificial intelligence and modern web architectures.",
-      expertise: [
-        "Applied Technology",
-        "Skill Development",
-        "Industry Mentorship",
-        "IT Solutions Consulting"
-      ],
-      social: {
-        linkedin: "#",
-        twitter: "#",
-        email: "sandeep.kale@aitech.in",
-        phone: "+91 90494 73739"
-      }
-    }
-  ],
+    ],
+    expertiseAreas: [
+      "Business Administration & Strategy",
+      "Marketing & Sales Mastery",
+      "Industrial Relations & Personnel Management",
+      "Biotechnology & Biochemistry Applications",
+      "Technical & Engineering Education",
+      "Campus Placement & Interview Grooming",
+      "Corporate Leadership & Team Etiquette"
+    ]
+  },
 
-  // 4. TRAINING PROGRAMS & COURSES
-  // In accordance with guidelines: No invented fees, duration, or fake placement records.
-  courses: [
+  // 5. TRAINING PROGRAMS OFFERED
+  programs: [
     {
-      id: "web-development",
-      name: "Web Development",
-      category: "Web Development",
-      badge: "Foundation to Advanced",
-      icon: "layout",
-      color: "from-blue-500 to-cyan-400",
-      description: "Master modern core web standards and responsive interfaces from scratch with real-world project development.",
-      highlights: [
-        "Semantic HTML5 & Modern CSS3 architecture",
-        "Responsive web design & mobile-first approach",
-        "Modern JavaScript (ES6+), DOM manipulation & API fetching",
-        "CSS Grid, Flexbox, Tailwind CSS & styling workflows",
-        "Git version control and multi-environment deployment"
-      ],
-      skills: ["HTML5", "CSS3", "JavaScript", "Tailwind CSS", "Responsive Design", "Git"],
-      targetAudience: "College students, beginners entering IT, and aspiring web designers."
-    },
-    {
-      id: "full-stack-development",
-      name: "Full Stack Development",
-      category: "Full Stack",
-      badge: "Industry Favorite",
-      icon: "layers",
-      color: "from-cyan-400 to-blue-600",
-      description: "Comprehensive end-to-end development covering client-side interfaces, server-side APIs, database modeling, and cloud hosting.",
-      highlights: [
-        "Modern frontend frameworks (React.js, component lifecycle, hooks)",
-        "Backend server development with Node.js and Express",
-        "Relational & NoSQL database management (MongoDB, PostgreSQL, SQL)",
-        "RESTful API design, token-based authentication & state management",
-        "Complete full-stack capstone projects deployed to production"
-      ],
-      skills: ["React.js", "Node.js", "Express", "MongoDB", "REST APIs", "Full Stack Architecture"],
-      targetAudience: "Students and professionals aiming to become full-stack software engineers."
-    },
-    {
-      id: "artificial-intelligence",
-      name: "Artificial Intelligence",
-      category: "AI & ML",
-      badge: "Next-Gen",
-      icon: "cpu",
-      color: "from-purple-500 to-indigo-500",
-      description: "Understand foundational AI concepts, intelligent algorithms, neural structures, and practical AI implementations.",
-      highlights: [
-        "Foundations of Artificial Intelligence & heuristic problem solving",
-        "Search algorithms, knowledge representation, and probabilistic models",
-        "Neural network fundamentals and perceptron modeling",
-        "Computer vision basics and natural language understanding",
-        "Real-world AI application development and ethical AI principles"
-      ],
-      skills: ["AI Fundamentals", "Neural Networks", "Algorithm Design", "Deep Learning Intro", "Python for AI"],
-      targetAudience: "Engineers, computer science students, and technology enthusiasts."
-    },
-    {
-      id: "generative-ai",
-      name: "Generative AI",
-      category: "AI & ML",
-      badge: "Trending & High Demand",
-      icon: "sparkles",
-      color: "from-purple-500 to-pink-500",
-      description: "Explore state-of-the-art Large Language Models (LLMs), prompt engineering, diffusion models, and building GenAI apps.",
-      highlights: [
-        "Transformer architecture, attention mechanisms, and LLM foundations",
-        "Advanced prompt engineering, system prompt tuning, and few-shot prompting",
-        "Building applications with LLM APIs (OpenAI, Gemini, Claude, Open Models)",
-        "Retrieval-Augmented Generation (RAG) architectures and vector embeddings",
-        "AI agents, autonomous workflows, and AI tool integration"
-      ],
-      skills: ["Prompt Engineering", "LLM APIs", "RAG Systems", "Vector Databases", "AI Agents", "LangChain"],
-      targetAudience: "Developers and professionals looking to leverage modern Generative AI."
-    },
-    {
-      id: "python-programming",
-      name: "Python Programming",
-      category: "Programming",
+      id: "soft-skills",
+      name: "Soft Skills Training",
+      category: "Professional Development",
       badge: "Core Essential",
-      icon: "terminal",
-      color: "from-emerald-400 to-cyan-500",
-      description: "Build robust programming logic from ground up with Python, covering data structures, OOP, file processing, and libraries.",
-      highlights: [
-        "Python syntax, control flow, functions, and module architecture",
-        "Data structures (Lists, Tuples, Dictionaries, Sets) and algorithms",
-        "Object-Oriented Programming (OOP): Classes, inheritance, polymorphism",
-        "File I/O, error handling, regular expressions, and unit testing",
-        "Working with external libraries, HTTP requests, and automation scripts"
+      icon: "users",
+      color: "from-blue-600 to-cyan-500",
+      description: "Comprehensive personality transformation and workplace interpersonal competencies essential for professional success.",
+      modules: [
+        "Communication skills (Verbal, Non-verbal & Written)",
+        "Leadership and teamwork dynamics",
+        "Personality development and executive presence",
+        "Professional behaviour and workplace etiquette",
+        "Time management, prioritization and goal setting",
+        "Problem-solving and strategic decision-making",
+        "Confidence building and public speaking"
       ],
-      skills: ["Python 3", "OOP", "Data Structures", "Automation", "File Handling", "Algorithm Design"],
-      targetAudience: "Beginners with zero prior coding experience as well as IT aspirants."
+      targetAudience: "Engineering, MBA, Pharmacy, Science students, and early-career corporate executives.",
+      deliveryFormat: "Interactive workshops, experiential activities, behavioral simulations, and live role-plays."
     },
     {
-      id: "machine-learning",
-      name: "Machine Learning",
-      category: "AI & ML",
-      badge: "Data-Driven",
-      icon: "binary",
-      color: "from-blue-600 to-purple-600",
-      description: "Learn predictive modeling, data preprocessing, regression, classification, clustering, and model evaluation techniques.",
-      highlights: [
-        "Exploratory Data Analysis (EDA) with NumPy, Pandas, Matplotlib, and Seaborn",
-        "Supervised learning: Linear/Logistic Regression, Decision Trees, Random Forests",
-        "Unsupervised learning: K-Means clustering, PCA dimensionality reduction",
-        "Model evaluation metrics (Accuracy, Precision, Recall, F1, ROC-AUC)",
-        "End-to-end Machine Learning pipelines and model persistence"
+      id: "sales-training",
+      name: "Sales Training",
+      category: "Commercial Mastery",
+      badge: "High Impact",
+      icon: "trending-up",
+      color: "from-amber-500 to-orange-600",
+      description: "Master modern revenue generation, client acquisition pipelines, high-stakes negotiation, and business development.",
+      modules: [
+        "Modern sales techniques and structured selling strategies",
+        "Customer Relationship Management (CRM) workflows",
+        "Persuasion and negotiation skills",
+        "Client handling, objection management & rapport building",
+        "Strategic business development & pipeline management",
+        "Practical sales simulations and pitch delivery"
       ],
-      skills: ["Pandas", "NumPy", "Scikit-Learn", "Model Evaluation", "EDA", "Feature Engineering"],
-      targetAudience: "Students and professionals passionate about data science and predictive analytics."
-    }
-  ],
-
-  // 5. IT SERVICES & ENTERPRISE SOLUTIONS
-  services: [
-    {
-      id: "website-development",
-      name: "Website Development",
-      icon: "globe",
-      shortDesc: "High-performance, modern, accessible websites customized to elevate your brand presence and drive user conversion.",
-      features: [
-        "Custom responsive design tailored for mobile, tablet, and desktop",
-        "Modern SEO architecture, blazing-fast Core Web Vitals performance",
-        "Clean semantic code and cross-browser compatibility",
-        "Content Management System (CMS) integration"
-      ]
+      targetAudience: "MBA marketing students, business development executives, and sales professionals.",
+      deliveryFormat: "Case-study analysis, pitch competitions, mock client negotiations, and objection handling labs."
     },
     {
-      id: "frontend-development",
-      name: "Frontend Development",
-      icon: "monitor",
-      shortDesc: "Pixel-perfect interactive web interfaces engineered with modern frameworks, micro-interactions, and design systems.",
-      features: [
-        "React, Next.js, and modern Component-Driven architectures",
-        "Dynamic state management and responsive user interfaces",
-        "Accessible, high-conversion UX design with smooth transitions",
-        "Performance optimization and lazy-loading techniques"
-      ]
+      id: "marketing-training",
+      name: "Marketing Training",
+      category: "Commercial Mastery",
+      badge: "Market-Driven",
+      icon: "target",
+      color: "from-purple-600 to-pink-600",
+      description: "From market dynamics and branding to digital awareness, consumer psychology, and modern promotional strategy.",
+      modules: [
+        "Fundamentals of modern marketing & positioning",
+        "Digital marketing awareness & multichannel strategy",
+        "Branding, product identity and promotional campaigns",
+        "Market research techniques & competitive intelligence",
+        "Consumer behaviour analysis & decision triggers",
+        "Contemporary go-to-market strategies"
+      ],
+      targetAudience: "Management graduates, aspiring brand managers, and commercial entrepreneurs.",
+      deliveryFormat: "Live brand audits, market research exercises, campaign design workshops, and consumer journey mapping."
     },
     {
-      id: "backend-development",
-      name: "Backend Development",
-      icon: "server",
-      shortDesc: "Scalable, secure server-side engines, database architectures, and REST/GraphQL APIs built for high availability.",
-      features: [
-        "Microservices & Monolithic backend architecture with Node.js/Python",
-        "Secure RESTful & GraphQL API design with robust authentication",
-        "Relational & NoSQL database modeling, optimization, and backups",
-        "Cloud deployment, serverless pipelines, and containerization"
-      ]
-    },
-    {
-      id: "ai-solutions",
-      name: "AI-Based Technology Solutions",
-      icon: "bot",
-      shortDesc: "Cutting-edge artificial intelligence, LLM workflow automation, and custom predictive tools for enterprise productivity.",
-      features: [
-        "Custom AI agent development and automated enterprise workflows",
-        "Intelligent document processing and generative content systems",
-        "Retrieval-Augmented Generation (RAG) powered internal knowledge search",
-        "Predictive analytics and data classification engines"
-      ]
-    },
-    {
-      id: "technology-consulting",
-      name: "Technology Consulting",
-      icon: "compass",
-      shortDesc: "Expert strategic advisory to guide businesses through digital modernization, software architecture, and AI readiness.",
-      features: [
-        "Technology stack evaluation and modernization roadmaps",
-        "System architecture review and security best-practice audits",
-        "Cloud migration planning and operational cost optimization",
-        "AI feasibility studies and technical proof-of-concepts (PoC)"
-      ]
-    },
-    {
-      id: "it-training-programs",
-      name: "Corporate IT Training Programs",
+      id: "campus-placement",
+      name: "Campus Placement & Interview Preparation",
+      category: "Employability & Placements",
+      badge: "Institutional Favorite",
       icon: "graduation-cap",
-      shortDesc: "Customized technical upskilling programs designed for academic institutions, corporate teams, and engineering groups.",
-      features: [
-        "Custom curriculum tailored to institutional or team requirements",
-        "Hands-on project-centric workshops led by experienced trainers",
-        "Real-world software engineering simulations and code reviews",
-        "Post-training assessments and competency reports"
+      color: "from-emerald-500 to-cyan-600",
+      description: "Rigorous end-to-end recruitment preparation to maximize institutional placement ratios and student offer conversions.",
+      modules: [
+        "How to confidently face campus placement drives",
+        "HR interview preparation and behavioral answers (STAR technique)",
+        "Technical interview structuring & subject domain clarity",
+        "Group Discussion (GD) techniques, moderation & leadership",
+        "Professional Resume and CV development (ATS-optimized)",
+        "Aptitude test strategies and communication preparation",
+        "One-on-one simulated mock interviews with feedback",
+        "Corporate interview etiquette, body language & dressing codes"
+      ],
+      targetAudience: "Final year and pre-final year students of Engineering, MBA, Pharmacy, and Biotechnology institutions.",
+      deliveryFormat: "Simulated campus selection drives, mock HR & technical interview panels, and personalized resume reviews."
+    },
+    {
+      id: "industry-readiness",
+      name: "Industry Readiness Training",
+      category: "Corporate Transition",
+      badge: "Signature Program",
+      icon: "zap",
+      color: "from-cyan-500 to-blue-700",
+      description: "Transitioning students from campus mindsets into proactive, disciplined, and high-performing corporate professionals.",
+      modules: [
+        "Understanding modern industrial requirements and workplace culture",
+        "Adapting to fast-changing industrial environments and agile shifts",
+        "Managerial expectations and accountability frameworks",
+        "Industrial communication hierarchies and reporting standards",
+        "Professional ethics, confidentiality and corporate compliance",
+        "Team management, conflict resolution & cross-functional work",
+        "Industry-oriented practical knowledge and operational excellence"
+      ],
+      targetAudience: "Graduating students, management trainees, and newly hired industrial personnel.",
+      deliveryFormat: "Corporate cultural immersion, industrial case studies, scenario analyses, and workplace simulations."
+    }
+  ],
+
+  // 6. TARGET INSTITUTIONS WE SERVE
+  institutions: [
+    {
+      id: "engineering",
+      name: "Engineering Colleges",
+      category: "Technical Institutions",
+      badge: "B.Tech / M.Tech / Poly",
+      icon: "cpu",
+      color: "from-blue-600 to-cyan-500",
+      overview: "Bridging the gap between engineering theory and modern shop-floor, IT, and R&D expectations.",
+      benefits: [
+        "Transforming technical knowledge into clear interview communication",
+        "Mastering Group Discussions and technical presentation skills",
+        "Understanding corporate engineering hierarchies and agile teamwork",
+        "Substantially higher conversion rates in campus placement drives",
+        "Developing confidence for top-tier multinational engineering recruitments"
+      ]
+    },
+    {
+      id: "mba-management",
+      name: "MBA Colleges & Management Institutes",
+      category: "Business Schools",
+      badge: "MBA / PGDM / BBA",
+      icon: "trending-up",
+      color: "from-amber-500 to-yellow-600",
+      overview: "Sharpening business acumen, sales agility, executive presence, and commercial leadership.",
+      benefits: [
+        "Real-world sales techniques, negotiation strategies & client management",
+        "Strategic understanding of market research and consumer behavior",
+        "High-impact corporate presentation and executive communication skills",
+        "Rigorous preparation for corporate management trainee interviews",
+        "Bridging theoretical management concepts with 26 years of practical industry exposure"
+      ]
+    },
+    {
+      id: "pharmaceutical",
+      name: "Pharmaceutical Colleges & Institutions",
+      category: "Healthcare & Pharma",
+      badge: "B.Pharm / M.Pharm / Pharm.D",
+      icon: "shield",
+      color: "from-emerald-500 to-teal-600",
+      overview: "Aligning pharmacy graduates with pharmaceutical manufacturing, QA/QC, clinical research, and pharma sales.",
+      benefits: [
+        "Specialized pharma sales, medical detailing and physician communication",
+        "Understanding GMP, regulatory compliance & industrial documentation etiquette",
+        "Confidence building for multinational pharmaceutical placements",
+        "Workplace safety, quality ethics, and industrial reporting protocols",
+        "Grooming pharmacy students for both scientific and commercial career pathways"
+      ]
+    },
+    {
+      id: "biotechnology",
+      name: "Biotechnology & Biochemistry Institutions",
+      category: "Life Sciences",
+      badge: "B.Sc / M.Sc / B.Tech Biotech",
+      icon: "atom",
+      color: "from-purple-600 to-indigo-600",
+      overview: "Mentorship by a trainer with M.Sc. in Biotechnology & Biochemistry and 26 years of multidisciplinary industry experience.",
+      benefits: [
+        "Translating laboratory research skills into industrial biotechnology applications",
+        "Understanding quality control, bio-industrial standards, and commercial biotech",
+        "Interview preparation tailored specifically for life sciences & diagnostics recruiters",
+        "Scientific presentation, technical report writing & cross-disciplinary communication",
+        "Direct guidance on emerging career avenues across biotech, diagnostics & pharma"
+      ]
+    },
+    {
+      id: "professional-technical",
+      name: "Other Professional & Technical Educational Institutions",
+      category: "Professional Academies",
+      badge: "Polytechnic / MCA / Science",
+      icon: "layers",
+      color: "from-cyan-500 to-blue-600",
+      overview: "Custom-tailored institutional modules to enhance overall student employability and institutional accreditation metrics.",
+      benefits: [
+        "Curriculums customized to institutional strengths and regional industry demands",
+        "Complete personality grooming, corporate etiquette and communication fluency",
+        "Aptitude development, resume structuring and comprehensive mock interview drives",
+        "Measurable enhancement in institutional placement statistics and student confidence",
+        "Faculty development sessions and academic-industry synergy workshops"
       ]
     }
   ],
 
-  // 6. WHY CHOOSE US PILLARS
+  // 7. WHY CHOOSE OUR TRAINING PILLARS
   whyChooseUs: [
     {
-      id: "practical-learning",
-      title: "Practical Learning",
-      icon: "code-2",
-      description: "Move beyond passive theory. Every concept is reinforced through live coding, architectural design, and direct problem solving."
+      id: "26-years-exp",
+      title: "26 Years of Industrial Experience",
+      icon: "award",
+      description: "Direct mentorship grounded in over two and a half decades of actual industrial operations, leadership, and management."
     },
     {
-      id: "industry-skills",
-      title: "Industry-Relevant Skills",
+      id: "multidisciplinary-depth",
+      title: "Multidisciplinary Academic Depth",
+      icon: "graduation-cap",
+      description: "Led by a trainer with Ph.D. in Business Admin, MBA in Marketing, M.Sc. in Biotech/Biochem, MIRTM, and Electrical Diploma."
+    },
+    {
+      id: "placement-success",
+      title: "Proven Placement Conversion",
       icon: "target",
-      description: "Curriculum aligned directly with modern software industry demands, cutting-edge tools, and emerging AI technologies."
+      description: "Structured interview preparation covering HR rounds, technical domains, GDs, and professional corporate etiquette."
     },
     {
-      id: "expert-guidance",
-      title: "Expert Guidance",
-      icon: "users",
-      description: "Learn under the strategic leadership of Dr. Pravin Kale and Dr. Sandeep Kale with dedicated mentorship."
-    },
-    {
-      id: "hands-on-projects",
-      title: "Hands-on Projects",
-      icon: "folder-git-2",
-      description: "Build robust, portfolio-worthy projects demonstrating end-to-end full stack architecture and intelligent AI features."
-    },
-    {
-      id: "modern-tech",
-      title: "Modern Technologies",
+      id: "industry-alignment",
+      title: "Actual Industry Expectations",
       icon: "zap",
-      description: "Work with modern frameworks, cloud tools, Python, React, Next-gen LLMs, and enterprise-grade software standards."
+      description: "We eliminate the disconnect between textbook theories and what corporate hiring managers genuinely expect on day one."
     },
     {
-      id: "career-oriented",
-      title: "Career-Oriented Learning",
-      icon: "trending-up",
-      description: "Structured pathways designed to elevate confidence for college students, beginners, and working professionals alike."
+      id: "institutional-customization",
+      title: "Institution-Specific Curriculums",
+      icon: "layers",
+      description: "Modules tailored specifically for Engineering, MBA, Pharmacy, and Biotechnology student profiles."
+    },
+    {
+      id: "action-oriented",
+      title: "Interactive & Experiential",
+      icon: "code-2",
+      description: "Zero passive lecturing. Every concept is internalized through mock interviews, role-plays, case studies, and live presentations."
     }
   ],
 
-  // 7. TECHNOLOGIES
-  technologies: [
-    { name: "React", category: "Frontend", level: "Advanced", icon: "atom" },
-    { name: "JavaScript", category: "Frontend / Backend", level: "ES6+", icon: "code" },
-    { name: "Python", category: "AI / Backend", level: "Core & Data", icon: "terminal" },
-    { name: "Node.js", category: "Backend", level: "Runtime", icon: "server" },
-    { name: "HTML5", category: "Markup", level: "Semantic", icon: "file-code" },
-    { name: "CSS3 / Tailwind", category: "Styling", level: "Modern UI", icon: "palette" },
-    { name: "Artificial Intelligence", category: "AI & ML", level: "Next-Gen", icon: "cpu" },
-    { name: "Machine Learning", category: "Data Science", level: "Predictive", icon: "binary" },
-    { name: "Generative AI & LLMs", category: "Emerging Tech", level: "State-of-the-Art", icon: "sparkles" },
-    { name: "MongoDB", category: "Database", level: "NoSQL", icon: "database" },
-    { name: "PostgreSQL / SQL", category: "Database", level: "Relational", icon: "table" },
-    { name: "Git & GitHub", category: "DevOps", level: "Version Control", icon: "git-branch" }
-  ],
-
-  // 8. FREQUENTLY ASKED QUESTIONS
+  // 8. FREQUENTLY ASKED QUESTIONS FOR INSTITUTIONS
   faqs: [
     {
-      q: "Who can enroll in your courses?",
-      a: "Our programs are specifically designed for college students, beginners seeking to enter the IT industry, working professionals looking to upskill, and anyone passionate about mastering Web Development or Artificial Intelligence."
+      q: "How can our college or institution arrange a training program?",
+      a: "Colleges and universities can click the 'Invite Us to Your Institution' or 'Book a Training Session' buttons, fill out our simple institutional enquiry form, or reach out directly to Trainer Pravin (+91 96075 04226) or Dr. Sandeep Kale (+91 90494 73739). We customize the schedule and curriculum to your academic calendar."
     },
     {
-      q: "Do I need prior coding experience to learn Python or Web Development?",
-      a: "No prior programming experience is required! Our foundational modules start from absolute basics and progressively build towards advanced real-world concepts."
+      q: "What makes Trainer Pravin's programs uniquely effective?",
+      a: "Trainer Pravin brings an extraordinary combination of 26 years of active industrial experience alongside multidisciplinary qualifications (Ph.D. in Business Administration, MBA in Marketing, M.Sc. in Biotechnology/Biochemistry, MIRTM, and Diploma in Electrical Service). This enables him to connect deeply with Engineering, MBA, and Science students alike."
     },
     {
-      q: "How does the training emphasize practical learning?",
-      a: "Every module includes hands-on exercises, guided code walkthroughs, and portfolio projects that simulate real software industry workflows."
+      q: "What is the typical format and duration of the institutional workshops?",
+      a: "We conduct 1-day executive bootcamps, 2-to-3 day intensive placement acceleration workshops, as well as comprehensive semester-long modular training series tailored to pre-final and final-year students."
     },
     {
-      q: "Do you provide custom IT and AI solutions for businesses?",
-      a: "Yes. In addition to technology education, we build custom web applications, AI automation tools, and provide technology consulting for businesses in India and internationally."
+      q: "Can the training be customized for specific departments (e.g., Pharmacy, Biotech, Engineering)?",
+      a: "Yes! We specialize in discipline-specific training modules. For instance, pharmacy students receive pharma sales and GMP communication, while engineering students focus on technical GDs and agile team dynamics."
     },
     {
-      q: "How can I enroll in a course or request a service consultation?",
-      a: "You can click any 'Explore Course' or 'Get Started' button on the website, fill out the simple enquiry form, or reach out directly via our contact details and WhatsApp."
+      q: "Do you provide mock interviews and individualized feedback?",
+      a: "Yes. Our Campus Placement Preparation includes rigorous simulated HR and technical interview panels with structured, actionable feedback reports for every participating student."
     }
   ]
 };

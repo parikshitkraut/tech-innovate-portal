@@ -3,135 +3,134 @@ import { icons, getIcon } from '../icons.js';
 
 export function renderTrustSection() {
   return `
-    <section class="py-28 relative z-10 border-t border-b border-white/[0.08] bg-[#0A0E21]/60" id="trust">
+    <section class="py-24 relative z-10 border-t border-b border-white/[0.08] bg-[#0A0E21]/70" id="about">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div class="text-center max-w-3xl mx-auto mb-20">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.06] border border-white/10 text-slate-300 text-xs font-mono font-semibold tracking-wider uppercase mb-4">
-            <span>The Innovation Architecture</span>
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-mono font-semibold tracking-wider uppercase mb-4">
+            <span>Website Purpose & Core Mission</span>
           </div>
-          <h2 class="apple-display text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tighter mb-6">
-            Transforming Ideas Into <br />
-            <span class="iridescent-text">Digital Possibilities.</span>
+          <h2 class="apple-display text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight mb-5">
+            Bridging The Gap Between <br />
+            <span class="gold-gradient-text">Academic Education & Industry.</span>
           </h2>
           <p class="text-slate-300 text-base sm:text-xl font-normal leading-relaxed tracking-tight">
-            At ${siteConfig.companyName}, we engineer education for the modern era. We unite hands-on software development with applied Artificial Intelligence and enterprise IT solutions.
+            ${siteConfig.subtitle}
           </p>
         </div>
 
-        <!-- Apple-Style Cinematic Bento Grid -->
+        <!-- Purpose Bento Grid -->
         <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
           
-          <!-- Bento Tile 1: Massive 8-Column Feature Tile -->
-          <div class="md:col-span-8 bento-card p-8 sm:p-12 flex flex-col justify-between group">
+          <!-- Bento Tile 1: 8-Column Core Purpose -->
+          <div class="md:col-span-8 bento-card p-8 sm:p-12 flex flex-col justify-between group bg-[#0C122C]/90 border border-white/10">
             <div class="hologram-glare"></div>
             <div class="relative z-10 space-y-4">
-              <div class="w-14 h-14 rounded-2xl bg-gradient-to-tr from-blue-600 to-cyan-400 p-[1px] shadow-lg mb-6">
-                <div class="w-full h-full bg-[#0E1428] rounded-[15px] flex items-center justify-center text-cyan-400">
-                  ${icons.graduationCap}
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-tr from-amber-500 to-yellow-600 p-[1px] shadow-lg mb-6">
+                <div class="w-full h-full bg-[#0E162F] rounded-[15px] flex items-center justify-center text-amber-300">
+                  ${icons.award}
                 </div>
               </div>
-              <span class="text-xs font-mono uppercase tracking-wider text-cyan-400 font-bold block">
-                FLAGSHIP METHODOLOGY
+              <span class="text-xs font-mono uppercase tracking-wider text-amber-300 font-bold block">
+                OUR CENTRAL OBJECTIVE
               </span>
-              <h3 class="apple-display text-3xl sm:text-4xl font-bold text-white tracking-tight">
-                Practical Learning. Zero Fluff. Pure Engineering.
+              <h3 class="apple-display text-2xl sm:text-4xl font-bold text-white tracking-tight">
+                Empowering Students and Professionals for Modern Industrial Requirements
               </h3>
-              <p class="text-slate-300 text-base sm:text-lg max-w-xl leading-relaxed">
-                We believe you learn software by writing software. Every concept is tested through live code execution, real-world bug diagnosis, git commit workflows, and cloud deployments.
+              <p class="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+                Academic institutions impart fundamental theory, but campus recruiters test for executive presence, structured problem solving, behavioral teamwork, sales aptitude, and modern industrial maturity. Our mission is to bridge this divide with structured, experiential corporate training.
               </p>
             </div>
 
             <div class="pt-8 border-t border-white/10 grid grid-cols-2 sm:grid-cols-3 gap-4 relative z-10">
               <div>
-                <div class="text-2xl font-bold text-white font-mono">100%</div>
-                <div class="text-xs text-slate-400 font-medium">Hands-on Execution</div>
+                <div class="text-2xl font-bold text-amber-300 font-mono">26 Years</div>
+                <div class="text-xs text-slate-300 font-medium">Industrial Exposure</div>
               </div>
               <div>
-                <div class="text-2xl font-bold text-cyan-400 font-mono">ES6+ / AI</div>
-                <div class="text-xs text-slate-400 font-medium">Modern Currency</div>
+                <div class="text-2xl font-bold text-white font-mono">5 Tracks</div>
+                <div class="text-xs text-slate-300 font-medium">Training Curriculums</div>
               </div>
               <div>
-                <div class="text-2xl font-bold text-purple-400 font-mono">Git-First</div>
-                <div class="text-xs text-slate-400 font-medium">Source Workflow</div>
+                <div class="text-2xl font-bold text-cyan-400 font-mono">Employability</div>
+                <div class="text-xs text-slate-300 font-medium">Placement Driven</div>
               </div>
             </div>
           </div>
 
-          <!-- Bento Tile 2: 4-Column AI & Generative Intelligence -->
-          <div class="md:col-span-4 bento-card p-8 sm:p-10 flex flex-col justify-between group">
+          <!-- Bento Tile 2: 4-Column Academic-to-Corporate Transformation -->
+          <div class="md:col-span-4 bento-card p-8 sm:p-10 flex flex-col justify-between group bg-[#0C122C]/90 border border-white/10">
             <div class="hologram-glare"></div>
             <div class="relative z-10">
-              <div class="w-14 h-14 rounded-2xl bg-purple-500/10 border border-purple-500/30 text-purple-400 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                ${icons.sparkles}
-              </div>
-              <span class="text-xs font-mono uppercase tracking-wider text-purple-400 font-bold block mb-2">
-                STATE-OF-THE-ART
-              </span>
-              <h3 class="text-2xl sm:text-3xl font-bold text-white tracking-tight mb-3">
-                Generative AI & LLMs
-              </h3>
-              <p class="text-slate-400 text-sm leading-relaxed mb-6">
-                Master Prompt Engineering, Transformer architectures, RAG pipelines, and Vector Databases to build intelligent next-gen apps.
-              </p>
-            </div>
-
-            <div class="pt-4 border-t border-white/10 relative z-10 flex items-center justify-between text-xs text-purple-400 font-mono font-semibold">
-              <span>EXPLORE AI TRACK</span>
-              ${icons.arrowRight}
-            </div>
-          </div>
-
-          <!-- Bento Tile 3: 4-Column Full-Stack Architecture -->
-          <div class="md:col-span-4 bento-card p-8 sm:p-10 flex flex-col justify-between group">
-            <div class="hologram-glare"></div>
-            <div class="relative z-10">
-              <div class="w-14 h-14 rounded-2xl bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                ${icons.layers}
+              <div class="w-14 h-14 rounded-2xl bg-blue-500/10 border border-blue-500/30 text-cyan-400 flex items-center justify-center mb-6">
+                ${icons.graduationCap}
               </div>
               <span class="text-xs font-mono uppercase tracking-wider text-cyan-400 font-bold block mb-2">
-                FULL ECOSYSTEM
+                CAMPUS TO CORPORATE
               </span>
               <h3 class="text-2xl sm:text-3xl font-bold text-white tracking-tight mb-3">
-                Full-Stack Architecture
+                Placement Mastery
               </h3>
-              <p class="text-slate-400 text-sm leading-relaxed mb-6">
-                From responsive React user interfaces to scalable Node.js microservices and NoSQL/SQL databases deployed on cloud clusters.
+              <p class="text-slate-300 text-sm leading-relaxed mb-6">
+                Transforming hesitations into confident verbal clarity, structured technical responses, and polished HR interview performance that wins offers.
               </p>
             </div>
 
-            <div class="pt-4 border-t border-white/10 relative z-10 flex items-center justify-between text-xs text-cyan-400 font-mono font-semibold">
-              <span>EXPLORE STACK</span>
-              ${icons.arrowRight}
+            <div class="pt-4 border-t border-white/10 relative z-10">
+              <button onclick="window.openEnquiryModal('Campus Placement Preparation')" 
+                      class="apple-btn-gold text-xs py-2 px-4 w-full justify-center">
+                <span>Explore Placement Prep</span>
+              </button>
             </div>
           </div>
 
-          <!-- Bento Tile 4: 8-Column Enterprise IT Solutions -->
-          <div class="md:col-span-8 bento-card p-8 sm:p-12 flex flex-col justify-between group">
+          <!-- Bento Tile 3: 6-Column Multidisciplinary Edge -->
+          <div class="md:col-span-6 bento-card p-8 sm:p-10 flex flex-col justify-between group bg-[#0C122C]/90 border border-white/10">
             <div class="hologram-glare"></div>
-            <div class="relative z-10 space-y-4">
-              <div class="w-14 h-14 rounded-2xl bg-blue-500/10 border border-blue-500/30 text-blue-400 flex items-center justify-center mb-4">
-                ${icons.bot}
+            <div class="relative z-10">
+              <div class="w-14 h-14 rounded-2xl bg-amber-500/10 border border-amber-500/30 text-amber-300 flex items-center justify-center mb-6">
+                ${icons.layers}
               </div>
-              <span class="text-xs font-mono uppercase tracking-wider text-blue-400 font-bold block">
-                ENTERPRISE SERVICES
+              <span class="text-xs font-mono uppercase tracking-wider text-amber-300 font-bold block mb-2">
+                MULTIDISCIPLINARY CAPABILITY
               </span>
-              <h3 class="apple-display text-3xl sm:text-4xl font-bold text-white tracking-tight">
-                AI Solutions & Technology Consulting
+              <h3 class="text-2xl sm:text-3xl font-bold text-white tracking-tight mb-3">
+                For Engineering, Management, Pharma & Science
               </h3>
-              <p class="text-slate-300 text-base sm:text-lg max-w-xl leading-relaxed">
-                We empower businesses across India and internationally with custom website development, AI-based workflow automations, and strategic digital modernization advisory.
+              <p class="text-slate-300 text-sm leading-relaxed">
+                Few trainers can bridge engineering logic, MBA marketing strategy, labor relations, and pharmaceutical sciences. Led by Trainer Pravin with qualifications across Business Administration, Marketing, Biotech, IR, and Electrical Services.
               </p>
             </div>
+            <div class="pt-4 border-t border-white/10 mt-6 relative z-10 flex items-center justify-between text-xs text-amber-300 font-mono font-semibold">
+              <a href="#institutions" class="hover:underline flex items-center gap-1.5">
+                <span>VIEW INSTITUTIONS WE SERVE</span>
+                <span>&rarr;</span>
+              </a>
+            </div>
+          </div>
 
-            <div class="pt-8 border-t border-white/10 relative z-10 flex flex-wrap items-center justify-between gap-4">
-              <span class="text-xs text-slate-400 font-mono">
-                Serving Businesses in India & Globally
+          <!-- Bento Tile 4: 6-Column Industry Readiness -->
+          <div class="md:col-span-6 bento-card p-8 sm:p-10 flex flex-col justify-between group bg-[#0C122C]/90 border border-white/10">
+            <div class="hologram-glare"></div>
+            <div class="relative z-10">
+              <div class="w-14 h-14 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 flex items-center justify-center mb-6">
+                ${icons.zap}
+              </div>
+              <span class="text-xs font-mono uppercase tracking-wider text-emerald-400 font-bold block mb-2">
+                CORPORATE AGILITY
               </span>
-              <button onclick="window.openEnquiryModal('Enterprise Project Discussion')" class="apple-btn-primary text-xs py-2 px-5">
-                <span>Request Enterprise Proposal</span>
-                ${icons.arrowRight}
-              </button>
+              <h3 class="text-2xl sm:text-3xl font-bold text-white tracking-tight mb-3">
+                Day-One Professional Readiness
+              </h3>
+              <p class="text-slate-300 text-sm leading-relaxed">
+                We groom participants on work ethics, accountability, industrial reporting hierarchies, team conflict management, and client communication, minimizing ramp-up time for corporate employers.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-white/10 mt-6 relative z-10 flex items-center justify-between text-xs text-emerald-400 font-mono font-semibold">
+              <a href="#readiness" class="hover:underline flex items-center gap-1.5">
+                <span>VIEW INDUSTRY READINESS FRAMEWORK</span>
+                <span>&rarr;</span>
+              </a>
             </div>
           </div>
 
@@ -143,41 +142,64 @@ export function renderTrustSection() {
 }
 
 export function renderWhyChooseUs() {
+  const pillars = siteConfig.whyChooseUs;
+
   return `
-    <section class="py-28 relative z-10" id="why-choose-us">
+    <section class="py-28 relative z-10 border-t border-white/[0.08] bg-[#080B18]" id="why-choose-us">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div class="text-center max-w-3xl mx-auto mb-20">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.06] border border-white/10 text-slate-300 text-xs font-mono font-semibold tracking-wider uppercase mb-4">
-            <span>The Competitive Edge</span>
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-mono font-semibold tracking-wider uppercase mb-4">
+            <span>Competitive Advantages</span>
           </div>
-          <h2 class="apple-display text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tighter mb-4">
-            Engineered For Impact. <br />
-            <span class="iridescent-text">Built For The Real World.</span>
+          <h2 class="apple-display text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight mb-4">
+            Why Choose Our Training? <br />
+            <span class="gold-gradient-text">26 Years of Proven Excellence.</span>
           </h2>
-          <p class="text-slate-300 text-base sm:text-xl font-normal tracking-tight">
-            We focus on developing genuine engineering competence and confidence rather than passive memorization.
+          <p class="text-slate-300 text-base sm:text-lg font-normal tracking-tight">
+            Distinguished by multidisciplinary academic credentials, real-world industrial exposure, and quantifiable placement outcomes.
           </p>
         </div>
 
+        <!-- 6 Pillars Grid -->
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          ${siteConfig.whyChooseUs.map((item, idx) => `
-            <div class="bento-card p-8 group">
+          ${pillars.map((pillar, idx) => `
+            <div class="bento-card p-6 sm:p-8 flex flex-col justify-between group tilt-card relative overflow-hidden bg-[#0D1226]/90 border border-white/10 hover:border-amber-400/40 transition-all">
               <div class="hologram-glare"></div>
+              
               <div class="relative z-10">
-                <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-blue-600/20 to-purple-600/20 border border-white/15 text-cyan-400 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:border-cyan-400/50 transition-all">
-                  ${getIcon(item.icon, "w-7 h-7")}
+                <div class="flex items-center justify-between mb-6">
+                  <div class="w-12 h-12 rounded-2xl bg-amber-500/10 border border-amber-500/25 text-amber-300 flex items-center justify-center font-bold">
+                    ${getIcon(pillar.icon, "w-6 h-6")}
+                  </div>
+                  <span class="text-xs font-mono font-bold text-amber-400">
+                    0${idx + 1}
+                  </span>
                 </div>
-                <div class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-1">Pillar 0${idx + 1}</div>
-                <h3 class="text-2xl font-bold text-white mb-3 group-hover:text-cyan-400 transition-colors">
-                  ${item.title}
+
+                <h3 class="apple-display text-xl sm:text-2xl font-bold text-white mb-3 group-hover:text-amber-300 transition-colors">
+                  ${pillar.title}
                 </h3>
-                <p class="text-slate-400 text-sm leading-relaxed">
-                  ${item.description}
+
+                <p class="text-slate-300 text-sm leading-relaxed">
+                  ${pillar.description}
                 </p>
+              </div>
+
+              <div class="pt-4 border-t border-white/5 mt-6 relative z-10 flex items-center justify-between text-xs font-mono text-amber-400 font-semibold">
+                <span>PROVEN INSTITUTIONAL VALUE</span>
+                <span>&check;</span>
               </div>
             </div>
           `).join('')}
+        </div>
+
+        <!-- Institutional CTA Strip -->
+        <div class="mt-16 text-center">
+          <button onclick="window.openEnquiryModal('Schedule Institutional Discussion')" 
+                  class="apple-btn-gold text-sm py-3.5 px-8 shadow-xl">
+            <span>Invite Us to Your Institution &rarr;</span>
+          </button>
         </div>
 
       </div>
