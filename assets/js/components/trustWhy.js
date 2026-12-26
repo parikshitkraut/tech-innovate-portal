@@ -1,58 +1,61 @@
 import { siteConfig } from '../config.js';
 import { getIcon } from '../icons.js';
 
-export function renderBrandStoryCard() {
-  const story = siteConfig.brandStory;
-  if (!story) return '';
+export function renderCoFounderCard() {
+  const cf = siteConfig.coFounder;
+  if (!cf) return '';
+  const telCF = cf.phone.replace(/[^+\d]/g, '');
+  const waCF = cf.whatsapp.replace(/[^0-9]/g, '');
 
   return `
-    <div class="apple-tile p-8 sm:p-12 md:p-14 border border-amber-700/15 bg-gradient-to-br from-[#FAF8F4] via-white to-[#F4EFE4]/75 relative overflow-hidden">
+    <div class="apple-tile p-8 sm:p-12 md:p-14 border border-black/[0.06] bg-gradient-to-br from-[#FAF8F4] via-white to-[#F5F5F7] relative overflow-hidden">
       <div class="absolute -top-24 -right-24 w-80 h-80 bg-amber-200/20 rounded-full blur-3xl pointer-events-none"></div>
       <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
         
         <div class="lg:col-span-7 space-y-5">
           <div class="section-eyebrow">
-            <span>${getIcon('heart', 'w-3.5 h-3.5')}</span>
-            <span>${story.label}</span>
+            <span>Co-Founder &amp; Leadership</span>
           </div>
 
-          <!-- Two Sacred Letter Crests: A & I -->
-          <div class="flex items-center gap-4 pt-1 flex-wrap">
-            <div class="flex items-center gap-3">
-              <div class="heritage-crest">A</div>
-              <div class="text-xs leading-snug">
-                <div class="font-bold text-[#111214]">${story.monogram[0].label}</div>
-                <div class="text-[#6E6E73] max-w-[140px]">${story.monogram[0].desc}</div>
+          <div class="flex flex-col sm:flex-row sm:items-center gap-5 pt-1">
+            <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-[24px] overflow-hidden bg-[#111214] shadow-xl shadow-black/15 ring-1 ring-amber-500/35 shrink-0">
+              ${cf.image ? `<img src="${cf.image}" alt="${cf.name} — ${cf.role}" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />` : ''}
+              <div class="w-full h-full flex-col items-center justify-center" style="display: ${cf.image ? 'none' : 'flex'};">
+                <span class="font-serif-editorial text-3xl font-bold text-[#F3D27A]">${cf.initials}</span>
               </div>
             </div>
-            <span class="font-serif-editorial italic text-2xl text-[#9A6F1C] hidden sm:inline">&amp;</span>
-            <div class="flex items-center gap-3">
-              <div class="heritage-crest">I</div>
-              <div class="text-xs leading-snug">
-                <div class="font-bold text-[#111214]">${story.monogram[1].label}</div>
-                <div class="text-[#6E6E73] max-w-[140px]">${story.monogram[1].desc}</div>
-              </div>
+            <div>
+              <h3 class="font-serif-editorial text-3xl sm:text-4xl font-bold text-[#111214] leading-tight">
+                ${cf.name}
+              </h3>
+              <p class="text-sm font-semibold text-[#8A6010] mt-1">${cf.role} &bull; ${cf.title}</p>
+              <p class="text-xs text-[#6E6E73] mt-1">${cf.location}</p>
             </div>
           </div>
 
-          <h3 class="font-serif-editorial text-3xl sm:text-4xl font-semibold text-[#111214] leading-tight">
-            ${story.heading}
-          </h3>
-
-          <p class="text-base sm:text-lg font-medium text-[#111214] leading-relaxed">
-            ${story.meaning}
+          <p class="text-sm sm:text-base text-[#424245] leading-relaxed max-w-2xl">
+            ${cf.summary}
           </p>
 
-          <p class="text-sm sm:text-base text-[#6E6E73] leading-relaxed">
-            ${story.narrative}
-          </p>
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="tel:${telCF}" class="apple-btn-primary text-xs py-2.5 px-5 whitespace-nowrap">
+              ${getIcon('phone', 'w-4 h-4')}
+              <span>Call ${cf.phone}</span>
+            </a>
+            <a href="https://wa.me/${waCF}?text=Hello%20Dr.%20Sandeep%20Kale%2C%20our%20institution%20would%20like%20to%20enquire%20about%20a%20training%20program."
+               target="_blank" rel="noopener noreferrer"
+               class="apple-btn-secondary text-xs py-2.5 px-5 whitespace-nowrap">
+              ${getIcon('whatsapp', 'w-4 h-4')}
+              <span>WhatsApp</span>
+            </a>
+          </div>
         </div>
 
         <div class="lg:col-span-5 grid grid-cols-1 gap-3.5">
-          ${story.pillars.map((item, idx) => `
+          ${cf.pillars.map((item, idx) => `
             <div class="apple-tile-white p-5 sm:p-6 flex items-start gap-4 rounded-2xl">
               <span class="w-8 h-8 rounded-full bg-[#111214] text-[#F3D27A] flex items-center justify-center text-xs font-semibold shrink-0">
-                ${idx + 1}
+                0${idx + 1}
               </span>
               <div>
                 <div class="text-sm font-bold text-[#111214]">${item.title}</div>
@@ -165,9 +168,9 @@ export function renderTrustSection() {
             </div>
           </div>
 
-          <!-- Row 3 Full-Width (12 col): Parents Heritage Story -->
+          <!-- Row 3 Full-Width (12 col): Co-Founder Dr. Sandeep Kale -->
           <div class="md:col-span-12">
-            ${renderBrandStoryCard()}
+            ${renderCoFounderCard()}
           </div>
 
         </div>

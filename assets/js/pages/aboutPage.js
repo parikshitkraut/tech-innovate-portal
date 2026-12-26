@@ -1,7 +1,7 @@
 import { siteConfig } from '../config.js';
 import { getIcon } from '../icons.js';
 import { renderLeadershipSection } from '../components/leadership.js';
-import { renderBrandStoryCard } from '../components/trustWhy.js';
+import { renderCoFounderCard } from '../components/trustWhy.js';
 
 export function renderAboutPage() {
   return `
@@ -52,9 +52,9 @@ export function renderAboutPage() {
           </div>
         </div>
 
-        <!-- The Story Behind Our Name -->
+        <!-- Co-Founder Details: Dr. Sandeep Kale -->
         <div class="mb-5">
-          ${renderBrandStoryCard()}
+          ${renderCoFounderCard()}
         </div>
 
         <!-- Symmetrical 4-Tile Pillars Row -->

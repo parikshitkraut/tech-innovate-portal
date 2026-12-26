@@ -16,30 +16,29 @@ export const siteConfig = {
   subtitle: "Bridging the gap between academic education and modern industrial expectations through distinguished mentorship, corporate development, and employability programs.",
   foundedYear: "2024",
 
-  // 1B. BRAND HERITAGE — "A" & "I" IN HONOUR OF OUR PARENTS
-  // Replace `motherInitial` / `fatherInitial` text anytime to add full names.
-  brandStory: {
-    label: "The Story Behind Our Name",
-    heading: "Two Letters. A Lifetime of Gratitude.",
-    meaning: "“A” and “I” are the first letters of our beloved mother’s and father’s names — a sacred tribute to the foundation they built for us.",
-    narrative: "AI is not about Artificial Intelligence or technology buzzwords. It stands for the love, values, discipline, and blessings of our mother and father. Every seminar we lead, every student Pravin Sir mentors, and every institution we serve carries their grace forward with sincerity, dignity, and unwavering purpose.",
-    footnote: "“A” & “I” honour the first letters of our mother’s and father’s names — not Artificial Intelligence.",
-    monogram: [
-      { letter: "A", label: "Mother’s First Letter", desc: "Grace, compassion, and quiet strength guiding every interaction." },
-      { letter: "I", label: "Father’s First Letter", desc: "Integrity, perseverance, and timeless wisdom shaping every lesson." }
-    ],
+  // 1B. CO-FOUNDER PROFILE — DR. SANDEEP KALE
+  coFounder: {
+    name: "Dr. Sandeep Kale",
+    role: "Co-Founder",
+    title: "Institutional Admissions, Operations & Executive Liaison",
+    summary: "Driving institutional partnerships, academic coordination, and seamless on-campus workshop execution across colleges and organizations. Working alongside Pravin Sir, Dr. Sandeep Kale serves as the primary liaison for Principals, TPOs, and Heads of Departments — ensuring every training engagement is thoughtfully planned, well-coordinated, and tailored to each institution’s calendar and student goals.",
+    image: "assets/images/founder-sandeep.svg",
+    initials: "SK",
+    phone: "+91 90494 73739",
+    whatsapp: "+91 90494 73739",
+    location: "Nagpur, Maharashtra, India",
     pillars: [
       {
-        title: "Rooted in Gratitude",
-        desc: "A lasting tribute honouring our mother’s and father’s names, blessings, and sacrifices."
+        title: "Institutional Partnerships",
+        desc: "Building trusted relationships with Principals, TPOs, and HODs across Engineering, MBA, Pharmacy, and Science colleges."
       },
       {
-        title: "Guided by Values",
-        desc: "Respect, honesty, discipline, and humility at the core of every session."
+        title: "Program Coordination",
+        desc: "Managing custom schedules, batch planning, logistics, and end-to-end delivery for every on-campus drive."
       },
       {
-        title: "Dedicated to People",
-        desc: "Turning 26 years of real-world experience into life-changing clarity for students."
+        title: "Direct Executive Liaison",
+        desc: "Providing responsive phone and WhatsApp coordination from initial enquiry through post-workshop feedback."
       }
     ]
   },
@@ -387,10 +386,6 @@ export const siteConfig = {
 
   // 8. FREQUENTLY ASKED QUESTIONS FOR INSTITUTIONS
   faqs: [
-    {
-      q: "What does the name “AI” stand for?",
-      a: "“AI” does not stand for Artificial Intelligence. The letters “A” and “I” honour the first letters of our beloved mother’s and father’s names — a tribute to the values, grace, and guidance upon which every program is built."
-    },
     {
       q: "How can our college or institution arrange a training program?",
       a: "Colleges and universities can click ‘Invite Us to Your Institution’ or ‘Book a Training Session’, submit the enquiry form, or reach out directly to Pravin Sir (+91 96075 04226) or Dr. Sandeep Kale (+91 90494 73739)."

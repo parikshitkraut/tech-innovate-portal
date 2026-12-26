@@ -85,12 +85,6 @@ export function renderFooter() {
             <p class="text-xs leading-relaxed max-w-sm text-[#6E6E73]">
               ${siteConfig.companyLegalName}. ${siteConfig.tagline}.
             </p>
-
-            ${siteConfig.brandStory?.footnote ? `
-              <p class="text-xs text-[#424245] italic leading-relaxed max-w-sm border-l-2 border-[#B8860B]/50 pl-3">
-                ${siteConfig.brandStory.footnote}
-              </p>
-            ` : ''}
           </div>
 
           <div class="space-y-2.5">
