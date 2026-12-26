@@ -19,9 +19,9 @@ export function renderHero() {
             </button>
           </div>
 
-          <h1 class="apple-display text-4xl sm:text-6xl lg:text-[4.75rem] font-bold text-[#111214] tracking-tight">
-            Where potential becomes <br class="hidden sm:inline" />
-            <span class="font-serif-editorial italic font-semibold gold-gradient-text">executive presence.</span>
+          <h1 class="apple-display text-4xl sm:text-6xl lg:text-[4.6rem] font-bold text-[#111214] tracking-tight">
+            Where academic excellence <br class="hidden sm:inline" />
+            becomes <span class="font-serif-editorial italic font-semibold gold-gradient-text">executive readiness.</span>
           </h1>
 
           <p class="mt-6 text-lg sm:text-xl text-[#6E6E73] max-w-2xl mx-auto font-normal leading-relaxed tracking-tight">
@@ -91,7 +91,7 @@ export function renderHero() {
 
         <!-- Subtle Editorial Caption Under Hero Photograph -->
         <div class="mt-4 flex flex-col sm:flex-row items-center justify-between text-xs text-[#6E6E73] gap-2 px-2">
-          <span><strong class="text-[#111214]">AI</strong> — ${siteConfig.tagline}</span>
+          <span><strong class="text-[#111214]">${siteConfig.companyLegalName}</strong> &mdash; ${siteConfig.tagline}</span>
           <span>Engineering &bull; Management &bull; Pharmacy &bull; Biotechnology &bull; Corporate</span>
         </div>
 

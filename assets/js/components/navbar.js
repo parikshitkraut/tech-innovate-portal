@@ -18,7 +18,7 @@ export function renderNavbar(activePage = 'home', sfxEnabled = false) {
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex items-center justify-between h-16 gap-3">
           
-          <!-- Brand Mark: "AI" (Mother & Father's First Letters) -->
+          <!-- Brand Mark: "AI" -->
           <a href="#home" data-nav="home" class="flex items-center gap-3 group no-underline shrink-0 min-w-0">
             <div class="w-9 h-9 rounded-xl bg-[#111214] border border-amber-500/45 flex items-center justify-center shrink-0 shadow-sm transition-transform group-hover:scale-105">
               <span class="font-serif-editorial font-bold text-sm tracking-wide text-[#F3D27A]">AI</span>

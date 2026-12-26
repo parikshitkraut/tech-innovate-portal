@@ -25,7 +25,7 @@ export function renderEnquiryModal() {
             Connect With Our Training Team
           </h3>
           <p class="text-xs text-[#6E6E73] mt-1" id="modalSubtitle">
-            Arrange on-campus training, corporate workshops, or campus recruitment prep.
+            Submit your institutional details to coordinate a tailored training proposal or campus engagement.
           </p>
         </div>
 
@@ -89,11 +89,11 @@ export function renderEnquiryModal() {
               </label>
               <select name="program" id="modalProgramSelect" required class="${selectClass}">
                 <option value="">Select a Program...</option>
-                <option value="Soft Skills Training">Soft Skills Training</option>
-                <option value="Sales Training">Sales Training</option>
-                <option value="Marketing Training">Marketing Training</option>
-                <option value="Campus Placement & Interview Preparation">Campus Placement &amp; Interview Preparation</option>
-                <option value="Industry Readiness Training">Industry Readiness Training</option>
+                <option value="Soft Skills & Executive Communication">Soft Skills &amp; Executive Communication</option>
+                <option value="Commercial Sales & Negotiation">Commercial Sales &amp; Negotiation</option>
+                <option value="Strategic Marketing & Brand Management">Strategic Marketing &amp; Brand Management</option>
+                <option value="Campus Placement & Interview Readiness">Campus Placement &amp; Interview Readiness</option>
+                <option value="Industry Readiness & Corporate Transition">Industry Readiness &amp; Corporate Transition</option>
                 <option value="Comprehensive Institutional Package">Comprehensive Institutional Package</option>
                 <option value="Customized Training Requirement">Customized Training Requirement</option>
               </select>

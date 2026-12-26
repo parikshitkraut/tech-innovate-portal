@@ -31,7 +31,7 @@ export function renderAboutPage() {
                 Preparing students and professionals for modern industrial demands.
               </h2>
               <p class="text-sm sm:text-base text-[#6E6E73] leading-relaxed">
-                We eliminate the disconnect between theoretical college curricula and workplace expectations through experiential training in soft skills, sales, marketing, placement readiness, and corporate culture.
+                We bridge the divide between theoretical academic curricula and workplace expectations through disciplined, experiential training in executive communication, commercial mastery, placement readiness, and corporate governance.
               </p>
             </div>
           </div>

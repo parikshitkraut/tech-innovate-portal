@@ -11,12 +11,12 @@ export function renderLeadershipSection() {
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <div class="text-center max-w-3xl mx-auto mb-14">
-          <div class="section-eyebrow mb-3">Our Revered Mentor</div>
+          <div class="section-eyebrow mb-3">Principal Mentor &amp; Founder</div>
           <h2 class="apple-display text-3xl sm:text-5xl font-bold text-[#111214] tracking-tight">
-            Meet <span class="font-serif-editorial italic font-semibold gold-gradient-text">Pravin Sir.</span>
+            <span class="font-serif-editorial italic font-semibold gold-gradient-text">Pravin Sir</span>
           </h2>
           <p class="mt-4 text-base sm:text-lg text-[#6E6E73]">
-            ${trainer.fullName} — 26 years of industrial wisdom and five distinguished academic qualifications.
+            ${trainer.fullName} &mdash; 26 years of industrial leadership and five distinguished academic qualifications.
           </p>
         </div>
 
@@ -60,7 +60,7 @@ export function renderLeadershipSection() {
               </div>
 
               <p class="font-serif-editorial italic text-xl sm:text-2xl text-[#111214] leading-relaxed">
-                “True education begins the moment a student walks out of the classroom with confidence, character, and clarity.”
+                “True education achieves its purpose when graduates enter the professional world with competence, integrity, and quiet confidence.”
               </p>
 
               <p class="text-sm sm:text-base text-[#424245] leading-relaxed">

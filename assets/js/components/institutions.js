@@ -15,7 +15,7 @@ export function renderInstitutionsSection() {
             Tailored for every discipline.
           </h2>
           <p class="mt-4 text-base sm:text-lg text-[#6E6E73]">
-            Custom training modules crafted around the exact recruitment profiles of each college category.
+            Bespoke training modules structured around the recruitment expectations and academic priorities of each institution.
           </p>
         </div>
 
@@ -29,10 +29,10 @@ export function renderInstitutionsSection() {
           <div class="max-w-2xl mx-auto space-y-4">
             <div class="text-xs font-semibold text-[#A1A1A6] uppercase tracking-wider">For Principals, TPOs &amp; HODs</div>
             <h3 class="apple-display text-2xl sm:text-4xl font-bold text-white tracking-tight">
-              Host a high-impact campus placement workshop.
+              Commission an executive campus placement program.
             </h3>
             <p class="text-sm sm:text-base text-[#D2D2D7] leading-relaxed">
-              Equip your graduating batch with the behavioral confidence, interview structure, and industry maturity recruiters look for.
+              Equip your graduating cohort with the composure, interview articulation, and corporate readiness expected by leading recruiters.
             </p>
             <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
               <button type="button" onclick="window.openEnquiryModal('Invite Us to Your Institution')" 

@@ -3,8 +3,8 @@
  * CENTRAL WEBSITE CONFIGURATION FILE — AI
  * Corporate, Institutional & Campus Readiness Training
  * ====================================================================
- * "A" & "I" represent the first letters of our Mother's and Father's names.
- * Led by Pravin Sir (26 Years of Industrial Experience).
+ * Led by Pravin Sir (Dr. Pravin Kale) — 26 Years of Industrial Experience
+ * Co-Founded by Dr. Sandeep Kale
  */
 
 export const siteConfig = {
@@ -13,7 +13,7 @@ export const siteConfig = {
   companyShortName: "AI",
   companyLegalName: "AI Corporate & Institutional Training Solutions",
   tagline: "Brings Every Solution Towards You",
-  subtitle: "Bridging the gap between academic education and modern industrial expectations through distinguished mentorship, corporate development, and employability programs.",
+  subtitle: "Bridging academic education and contemporary industry expectations through structured leadership training, corporate development, and institutional employability programs.",
   foundedYear: "2024",
 
   // 1B. CO-FOUNDER PROFILE — DR. SANDEEP KALE
@@ -21,7 +21,7 @@ export const siteConfig = {
     name: "Dr. Sandeep Kale",
     role: "Co-Founder",
     title: "Institutional Admissions, Operations & Executive Liaison",
-    summary: "Driving institutional partnerships, academic coordination, and seamless on-campus workshop execution across colleges and organizations. Working alongside Pravin Sir, Dr. Sandeep Kale serves as the primary liaison for Principals, TPOs, and Heads of Departments — ensuring every training engagement is thoughtfully planned, well-coordinated, and tailored to each institution’s calendar and student goals.",
+    summary: "Directing institutional partnerships, academic scheduling, and seamless on-campus program execution across colleges, universities, and corporate organizations. Working in close partnership with Pravin Sir, Dr. Sandeep Kale serves as the primary point of contact for Principals, Directors, Training & Placement Officers, and Heads of Departments — ensuring every engagement is aligned with institutional objectives and academic calendars.",
     image: "assets/images/founder-sandeep.svg",
     initials: "SK",
     phone: "+91 90494 73739",
@@ -30,31 +30,31 @@ export const siteConfig = {
     pillars: [
       {
         title: "Institutional Partnerships",
-        desc: "Building trusted relationships with Principals, TPOs, and HODs across Engineering, MBA, Pharmacy, and Science colleges."
+        desc: "Cultivating long-term academic collaborations with Principals, TPOs, and department leaders across professional disciplines."
       },
       {
-        title: "Program Coordination",
-        desc: "Managing custom schedules, batch planning, logistics, and end-to-end delivery for every on-campus drive."
+        title: "Operational Excellence",
+        desc: "Overseeing curriculum scheduling, cohort allocation, workshop logistics, and end-to-end delivery standards."
       },
       {
-        title: "Direct Executive Liaison",
-        desc: "Providing responsive phone and WhatsApp coordination from initial enquiry through post-workshop feedback."
+        title: "Executive Coordination",
+        desc: "Providing dedicated phone and WhatsApp liaison from initial consultation through post-program assessment."
       }
     ]
   },
 
   // 2. MISSION & CORE OBJECTIVE
-  missionStatement: "To equip students and professionals with practical, industry-aligned competencies, bridging the divide between academic curricula and actual workplace demands.",
+  missionStatement: "To equip students and emerging professionals with disciplined, industry-aligned competencies that translate academic foundations into measurable workplace excellence.",
 
   // 3. CONTACT INFORMATION
   contact: {
     email: "contact@aitech.in",
     admissionsEmail: "training@aitech.in",
-    phone: "+91 90494 73739",                  // Dr. Sandeep Kale
-    phoneSandeep: "+91 90494 73739",           // Dr. Sandeep Kale
-    phonePravin: "+91 96075 04226",            // Pravin Sir
+    phone: "+91 90494 73739",
+    phoneSandeep: "+91 90494 73739",
+    phonePravin: "+91 96075 04226",
     altPhone: "+91 96075 04226",
-    whatsapp: "+91 90494 73739",               // Instant WhatsApp chat
+    whatsapp: "+91 90494 73739",
     whatsappPravin: "+91 96075 04226",
     address: {
       line1: "Leo Galaxy",
@@ -81,7 +81,7 @@ export const siteConfig = {
     fullName: "Dr. Pravin Kale",
     title: "Senior Corporate Trainer & Industry Consultant",
     experienceYears: "26 Years of Industrial Experience",
-    summary: "A widely respected industry mentor with multidisciplinary academic qualifications and extensive industrial exposure spanning over 26 years. Pravin Sir brings deep practical wisdom across modern corporate expectations, industrial relations, commercial marketing, technical operations, and applied sciences — helping young graduates step into the workplace with dignity, poise, and readiness.",
+    summary: "An accomplished industry leader and distinguished mentor bringing over 26 years of operational, commercial, and administrative experience alongside rare multidisciplinary qualifications. Pravin Sir provides institutions and graduates with authoritative insight into corporate expectations, industrial relations, strategic marketing, technical operations, and applied sciences — preparing candidates to transition into professional roles with poise, discipline, and competence.",
     image: "assets/images/founder-pravin.svg",
     initials: "PK",
     phone: "+91 96075 04226",
@@ -89,43 +89,43 @@ export const siteConfig = {
     academicQualifications: [
       {
         degree: "Ph.D. in Business Administration",
-        field: "Business Administration & Strategic Management",
+        field: "Strategic Management, Governance & Organizational Leadership",
         badge: "Doctorate",
         color: "from-amber-700 to-yellow-600"
       },
       {
         degree: "MBA in Marketing",
-        field: "Commercial Strategy, Sales Management & Brand Leadership",
+        field: "Commercial Strategy, Sales Architecture & Brand Positioning",
         badge: "Postgraduate",
         color: "from-slate-800 to-slate-600"
       },
       {
-        degree: "M.Sc. in Biotechnology and Biochemistry",
+        degree: "M.Sc. in Biotechnology & Biochemistry",
         field: "Life Sciences, Applied Biochemistry & Scientific Research",
         badge: "Postgraduate Science",
         color: "from-emerald-800 to-teal-700"
       },
       {
-        degree: "MIRTM – Master in Industrial Relations and Personnel Management",
-        field: "Human Resources, Labor Relations, Organizational Dynamics & Team Leadership",
+        degree: "MIRTM – Industrial Relations & Personnel Management",
+        field: "Human Capital Strategy, Workplace Relations & Organizational Behaviour",
         badge: "Industrial Relations",
         color: "from-indigo-800 to-blue-700"
       },
       {
         degree: "Diploma in Electrical Service",
-        field: "Technical Engineering, Electrical Systems & Applied Services",
+        field: "Technical Systems, Engineering Operations & Applied Infrastructure",
         badge: "Technical Engineering",
         color: "from-sky-800 to-blue-600"
       }
     ],
     expertiseAreas: [
       "Business Administration & Strategy",
-      "Marketing & Sales Mastery",
+      "Commercial Sales & Marketing",
       "Industrial Relations & Personnel Management",
       "Biotechnology & Biochemistry Applications",
       "Technical & Engineering Education",
-      "Campus Placement & Interview Grooming",
-      "Corporate Leadership & Team Etiquette"
+      "Campus Placement & Interview Readiness",
+      "Executive Leadership & Corporate Etiquette"
     ]
   },
 
@@ -133,27 +133,27 @@ export const siteConfig = {
   methodology: [
     {
       step: "01",
-      phase: "Diagnostic Assessment",
-      title: "Understand Every Cohort",
-      desc: "Evaluating student strengths, communication gaps, and recruiter profiles tailored to each institution’s branch and semester."
+      phase: "Needs Assessment",
+      title: "Cohort Diagnostics",
+      desc: "Structured evaluation of communication proficiency, domain confidence, and target recruiter profiles tailored to each academic department."
     },
     {
       step: "02",
       phase: "Executive Grooming",
-      title: "Confidence & Presence",
-      desc: "Intensive experiential modules in public speaking, body language, business communication, ethics, and personal presentation."
+      title: "Professional Presence",
+      desc: "Experiential modules cultivating articulate communication, interpersonal diplomacy, workplace ethics, and leadership comportment."
     },
     {
       step: "03",
-      phase: "Simulated Panels",
-      title: "Real-World Practice",
-      desc: "Live Group Discussions, high-pressure HR & technical mock interviews, pitch labs, and one-on-one feedback under Pravin Sir."
+      phase: "Simulated Evaluation",
+      title: "Panel-Led Practice",
+      desc: "Moderated group discussions, structured HR and technical mock interviews, and individualized feedback guided by Pravin Sir."
     },
     {
       step: "04",
-      phase: "Campus Readiness",
-      title: "Selection & Day-One Poise",
-      desc: "ATS-ready resumes, recruiter etiquette, and corporate transition coaching so graduates win offers and excel from day one."
+      phase: "Placement Readiness",
+      title: "Day-One Preparedness",
+      desc: "ATS-compliant resumes, interview protocol mastery, and corporate transition readiness designed to elevate institutional placement outcomes."
     }
   ],
 
@@ -161,102 +161,102 @@ export const siteConfig = {
   programs: [
     {
       id: "soft-skills",
-      name: "Soft Skills Training",
+      name: "Soft Skills & Executive Communication",
       category: "Professional Development",
-      badge: "Core Essential",
+      badge: "Core Foundation",
       icon: "users",
       color: "from-[#1D1D1F] to-[#424245]",
-      description: "Comprehensive personality transformation and workplace interpersonal competencies essential for dignified professional success.",
+      description: "A structured program developing articulate communication, interpersonal maturity, leadership presence, and workplace decorum essential for sustained career progression.",
       modules: [
-        "Communication skills (Verbal, Non-verbal & Written)",
-        "Leadership and teamwork dynamics",
-        "Personality development and executive presence",
-        "Professional behaviour and workplace etiquette",
-        "Time management, prioritization and goal setting",
-        "Problem-solving and strategic decision-making",
-        "Confidence building and public speaking"
+        "Verbal, non-verbal, and executive written communication",
+        "Collaborative leadership and high-trust team dynamics",
+        "Personality refinement and professional presence",
+        "Corporate etiquette, decorum, and workplace conduct",
+        "Time management, prioritization, and objective setting",
+        "Analytical problem-solving and structured decision-making",
+        "Self-assurance, composure, and public presentation"
       ],
-      targetAudience: "Engineering, MBA, Pharmacy, Science students, and early-career corporate executives.",
-      deliveryFormat: "Interactive workshops, experiential activities, behavioral simulations, and live role-plays."
+      targetAudience: "Undergraduate and postgraduate students across Engineering, MBA, Pharmacy, and Science disciplines, as well as early-career professionals.",
+      deliveryFormat: "Interactive executive workshops, experiential simulations, structured role-plays, and facilitated dialogue."
     },
     {
       id: "sales-training",
-      name: "Sales Training",
+      name: "Commercial Sales & Negotiation",
       category: "Commercial Mastery",
       badge: "High Impact",
       icon: "trending-up",
       color: "from-[#8A6010] to-[#B8860B]",
-      description: "Master modern revenue generation, client relationship pipelines, high-stakes negotiation, and strategic business development.",
+      description: "Equipping participants with disciplined consultative selling frameworks, client relationship management, persuasive negotiation, and revenue pipeline execution.",
       modules: [
-        "Modern sales techniques and structured selling strategies",
-        "Customer Relationship Management (CRM) workflows",
-        "Persuasion and negotiation skills",
-        "Client handling, objection management & rapport building",
-        "Strategic business development & pipeline management",
-        "Practical sales simulations and pitch delivery"
+        "Contemporary consultative selling frameworks and strategy",
+        "Customer Relationship Management (CRM) discipline and workflows",
+        "Principled persuasion and high-stakes negotiation",
+        "Client engagement, objection resolution, and executive rapport",
+        "Strategic business development and opportunity management",
+        "Applied sales simulations and structured pitch delivery"
       ],
-      targetAudience: "MBA marketing students, business development executives, and sales professionals.",
-      deliveryFormat: "Case-study analysis, pitch competitions, mock client negotiations, and objection handling labs."
+      targetAudience: "Management and marketing scholars, business development associates, and commercial sales teams.",
+      deliveryFormat: "Case-method analysis, pitch evaluations, simulated client negotiations, and practical objection labs."
     },
     {
       id: "marketing-training",
-      name: "Marketing Training",
+      name: "Strategic Marketing & Brand Management",
       category: "Commercial Mastery",
-      badge: "Market-Driven",
+      badge: "Market-Aligned",
       icon: "target",
       color: "from-[#0F2557] to-[#1E40AF]",
-      description: "From market dynamics and brand identity to digital awareness, consumer psychology, and modern promotional strategy.",
+      description: "Comprehensive grounding in market positioning, brand architecture, digital awareness, consumer psychology, and go-to-market execution.",
       modules: [
-        "Fundamentals of modern marketing & positioning",
-        "Digital marketing awareness & multichannel strategy",
-        "Branding, product identity and promotional campaigns",
-        "Market research techniques & competitive intelligence",
-        "Consumer behaviour analysis & decision triggers",
-        "Contemporary go-to-market strategies"
+        "Core principles of market positioning and differentiation",
+        "Digital ecosystem awareness and integrated communications",
+        "Brand identity, equity building, and campaign planning",
+        "Market research methodologies and competitive intelligence",
+        "Consumer decision-making behaviour and insights",
+        "Contemporary go-to-market planning and execution"
       ],
-      targetAudience: "Management graduates, aspiring brand managers, and commercial entrepreneurs.",
-      deliveryFormat: "Live brand audits, market research exercises, campaign design workshops, and consumer journey mapping."
+      targetAudience: "MBA graduates, aspiring brand strategists, and commercial leaders.",
+      deliveryFormat: "Structured brand audits, research exercises, strategy workshops, and consumer journey mapping."
     },
     {
       id: "campus-placement",
-      name: "Campus Placement & Interview Preparation",
+      name: "Campus Placement & Interview Readiness",
       category: "Employability & Placements",
-      badge: "Institutional Favorite",
+      badge: "Institutional Priority",
       icon: "graduation-cap",
       color: "from-emerald-800 to-teal-700",
-      description: "Rigorous end-to-end recruitment preparation to maximize institutional placement ratios and student offer conversions.",
+      description: "An end-to-end recruitment preparation framework engineered to elevate candidate confidence, interview performance, and institutional placement conversions.",
       modules: [
-        "How to confidently face campus placement drives",
-        "HR interview preparation and behavioral answers (STAR technique)",
-        "Technical interview structuring & subject domain clarity",
-        "Group Discussion (GD) techniques, moderation & leadership",
-        "Professional Resume and CV development (ATS-optimized)",
-        "Aptitude test strategies and communication preparation",
-        "One-on-one simulated mock interviews with feedback",
-        "Corporate interview etiquette, body language & dressing codes"
+        "Comprehensive orientation for campus recruitment drives",
+        "HR interview mastery using the STAR behavioural framework",
+        "Technical interview articulation and domain clarity",
+        "Group Discussion (GD) moderation, synthesis, and leadership",
+        "Professional resume and curriculum vitae design (ATS-aligned)",
+        "Aptitude strategy and concise communication under pressure",
+        "Individualized mock interview panels with written feedback",
+        "Interview etiquette, executive attire, and non-verbal poise"
       ],
-      targetAudience: "Final year and pre-final year students of Engineering, MBA, Pharmacy, and Biotechnology institutions.",
-      deliveryFormat: "Simulated campus selection drives, mock HR & technical interview panels, and personalized resume reviews."
+      targetAudience: "Pre-final and final-year cohorts in Engineering, MBA, Pharmacy, and Biotechnology institutions.",
+      deliveryFormat: "Simulated recruitment drives, formal mock interview panels, and personalized resume clinics."
     },
     {
       id: "industry-readiness",
-      name: "Industry Readiness Training",
+      name: "Industry Readiness & Corporate Transition",
       category: "Corporate Transition",
       badge: "Signature Program",
       icon: "zap",
       color: "from-slate-800 to-sky-800",
-      description: "Transitioning students from campus mindsets into proactive, disciplined, and high-performing corporate professionals.",
+      description: "Preparing graduating cohorts to transition smoothly from academic environments into accountable, high-performing corporate professionals.",
       modules: [
-        "Understanding modern industrial requirements and workplace culture",
-        "Adapting to fast-changing industrial environments and agile shifts",
-        "Managerial expectations and accountability frameworks",
-        "Industrial communication hierarchies and reporting standards",
-        "Professional ethics, confidentiality and corporate compliance",
-        "Team management, conflict resolution & cross-functional work",
-        "Industry-oriented practical knowledge and operational excellence"
+        "Understanding corporate architecture and operational benchmarks",
+        "Navigating organizational change with resilience and agility",
+        "Managerial expectations, ownership, and accountability",
+        "Formal reporting structures and cross-functional communication",
+        "Professional ethics, confidentiality, and governance standards",
+        "Team collaboration, stakeholder alignment, and conflict resolution",
+        "Applied industry perspective and operational excellence"
       ],
-      targetAudience: "Graduating students, management trainees, and newly hired industrial personnel.",
-      deliveryFormat: "Corporate cultural immersion, industrial case studies, scenario analyses, and workplace simulations."
+      targetAudience: "Graduating students, management trainees, and newly inducted corporate personnel.",
+      deliveryFormat: "Corporate immersion modules, industrial case studies, scenario evaluations, and workplace simulations."
     }
   ],
 
@@ -266,16 +266,16 @@ export const siteConfig = {
       id: "engineering",
       name: "Engineering Colleges",
       category: "Technical Institutions",
-      badge: "B.Tech / M.Tech / Poly",
+      badge: "B.Tech / M.Tech / Polytechnic",
       icon: "cpu",
       color: "from-[#0F2557] to-[#1E40AF]",
-      overview: "Bridging the gap between engineering theory and modern shop-floor, enterprise, and R&D expectations.",
+      overview: "Aligning strong technical foundations with executive communication, structured problem-solving, and modern enterprise expectations.",
       benefits: [
-        "Transforming technical knowledge into clear interview communication",
-        "Mastering Group Discussions and technical presentation skills",
-        "Understanding corporate engineering hierarchies and agile teamwork",
-        "Substantially higher conversion rates in campus placement drives",
-        "Developing confidence for top-tier multinational engineering recruitments"
+        "Translating engineering expertise into clear, persuasive interview responses",
+        "Excelling in Group Discussions and formal technical presentations",
+        "Understanding corporate engineering workflows and agile collaboration",
+        "Elevating institutional conversion rates across campus recruitment drives",
+        "Preparing candidates for leading national and multinational employers"
       ]
     },
     {
@@ -285,13 +285,13 @@ export const siteConfig = {
       badge: "MBA / PGDM / BBA",
       icon: "trending-up",
       color: "from-[#8A6010] to-[#B8860B]",
-      overview: "Sharpening business acumen, sales agility, executive presence, and commercial leadership.",
+      overview: "Refining strategic judgment, commercial acumen, executive communication, and leadership presence for future managers.",
       benefits: [
-        "Real-world sales techniques, negotiation strategies & client management",
-        "Strategic understanding of market research and consumer behavior",
-        "High-impact corporate presentation and executive communication skills",
-        "Rigorous preparation for corporate management trainee interviews",
-        "Bridging theoretical management concepts with Pravin Sir’s 26 years of industry exposure"
+        "Applied consultative selling, negotiation, and key-account management",
+        "Structured understanding of market research and consumer behaviour",
+        "Boardroom-ready presentation and executive communication standards",
+        "Intensive readiness for management trainee assessment centres",
+        "Direct exposure to Pravin Sir’s 26 years of corporate and industrial experience"
       ]
     },
     {
@@ -301,13 +301,13 @@ export const siteConfig = {
       badge: "B.Pharm / M.Pharm / Pharm.D",
       icon: "shield",
       color: "from-emerald-800 to-teal-700",
-      overview: "Aligning pharmacy graduates with pharmaceutical manufacturing, QA/QC, clinical research, and pharma sales.",
+      overview: "Preparing pharmacy scholars for excellence across manufacturing, QA/QC, clinical research, regulatory affairs, and pharmaceutical sales.",
       benefits: [
-        "Specialized pharma sales, medical detailing and physician communication",
-        "Understanding GMP, regulatory compliance & industrial documentation etiquette",
-        "Confidence building for multinational pharmaceutical placements",
-        "Workplace safety, quality ethics, and industrial reporting protocols",
-        "Grooming pharmacy students for both scientific and commercial career pathways"
+        "Specialized pharmaceutical detailing and clinician communication",
+        "Familiarity with GMP culture, compliance, and documentation discipline",
+        "Structured preparation for leading pharmaceutical recruiters",
+        "Workplace safety, quality ethics, and formal reporting standards",
+        "Career clarity spanning both scientific and commercial pharma pathways"
       ]
     },
     {
@@ -317,13 +317,13 @@ export const siteConfig = {
       badge: "B.Sc / M.Sc / B.Tech Biotech",
       icon: "atom",
       color: "from-[#1D1D1F] to-[#424245]",
-      overview: "Direct mentorship by Pravin Sir, holding an M.Sc. in Biotechnology & Biochemistry alongside 26 years of multidisciplinary industry experience.",
+      overview: "Led directly by Pravin Sir — M.Sc. in Biotechnology & Biochemistry with 26 years of multidisciplinary industrial leadership.",
       benefits: [
-        "Translating laboratory research skills into industrial biotechnology applications",
-        "Understanding quality control, bio-industrial standards, and commercial biotech",
-        "Interview preparation tailored specifically for life sciences & diagnostics recruiters",
-        "Scientific presentation, technical report writing & cross-disciplinary communication",
-        "Direct guidance on emerging career avenues across biotech, diagnostics & pharma"
+        "Translating academic laboratory competencies into industrial applications",
+        "Understanding quality standards, bio-industrial processes, and diagnostics",
+        "Interview preparation tailored for life sciences and research recruiters",
+        "Scientific presentation, technical reporting, and cross-disciplinary clarity",
+        "Informed mentorship on emerging careers across biotech and healthcare"
       ]
     },
     {
@@ -333,13 +333,13 @@ export const siteConfig = {
       badge: "Polytechnic / MCA / Science",
       icon: "layers",
       color: "from-slate-800 to-sky-800",
-      overview: "Custom-tailored institutional modules to enhance overall student employability and institutional accreditation metrics.",
+      overview: "Tailored institutional training programs designed to strengthen graduate employability and elevate accreditation outcomes.",
       benefits: [
-        "Curriculums customized to institutional strengths and regional industry demands",
-        "Complete personality grooming, corporate etiquette and communication fluency",
-        "Aptitude development, resume structuring and comprehensive mock interview drives",
-        "Measurable enhancement in institutional placement statistics and student confidence",
-        "Faculty development sessions and academic-industry synergy workshops"
+        "Curriculums calibrated to departmental strengths and regional recruiter profiles",
+        "Comprehensive personality development, etiquette, and communication fluency",
+        "Aptitude readiness, resume architecture, and simulated interview drives",
+        "Measurable improvement in placement performance and student confidence",
+        "Faculty alignment sessions supporting academia–industry synergy"
       ]
     }
   ],
@@ -350,61 +350,61 @@ export const siteConfig = {
       id: "26-years-exp",
       title: "26 Years of Industrial Experience",
       icon: "award",
-      description: "Direct mentorship by Pravin Sir grounded in over two and a half decades of actual industrial operations, leadership, and management."
+      description: "Mentorship led by Pravin Sir, informed by over two and a half decades of executive operations, administration, and commercial leadership."
     },
     {
       id: "multidisciplinary-depth",
       title: "Multidisciplinary Academic Depth",
       icon: "graduation-cap",
-      description: "Guided by qualifications spanning Ph.D. in Business Admin, MBA in Marketing, M.Sc. in Biotech/Biochem, MIRTM, and Electrical Diploma."
+      description: "Uncommon credentials spanning a Ph.D. in Business Administration, MBA in Marketing, M.Sc. in Biotech & Biochemistry, MIRTM, and Electrical Diploma."
     },
     {
       id: "placement-success",
-      title: "Proven Placement Conversion",
+      title: "Placement-Focused Architecture",
       icon: "target",
-      description: "Structured interview preparation covering HR rounds, technical domains, GDs, and professional corporate etiquette."
+      description: "Every module directly strengthens performance across aptitude screening, Group Discussions, HR panels, and technical interviews."
     },
     {
       id: "industry-alignment",
-      title: "Actual Industry Expectations",
+      title: "Authentic Corporate Alignment",
       icon: "zap",
-      description: "We eliminate the disconnect between textbook theories and what corporate hiring managers genuinely expect on day one."
+      description: "Closing the divide between academic theory and the behavioural, analytical, and ethical standards employers expect on day one."
     },
     {
       id: "institutional-customization",
-      title: "Institution-Specific Curriculums",
+      title: "Discipline-Specific Design",
       icon: "layers",
-      description: "Modules tailored specifically for Engineering, MBA, Pharmacy, and Biotechnology student profiles."
+      description: "Bespoke curriculums thoughtfully calibrated for Engineering, MBA, Pharmaceutical, and Biotechnology cohorts."
     },
     {
       id: "action-oriented",
-      title: "Interactive & Experiential",
+      title: "Experiential Methodology",
       icon: "users",
-      description: "Zero passive lecturing. Every concept is internalized through mock interviews, role-plays, case studies, and live presentations."
+      description: "Active learning grounded in mock interviews, structured case analyses, group simulations, and personalized feedback."
     }
   ],
 
   // 8. FREQUENTLY ASKED QUESTIONS FOR INSTITUTIONS
   faqs: [
     {
-      q: "How can our college or institution arrange a training program?",
-      a: "Colleges and universities can click ‘Invite Us to Your Institution’ or ‘Book a Training Session’, submit the enquiry form, or reach out directly to Pravin Sir (+91 96075 04226) or Dr. Sandeep Kale (+91 90494 73739)."
+      q: "How may our college or university schedule a training program?",
+      a: "Institutions may select ‘Invite Us to Your Institution’ or ‘Book a Training Session’ to submit a brief enquiry, or contact Pravin Sir (+91 96075 04226) or Co-Founder Dr. Sandeep Kale (+91 90494 73739) directly to discuss curriculum scope and academic dates."
     },
     {
-      q: "What makes Pravin Sir’s programs uniquely effective?",
-      a: "Pravin Sir brings a rare combination of 26 years of active industrial experience alongside multidisciplinary qualifications (Ph.D. in Business Administration, MBA in Marketing, M.Sc. in Biotechnology/Biochemistry, MIRTM, and Diploma in Electrical Service). This allows him to mentor Engineering, MBA, Pharmacy, and Science students with remarkable depth."
+      q: "What distinguishes Pravin Sir’s training methodology?",
+      a: "Pravin Sir unites 26 years of active industrial leadership with rare multidisciplinary academic credentials — Ph.D. in Business Administration, MBA in Marketing, M.Sc. in Biotechnology & Biochemistry, MIRTM, and a Diploma in Electrical Service — enabling authoritative mentorship across diverse disciplines."
     },
     {
-      q: "What is the typical format and duration of institutional workshops?",
-      a: "We conduct 1-day executive bootcamps, 2-to-3 day intensive placement acceleration workshops, as well as comprehensive semester-long modular training series tailored to pre-final and final-year students."
+      q: "What formats and durations are available for institutional cohorts?",
+      a: "Engagements range from focused one-day executive seminars and intensive 2–3 day placement readiness workshops to comprehensive semester-long modular programs aligned with your academic calendar."
     },
     {
-      q: "Can the training be customized for specific departments (e.g., Pharmacy, Biotech, Engineering)?",
-      a: "Yes. Every program is discipline-specific — pharmacy students receive pharma sales and GMP communication, while engineering and MBA students focus on GDs, commercial acuity, and corporate team dynamics."
+      q: "Can curriculums be tailored to individual academic departments?",
+      a: "Certainly. Each program is customized to departmental priorities — for example, pharmaceutical detailing and GMP standards for Pharmacy cohorts, and technical articulation, group discussions, and corporate readiness for Engineering and MBA students."
     },
     {
-      q: "Do you provide mock interviews and individualized feedback?",
-      a: "Yes. Our Campus Placement Preparation includes realistic simulated HR and technical interview panels with structured, actionable feedback for participating students."
+      q: "Are mock interviews and structured feedback included?",
+      a: "Yes. Our Campus Placement & Interview Readiness track incorporates realistic HR and technical mock interview panels, complete with constructive, individualized feedback for participating candidates."
     }
   ]
 };

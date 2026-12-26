@@ -11,11 +11,11 @@ export function renderCoursesSection(isFullPage = false) {
         <div class="text-center max-w-3xl mx-auto mb-12">
           <div class="section-eyebrow mb-3">Training Programs</div>
           <h2 class="apple-display text-3xl sm:text-5xl font-bold text-[#111214] tracking-tight">
-            Five tracks. <br class="sm:hidden" />
-            <span class="font-serif-editorial italic font-semibold gold-gradient-text">Built for employability.</span>
+            Five specialized tracks. <br class="sm:hidden" />
+            <span class="font-serif-editorial italic font-semibold gold-gradient-text">Engineered for employability.</span>
           </h2>
           <p class="mt-4 text-base sm:text-lg text-[#6E6E73]">
-            Structured curriculums engineered to turn academic knowledge into workplace confidence.
+            Disciplined curriculums crafted to translate academic preparation into measurable workplace performance.
           </p>
         </div>
 
@@ -45,15 +45,15 @@ export function renderCoursesSection(isFullPage = false) {
           ${displayPrograms.map((program, idx) => renderProgramCard(program, idx)).join('')}
         </div>
 
-        <!-- Slim Apple Customization Strip -->
+        <!-- Slim Customization Strip -->
         <div class="mt-5 apple-tile p-7 sm:p-9 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
           <div>
-            <h3 class="apple-display text-xl sm:text-2xl font-bold text-[#1D1D1F]">Need a custom syllabus for your department?</h3>
-            <p class="text-sm text-[#6E6E73] mt-1">We tailor modules for Engineering, MBA, Pharmacy, and Biotech cohorts.</p>
+            <h3 class="apple-display text-xl sm:text-2xl font-bold text-[#111214]">Require a bespoke curriculum for your department?</h3>
+            <p class="text-sm text-[#6E6E73] mt-1">Modules are individually calibrated for Engineering, MBA, Pharmacy, and Biotechnology cohorts.</p>
           </div>
           <button type="button" onclick="window.openEnquiryModal('Customized Training Program')" 
                   class="apple-btn-primary text-xs py-2.5 px-5 whitespace-nowrap shrink-0">
-            <span>Enquire For Your College</span>
+            <span>Request Institutional Proposal</span>
           </button>
         </div>
 

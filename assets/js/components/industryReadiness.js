@@ -3,38 +3,38 @@ import { getIcon } from '../icons.js';
 export function renderIndustryReadinessSection() {
   const readinessPillars = [
     {
-      title: "Industrial Requirements",
-      desc: "Demystifying corporate culture, hierarchies, operational workflows, and delivery benchmarks.",
-      badge: "Culture"
+      title: "Industrial Expectations",
+      desc: "Clarifying corporate architecture, reporting hierarchies, operational workflows, and delivery benchmarks.",
+      badge: "Governance"
     },
     {
-      title: "Agile Adaptation",
-      desc: "Building resilience, fast-learning agility, and calm response to changing markets.",
-      badge: "Mindset"
+      title: "Organizational Agility",
+      desc: "Cultivating resilience, continuous learning, and calm judgment across evolving business environments.",
+      badge: "Adaptability"
     },
     {
-      title: "Accountability",
-      desc: "Instilling ownership, proactive reporting, punctuality, and milestone discipline.",
+      title: "Professional Accountability",
+      desc: "Instilling ownership, punctual execution, disciplined reporting, and commitment to standards.",
       badge: "Ownership"
     },
     {
-      title: "Workplace Communication",
-      desc: "Formal email etiquette, executive presentations, diplomacy, and peer collaboration.",
+      title: "Executive Communication",
+      desc: "Refining formal correspondence, boardroom presentations, diplomacy, and stakeholder dialogue.",
       badge: "Expression"
     },
     {
-      title: "Ethics & Governance",
-      desc: "Internalizing confidentiality, compliance, integrity, and sound judgment.",
-      badge: "Integrity"
+      title: "Ethics & Integrity",
+      desc: "Embedding confidentiality, regulatory compliance, integrity, and principled decision-making.",
+      badge: "Standards"
     },
     {
-      title: "Team Dynamics",
-      desc: "Navigating cross-functional teams and resolving conflict constructively.",
-      badge: "Leadership"
+      title: "Collaborative Leadership",
+      desc: "Building effectiveness within cross-functional teams and resolving differences constructively.",
+      badge: "Teamwork"
     },
     {
-      title: "Practical Knowledge",
-      desc: "Grounded in Pravin Sir’s 26 years of operational and commercial leadership.",
+      title: "Applied Industry Insight",
+      desc: "Informed by Pravin Sir’s 26 years of operational, administrative, and commercial leadership.",
       badge: "26 Yrs Depth"
     }
   ];
@@ -50,7 +50,7 @@ export function renderIndustryReadinessSection() {
             to <span class="font-serif-editorial italic font-semibold gold-gradient-text">seasoned professional.</span>
           </h2>
           <p class="mt-4 text-base sm:text-lg text-[#6E6E73]">
-            Seven core competencies that prepare graduates for the daily reality of modern corporate workplaces.
+            Seven foundational competencies preparing graduates for sustained performance in contemporary workplaces.
           </p>
         </div>
 
@@ -81,10 +81,10 @@ export function renderIndustryReadinessSection() {
             <div>
               <span class="text-[11px] font-medium text-[#A1A1A6]">Outcome</span>
               <h3 class="apple-display text-xl font-bold text-white mt-2 mb-2 tracking-tight">
-                Higher offers. Lower attrition.
+                Stronger placements. Lasting performance.
               </h3>
               <p class="text-[#D2D2D7] text-xs leading-relaxed">
-                Employers pick candidates with workplace awareness and composure on day one.
+                Employers value candidates who bring composure, accountability, and workplace maturity from their first day.
               </p>
             </div>
             <div class="pt-5">

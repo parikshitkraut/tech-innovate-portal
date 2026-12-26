@@ -97,7 +97,7 @@ export function renderContactPage() {
                 Arrange a training session.
               </h2>
               <p class="text-sm text-[#6E6E73] mt-1">
-                Receive a customized curriculum proposal and schedule.
+                Submit your requirements to receive a tailored curriculum proposal and scheduling options.
               </p>
             </div>
 
@@ -147,12 +147,12 @@ export function renderContactPage() {
                   <label for="pageProgram" class="${labelClass}">Training Program <span class="text-[#0071E3]">*</span></label>
                   <select id="pageProgram" name="program" required class="${selectClass}">
                     <option value="">Select Program...</option>
-                    <option value="Soft Skills Training">Soft Skills Training</option>
-                    <option value="Sales Training">Sales Training</option>
-                    <option value="Marketing Training">Marketing Training</option>
-                    <option value="Campus Placement & Interview Preparation">Campus Placement &amp; Interview Preparation</option>
-                    <option value="Industry Readiness Training">Industry Readiness Training</option>
-                    <option value="Comprehensive Package (All Tracks)">Comprehensive Package (All Tracks)</option>
+                    <option value="Soft Skills & Executive Communication">Soft Skills &amp; Executive Communication</option>
+                    <option value="Commercial Sales & Negotiation">Commercial Sales &amp; Negotiation</option>
+                    <option value="Strategic Marketing & Brand Management">Strategic Marketing &amp; Brand Management</option>
+                    <option value="Campus Placement & Interview Readiness">Campus Placement &amp; Interview Readiness</option>
+                    <option value="Industry Readiness & Corporate Transition">Industry Readiness &amp; Corporate Transition</option>
+                    <option value="Comprehensive Institutional Package">Comprehensive Institutional Package</option>
                   </select>
                 </div>
               </div>

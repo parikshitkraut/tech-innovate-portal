@@ -16,12 +16,12 @@ export function renderCTA() {
             </div>
 
             <h2 class="apple-display text-3xl sm:text-5xl lg:text-6xl font-bold text-white tracking-tight">
-              Ready to transform <br class="hidden sm:inline" />
-              <span class="gold-gradient-text-light">your next graduating batch?</span>
+              Partner with us to elevate <br class="hidden sm:inline" />
+              <span class="gold-gradient-text-light">institutional placement excellence.</span>
             </h2>
 
             <p class="text-[#D2D2D7] text-base sm:text-lg max-w-xl mx-auto leading-relaxed">
-              Practical soft skills, sales &amp; marketing mastery, interview confidence, and day-one workplace readiness.
+              Structured executive communication, commercial mastery, interview readiness, and corporate transition programs.
             </p>
 
             <div class="pt-4 flex flex-wrap items-center justify-center gap-3">

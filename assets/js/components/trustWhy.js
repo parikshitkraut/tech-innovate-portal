@@ -78,8 +78,8 @@ export function renderTrustSection() {
         <div class="text-center max-w-3xl mx-auto mb-14">
           <div class="section-eyebrow mb-3">Our Purpose</div>
           <h2 class="apple-display text-3xl sm:text-5xl font-bold text-[#111214] tracking-tight">
-            Where academic learning meets <br class="hidden sm:inline" />
-            <span class="font-serif-editorial italic font-semibold gold-gradient-text">real-world grace.</span>
+            Where academic rigour meets <br class="hidden sm:inline" />
+            <span class="font-serif-editorial italic font-semibold gold-gradient-text">corporate distinction.</span>
           </h2>
           <p class="mt-4 text-base sm:text-lg text-[#6E6E73]">
             ${siteConfig.subtitle}
@@ -98,10 +98,10 @@ export function renderTrustSection() {
             <div class="relative z-10 h-full flex flex-col justify-end p-8 sm:p-10 text-white">
               <div class="text-xs font-semibold tracking-wider uppercase text-[#F3D27A] mb-2">Experiential Workshops</div>
               <h3 class="apple-display text-2xl sm:text-3xl font-bold text-white leading-tight max-w-lg">
-                Preparing students for day one at work with confidence.
+                Cultivating workplace confidence and professional maturity from day one.
               </h3>
               <p class="mt-3 text-sm text-white/80 max-w-lg leading-relaxed">
-                Zero passive lecturing — every cohort builds poise through live case studies, group discussions, and executive coaching led by Pravin Sir.
+                Every cohort develops practical mastery through structured case studies, moderated discussions, and executive coaching led by Pravin Sir.
               </p>
             </div>
           </div>
@@ -117,7 +117,7 @@ export function renderTrustSection() {
                 Placement Mastery.
               </h3>
               <p class="mt-4 text-[#D2D2D7] text-sm sm:text-base leading-relaxed">
-                Turning hesitation into clear articulation, structured STAR answers, and refined interview presence that wins offers from leading recruiters.
+                Transforming hesitation into articulate communication, structured behavioural responses, and composed interview presence suited to discerning corporate recruiters.
               </p>
             </div>
             <div class="mt-8 pt-6 border-t border-white/10 flex items-center justify-between">
@@ -160,10 +160,10 @@ export function renderTrustSection() {
             <div class="relative z-10 h-full flex flex-col justify-end p-8 sm:p-10 text-white">
               <div class="text-xs font-semibold tracking-wider uppercase text-[#F3D27A] mb-2">Simulated Interview Panels</div>
               <h3 class="apple-display text-2xl sm:text-3xl font-bold text-white leading-tight max-w-lg">
-                Walk into every placement drive calm, prepared, and polished.
+                Entering every placement drive composed, prepared, and articulate.
               </h3>
               <p class="mt-3 text-sm text-white/80 max-w-lg leading-relaxed">
-                Authentic mock HR and technical panels with personalized feedback on posture, tone, storytelling, and executive etiquette.
+                Authentic simulated HR and technical panels delivering individualized guidance on presence, articulation, storytelling, and corporate etiquette.
               </p>
             </div>
           </div>
@@ -181,7 +181,7 @@ export function renderTrustSection() {
             <div>
               <div class="section-eyebrow mb-2">How We Train</div>
               <h3 class="apple-display text-2xl sm:text-4xl font-bold text-[#111214]">
-                A four-phase path from classroom to career.
+                A disciplined four-phase pathway to career readiness.
               </h3>
             </div>
             <p class="text-sm text-[#6E6E73] max-w-sm">
@@ -224,7 +224,7 @@ export function renderWhyChooseUs() {
             <span class="font-serif-editorial italic font-semibold gold-gradient-text">proven industrial depth.</span>
           </h2>
           <p class="mt-4 text-base sm:text-lg text-[#6E6E73]">
-            Six pillars that separate Pravin Sir’s mentorship from ordinary classroom lectures.
+            Six institutional pillars defining the standard of Pravin Sir’s mentorship.
           </p>
         </div>
 

@@ -320,11 +320,11 @@ class App {
 
     // 2. Keyword alias matching for contextual CTA buttons
     const aliases = [
-      { keywords: ['soft skill'], value: 'Soft Skills Training' },
-      { keywords: ['sales'], value: 'Sales Training' },
-      { keywords: ['marketing'], value: 'Marketing Training' },
-      { keywords: ['placement', 'interview', 'campus recruitment'], value: 'Campus Placement & Interview Preparation' },
-      { keywords: ['industry readiness', 'readiness bootcamp'], value: 'Industry Readiness Training' },
+      { keywords: ['soft skill', 'executive communication'], value: 'Soft Skills & Executive Communication' },
+      { keywords: ['sales', 'negotiation'], value: 'Commercial Sales & Negotiation' },
+      { keywords: ['marketing', 'brand'], value: 'Strategic Marketing & Brand Management' },
+      { keywords: ['placement', 'interview', 'campus recruitment'], value: 'Campus Placement & Interview Readiness' },
+      { keywords: ['industry readiness', 'readiness bootcamp', 'corporate transition'], value: 'Industry Readiness & Corporate Transition' },
       { keywords: ['customized', 'custom'], value: 'Customized Training Requirement' },
       { keywords: ['all modules', 'comprehensive', 'institutional', 'corporate'], value: 'Comprehensive Institutional Package' }
     ];
