@@ -6,7 +6,6 @@
  * ===================================================================
  */
 
-import { icons } from './icons.js';
 import { sound } from './audio.js';
 
 export const terminalSnippets = {
@@ -55,7 +54,14 @@ export function initInteractiveTerminal() {
 
   if (!container || !commandInput) return;
 
+  let activeInterval = null;
+
   function runSnippet(key) {
+    if (activeInterval) {
+      clearInterval(activeInterval);
+      activeInterval = null;
+    }
+
     sound.playClick();
     const data = terminalSnippets[key];
     if (!data) return;
@@ -64,7 +70,13 @@ export function initInteractiveTerminal() {
     container.innerHTML = `<div class="text-slate-500 italic flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span> Executing pipeline...</div>`;
 
     let lineIndex = 0;
-    const interval = setInterval(() => {
+    activeInterval = setInterval(() => {
+      if (!document.body.contains(container)) {
+        clearInterval(activeInterval);
+        activeInterval = null;
+        return;
+      }
+
       if (lineIndex === 0) container.innerHTML = '';
 
       if (lineIndex < data.output.length) {
@@ -89,7 +101,8 @@ export function initInteractiveTerminal() {
         container.scrollTop = container.scrollHeight;
         lineIndex++;
       } else {
-        clearInterval(interval);
+        clearInterval(activeInterval);
+        activeInterval = null;
       }
     }, 180);
   }

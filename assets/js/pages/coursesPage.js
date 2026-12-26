@@ -1,105 +1,93 @@
 import { siteConfig } from '../config.js';
-import { icons, getIcon } from '../icons.js';
+import { getIcon } from '../icons.js';
 
 export function renderCoursesPage() {
+  const telPravin = siteConfig.contact.phonePravin.replace(/[^+\d]/g, '');
+
   return `
-    <div class="pt-32 pb-24 relative z-10" id="coursesPage">
+    <div class="pt-28 pb-24 relative z-10 bg-white" id="coursesPage">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <!-- Header -->
-        <div class="text-center max-w-3xl mx-auto mb-16">
-          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-mono font-semibold tracking-wider uppercase mb-4">
-            <span>Institutional & Corporate Curriculums</span>
-          </div>
-          <h1 class="apple-display text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight mb-4">
-            Professional Training Programs. <br />
-            <span class="gold-gradient-text">Engineered For Employability.</span>
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <div class="section-eyebrow mb-3">Training Programs</div>
+          <h1 class="apple-display text-4xl sm:text-6xl font-bold text-[#1D1D1F] tracking-tight">
+            Professional programs. <br />
+            <span class="apple-blue-gradient">Built for employability.</span>
           </h1>
-          <p class="text-slate-300 text-base sm:text-lg font-normal leading-relaxed tracking-tight">
-            Designed to bridge the gap between academic education and modern industrial expectations. Led by Trainer Pravin with 26 years of industrial experience.
+          <p class="mt-5 text-base sm:text-xl text-[#6E6E73] leading-relaxed">
+            Designed to bridge academic education and modern industry expectations. Led by Trainer Pravin with 26 years of industrial experience.
           </p>
         </div>
 
-        <!-- In-Depth Programs List -->
-        <div class="space-y-10">
+        <div class="space-y-6">
           ${siteConfig.programs.map((program, idx) => `
-            <div class="bento-card p-6 sm:p-10 border border-white/15 bg-[#0C122C]/90 transition-all duration-300 tilt-card">
+            <div class="apple-tile p-7 sm:p-10 tilt-card">
               <div class="hologram-glare"></div>
 
               <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start relative z-10">
                 
-                <!-- Left: Header & Meta -->
-                <div class="lg:col-span-5 space-y-4">
+                <div class="lg:col-span-5 space-y-5">
                   <div class="flex items-center gap-4">
-                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br ${program.color} p-[1px] shadow-xl shrink-0">
-                      <div class="w-full h-full bg-[#0E162F] rounded-[15px] flex items-center justify-center text-amber-300">
-                        ${getIcon(program.icon, "w-7 h-7")}
-                      </div>
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br ${program.color} text-white flex items-center justify-center shadow-sm shrink-0">
+                      ${getIcon(program.icon, "w-7 h-7")}
                     </div>
                     <div>
-                      <span class="text-xs font-mono uppercase tracking-wider text-amber-300 font-bold block">
+                      <span class="text-xs font-medium text-[#6E6E73] block">
                         Track 0${idx + 1} &bull; ${program.category}
                       </span>
-                      <h2 class="apple-display text-2xl sm:text-3xl font-bold text-white tracking-tight">
+                      <h2 class="apple-display text-2xl sm:text-3xl font-bold text-[#1D1D1F] tracking-tight">
                         ${program.name}
                       </h2>
                     </div>
                   </div>
 
-                  <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                  <p class="text-sm sm:text-base text-[#6E6E73] leading-relaxed">
                     ${program.description}
                   </p>
 
-                  <!-- Target Audience Box -->
-                  <div class="p-4 rounded-xl bg-white/[0.03] border border-white/10 space-y-1">
-                    <div class="text-xs font-mono uppercase tracking-wider text-amber-300 font-semibold flex items-center gap-1.5">
-                      <span>${icons.users}</span>
-                      <span>Target Audience:</span>
+                  <div class="grid grid-cols-1 gap-3">
+                    <div class="p-4 rounded-2xl bg-white border border-black/[0.06]">
+                      <div class="text-xs font-semibold text-[#1D1D1F] flex items-center gap-1.5 mb-1">
+                        ${getIcon('users', 'w-4 h-4 text-[#0071E3]')}
+                        <span>Target Audience</span>
+                      </div>
+                      <div class="text-xs text-[#6E6E73]">${program.targetAudience}</div>
                     </div>
-                    <div class="text-xs text-slate-300">
-                      ${program.targetAudience}
+
+                    <div class="p-4 rounded-2xl bg-white border border-black/[0.06]">
+                      <div class="text-xs font-semibold text-[#1D1D1F] flex items-center gap-1.5 mb-1">
+                        ${getIcon('zap', 'w-4 h-4 text-[#9A6F1C]')}
+                        <span>Delivery Format</span>
+                      </div>
+                      <div class="text-xs text-[#6E6E73]">${program.deliveryFormat}</div>
                     </div>
                   </div>
 
-                  <!-- Delivery Format Box -->
-                  <div class="p-4 rounded-xl bg-white/[0.03] border border-white/10 space-y-1">
-                    <div class="text-xs font-mono uppercase tracking-wider text-cyan-300 font-semibold flex items-center gap-1.5">
-                      <span>${icons.zap}</span>
-                      <span>Delivery Format:</span>
-                    </div>
-                    <div class="text-xs text-slate-300">
-                      ${program.deliveryFormat}
-                    </div>
-                  </div>
-
-                  <!-- Action Buttons -->
-                  <div class="pt-2 flex flex-wrap gap-3">
-                    <button onclick="window.openEnquiryModal('Book Program: ${program.name}')" 
-                            class="apple-btn-gold text-xs py-3 px-6 shadow-xl">
+                  <div class="pt-1 flex flex-wrap gap-3">
+                    <button type="button" onclick="window.openEnquiryModal('Book Program: ${program.name}')" 
+                            class="apple-btn-primary text-xs py-2.5 px-5">
                       <span>Book For Your Institution</span>
-                      ${icons.arrowRight}
+                      ${getIcon('arrowRight', 'w-3.5 h-3.5')}
                     </button>
-                    <a href="tel:${siteConfig.contact.phonePravin}" 
-                       class="apple-btn-secondary text-xs py-3 px-4">
-                      <span>Call Pravin: ${siteConfig.contact.phonePravin}</span>
+                    <a href="tel:${telPravin}" class="apple-btn-secondary text-xs py-2.5 px-4">
+                      <span>Call ${siteConfig.contact.phonePravin}</span>
                     </a>
                   </div>
                 </div>
 
-                <!-- Right: All Modules & Checklist -->
-                <div class="lg:col-span-7 space-y-4 lg:pl-6 lg:border-l lg:border-white/10">
-                  <div class="text-xs font-mono uppercase tracking-wider text-amber-300 font-bold flex items-center gap-2">
-                    <span>${icons.layers}</span>
-                    <span>Complete Modules & Training Curriculum (${program.modules.length}):</span>
+                <div class="lg:col-span-7 space-y-3">
+                  <div class="text-xs font-semibold text-[#1D1D1F] flex items-center gap-2 mb-3">
+                    ${getIcon('layers', 'w-4 h-4 text-[#0071E3]')}
+                    <span>Curriculum Modules (${program.modules.length})</span>
                   </div>
 
-                  <div class="space-y-2.5">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     ${program.modules.map((module, mIdx) => `
-                      <div class="p-3.5 rounded-xl bg-white/[0.03] border border-white/5 flex items-start gap-3 text-xs sm:text-sm text-slate-200">
-                        <span class="w-5 h-5 rounded-full bg-amber-500/20 text-amber-400 font-mono flex items-center justify-center shrink-0 text-[11px] font-bold mt-0.5">
+                      <div class="p-4 rounded-2xl bg-white border border-black/[0.05] flex items-start gap-3 text-xs sm:text-sm text-[#1D1D1F]">
+                        <span class="w-5 h-5 rounded-full bg-[#F5F5F7] text-[#1D1D1F] font-semibold flex items-center justify-center shrink-0 text-[10px] mt-0.5">
                           ${mIdx + 1}
                         </span>
-                        <span class="leading-snug">${module}</span>
+                        <span class="leading-snug text-[#424245]">${module}</span>
                       </div>
                     `).join('')}
                   </div>

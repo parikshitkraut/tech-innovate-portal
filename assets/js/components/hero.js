@@ -1,214 +1,155 @@
 import { siteConfig } from '../config.js';
-import { icons } from '../icons.js';
+import { getIcon } from '../icons.js';
 
 export function renderHero() {
   return `
-    <section class="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden" id="hero">
+    <section class="relative pt-28 pb-16 md:pt-36 md:pb-24 overflow-hidden" id="hero">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
-        <!-- Executive Badge Announcement -->
-        <div class="flex justify-center mb-6 px-2">
-          <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs sm:text-sm font-semibold tracking-tight shadow-lg shadow-amber-500/5 cursor-pointer hover:bg-amber-500/15 transition-all"
-               onclick="window.openEnquiryModal('Invite Us to Your Institution')">
-            <span class="w-2.5 h-2.5 rounded-full bg-amber-400 animate-ping shrink-0"></span>
-            <span>Bridging Academic Education & Industrial Expectations</span>
-            <span class="text-amber-400 text-xs hidden sm:inline">&bull; 26 Years of Industrial Experience</span>
-            <span class="text-amber-400 text-xs ml-1">${icons.arrowRight}</span>
+        <!-- Centered Keynote Hero -->
+        <div class="text-center max-w-4xl mx-auto">
+          <div class="mb-5">
+            <button type="button"
+                 class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F5F5F7] border border-black/[0.06] text-xs font-medium text-[#1D1D1F] hover:bg-[#E8E8ED] transition-colors"
+                 onclick="window.openEnquiryModal('Invite Us to Your Institution')">
+              <span class="w-1.5 h-1.5 rounded-full bg-[#0071E3] shrink-0"></span>
+              <span>Academic-to-Industry Training</span>
+              <span class="text-[#6E6E73] hidden sm:inline">&bull; 26 Years Industrial Experience</span>
+              <span class="text-[#0066CC] flex items-center">${getIcon('chevronRight', 'w-3.5 h-3.5')}</span>
+            </button>
           </div>
-        </div>
 
-        <!-- Main Display Headline -->
-        <div class="text-center max-w-4xl mx-auto space-y-5">
-          <h1 class="apple-display text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-[1.08]">
-            Bridge The Academic Gap. <br />
-            <span class="gold-gradient-text">Build Industry-Ready Talent.</span>
+          <h1 class="apple-display text-4xl sm:text-6xl md:text-7xl font-bold text-[#1D1D1F] tracking-tight">
+            Bridge the gap. <br />
+            <span class="apple-blue-gradient">Build what’s next.</span>
           </h1>
 
-          <p class="text-base sm:text-xl text-slate-300 max-w-3xl mx-auto font-normal leading-relaxed tracking-tight">
+          <p class="mt-6 text-lg sm:text-xl text-[#6E6E73] max-w-2xl mx-auto font-normal leading-relaxed tracking-tight">
             ${siteConfig.subtitle}
           </p>
 
-          <!-- Core Call to Action Buttons -->
-          <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 pt-4">
-            <button onclick="window.openEnquiryModal('Invite Us to Your Institution')" 
-                    class="apple-btn-gold w-full sm:w-auto text-sm sm:text-base py-3.5 px-7">
+          <!-- Clean Apple Action Row -->
+          <div class="mt-8 flex flex-col sm:flex-row sm:flex-wrap items-center justify-center gap-3.5">
+            <button type="button" onclick="window.openEnquiryModal('Invite Us to Your Institution')" 
+                    class="apple-btn-primary w-full sm:w-auto py-3 px-6 whitespace-nowrap">
               <span>Invite Us to Your Institution</span>
-              ${icons.arrowRight}
             </button>
-            <button onclick="window.openEnquiryModal('Book a Training Session')" 
-                    class="apple-btn-primary w-full sm:w-auto text-sm sm:text-base py-3.5 px-7">
+            <button type="button" onclick="window.openEnquiryModal('Book a Training Session')" 
+                    class="apple-btn-secondary w-full sm:w-auto py-3 px-6 whitespace-nowrap">
+              ${getIcon('calendar', 'w-4 h-4')}
               <span>Book a Training Session</span>
-              ${icons.calendar || icons.zap}
             </button>
-            <button onclick="window.openEnquiryModal('Contact for Campus Placement Training')" 
-                    class="apple-btn-secondary w-full sm:w-auto text-sm sm:text-base py-3.5 px-6">
+          </div>
+
+          <div class="mt-4 flex items-center justify-center gap-5 text-sm flex-wrap">
+            <button type="button" onclick="window.openEnquiryModal('Contact for Campus Placement Training')" class="apple-link">
               <span>Campus Placement Training</span>
-              ${icons.graduationCap}
+              ${getIcon('chevronRight', 'w-4 h-4')}
             </button>
-          </div>
-
-          <!-- Secondary Quick Action Links -->
-          <div class="flex items-center justify-center gap-6 pt-2 text-xs font-medium text-slate-400">
-            <button onclick="window.openEnquiryModal('Enquire About Corporate Training')" class="hover:text-amber-300 transition-colors flex items-center gap-1.5 underline decoration-slate-600 underline-offset-4">
-              <span>Enquire About Corporate Training</span>
-              <span>&rarr;</span>
-            </button>
-            <span class="text-slate-600">&bull;</span>
-            <a href="#trainer" class="hover:text-amber-300 transition-colors flex items-center gap-1.5 underline decoration-slate-600 underline-offset-4">
-              <span>Meet Trainer Pravin (26 Yrs Exp)</span>
-              <span>&darr;</span>
+            <a href="#trainer" class="apple-link">
+              <span>Meet Trainer Pravin</span>
+              ${getIcon('chevronRight', 'w-4 h-4')}
             </a>
-          </div>
-
-          <!-- Key Institutional Impact Metrics -->
-          <div class="pt-10 grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 max-w-4xl mx-auto border-t border-white/10">
-            <div class="p-3 rounded-2xl bg-white/[0.02] border border-white/5">
-              <div class="spec-number text-2xl sm:text-4xl text-amber-300 font-bold">26 Yrs</div>
-              <div class="text-xs sm:text-sm text-slate-300 mt-1 font-semibold">Industrial Experience</div>
-              <div class="text-[11px] text-slate-400">Direct Senior Leadership</div>
-            </div>
-            <div class="p-3 rounded-2xl bg-white/[0.02] border border-white/5">
-              <div class="spec-number text-2xl sm:text-4xl text-white font-bold">5 Tracks</div>
-              <div class="text-xs sm:text-sm text-slate-300 mt-1 font-semibold">Training Programs</div>
-              <div class="text-[11px] text-slate-400">Soft Skills to Placement</div>
-            </div>
-            <div class="p-3 rounded-2xl bg-white/[0.02] border border-white/5">
-              <div class="spec-number text-2xl sm:text-4xl text-cyan-400 font-bold">5 Types</div>
-              <div class="text-xs sm:text-sm text-slate-300 mt-1 font-semibold">Target Institutions</div>
-              <div class="text-[11px] text-slate-400">Engg, MBA, Pharma & Biotech</div>
-            </div>
-            <div class="p-3 rounded-2xl bg-white/[0.02] border border-white/5">
-              <div class="spec-number text-2xl sm:text-4xl text-emerald-400 font-bold">100%</div>
-              <div class="text-xs sm:text-sm text-slate-300 mt-1 font-semibold">Industry Aligned</div>
-              <div class="text-[11px] text-slate-400">Placement Conversion Focus</div>
-            </div>
           </div>
         </div>
 
-        <!-- Institutional Showcase Interactive Window -->
-        <div class="mt-14 max-w-5xl mx-auto relative">
-          
-          <!-- Outer Ambient Glow Aura -->
-          <div class="absolute -inset-4 bg-gradient-to-r from-amber-500/20 via-blue-600/20 to-cyan-400/20 rounded-[2.5rem] blur-3xl -z-10 opacity-60"></div>
+        <!-- Apple Bento Grid: 4 Equal Metric Tiles -->
+        <div class="mt-16 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+          <div class="apple-tile p-6 sm:p-8 text-center">
+            <div class="spec-number text-3xl sm:text-5xl text-[#1D1D1F]">26<span class="text-[#0071E3]">+</span></div>
+            <div class="text-sm font-semibold text-[#1D1D1F] mt-2">Years Experience</div>
+            <div class="text-xs text-[#6E6E73] mt-0.5">Industrial Leadership</div>
+          </div>
+          <div class="apple-tile p-6 sm:p-8 text-center">
+            <div class="spec-number text-3xl sm:text-5xl text-[#1D1D1F]">5</div>
+            <div class="text-sm font-semibold text-[#1D1D1F] mt-2">Core Tracks</div>
+            <div class="text-xs text-[#6E6E73] mt-0.5">Soft Skills to Placement</div>
+          </div>
+          <div class="apple-tile p-6 sm:p-8 text-center">
+            <div class="spec-number text-3xl sm:text-5xl text-[#1D1D1F]">5</div>
+            <div class="text-sm font-semibold text-[#1D1D1F] mt-2">Institution Types</div>
+            <div class="text-xs text-[#6E6E73] mt-0.5">Engg, MBA, Pharma, Biotech</div>
+          </div>
+          <div class="apple-tile p-6 sm:p-8 text-center">
+            <div class="spec-number text-3xl sm:text-5xl text-[#1D1D1F]">100<span class="text-[#0071E3]">%</span></div>
+            <div class="text-sm font-semibold text-[#1D1D1F] mt-2">Industry Aligned</div>
+            <div class="text-xs text-[#6E6E73] mt-0.5">Placement Conversion Focus</div>
+          </div>
+        </div>
 
-          <!-- Studio Chassis Card -->
-          <div class="bento-card p-6 sm:p-8 md:p-10 border border-white/15 shadow-2xl relative overflow-hidden bg-[#0A0F24]/90">
-            <div class="hologram-glare"></div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
-              
-              <!-- Left: Target Institutions Radar -->
-              <div class="lg:col-span-5 flex flex-col items-center justify-center text-center">
-                <div class="tech-cube-wrapper scale-90 sm:scale-100 my-2">
-                  <div class="tech-ring-1" style="border-color: rgba(212, 175, 55, 0.4);"></div>
-                  <div class="tech-ring-2" style="border-color: rgba(56, 107, 255, 0.4);"></div>
-                  
-                  <!-- Central Glowing Core -->
-                  <div class="tech-core bg-[#0E162F] border border-amber-400/40">
-                    <div class="text-center p-3">
-                      <div class="text-amber-400 mx-auto mb-1 flex justify-center">
-                        ${icons.award}
-                      </div>
-                      <div class="text-xs font-mono font-bold tracking-wider text-white">INDUSTRY</div>
-                      <div class="text-[9px] font-mono text-amber-300 font-semibold">READINESS CORE</div>
+        <!-- Wide Apple Feature Bento Tile -->
+        <div class="mt-5 apple-tile p-7 sm:p-10 md:p-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            
+            <!-- Left Orbit Visual -->
+            <div class="lg:col-span-5 flex flex-col items-center justify-center">
+              <div class="tech-cube-wrapper scale-90 sm:scale-100">
+                <div class="tech-ring-1"></div>
+                <div class="tech-ring-2"></div>
+                
+                <div class="tech-core">
+                  <div class="text-center p-3">
+                    <div class="text-white mx-auto mb-1.5 flex justify-center">
+                      ${getIcon('award', 'w-7 h-7')}
                     </div>
-                  </div>
-
-                  <!-- Floating Badges representing the 5 key focus sectors -->
-                  <div class="floating-badge badge-top-left" style="border-color: rgba(56, 107, 255, 0.4);">
-                    <span class="w-2 h-2 rounded-full bg-blue-400 animate-pulse"></span>
-                    <span class="text-white font-bold font-mono text-xs">Engineering</span>
-                  </div>
-
-                  <div class="floating-badge badge-top-right" style="border-color: rgba(212, 175, 55, 0.4);">
-                    <span class="text-amber-400">${icons.trendingUp}</span>
-                    <span class="text-white font-bold font-mono text-xs">MBA & Mgmt</span>
-                  </div>
-
-                  <div class="floating-badge badge-bottom-left" style="border-color: rgba(16, 185, 129, 0.4);">
-                    <span class="text-emerald-400">${icons.shield}</span>
-                    <span class="text-white font-bold font-mono text-xs">Pharmacy</span>
-                  </div>
-
-                  <div class="floating-badge badge-bottom-right" style="border-color: rgba(168, 85, 247, 0.4);">
-                    <span class="text-purple-400">${icons.atom}</span>
-                    <span class="text-white font-bold font-mono text-xs">Biotech/Biochem</span>
+                    <div class="text-[11px] font-semibold tracking-wider text-white uppercase">Industry</div>
+                    <div class="text-[10px] text-[#A1A1A6] tracking-wide">Readiness</div>
                   </div>
                 </div>
 
-                <div class="mt-4 text-xs font-mono text-amber-300/90 flex items-center gap-2">
-                  <span class="w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
-                  <span>BRIDGING CAMPUS TO CORPORATE</span>
+                <div class="floating-badge badge-top-left">
+                  <span class="w-2 h-2 rounded-full bg-[#0071E3]"></span>
+                  <span>Engineering</span>
+                </div>
+                <div class="floating-badge badge-top-right">
+                  <span class="text-[#9A6F1C]">${getIcon('trendingUp', 'w-3.5 h-3.5')}</span>
+                  <span>MBA</span>
+                </div>
+                <div class="floating-badge badge-bottom-left">
+                  <span class="text-emerald-600">${getIcon('shield', 'w-3.5 h-3.5')}</span>
+                  <span>Pharmacy</span>
+                </div>
+                <div class="floating-badge badge-bottom-right">
+                  <span class="text-violet-600">${getIcon('atom', 'w-3.5 h-3.5')}</span>
+                  <span>Biotech</span>
                 </div>
               </div>
-
-              <!-- Right: Academic vs Industry Comparison Terminal -->
-              <div class="lg:col-span-7 flex flex-col justify-between">
-                <div>
-                  <div class="flex items-center justify-between pb-3 mb-4 border-b border-white/10 text-xs font-mono">
-                    <span class="text-amber-300 font-semibold flex items-center gap-1.5">
-                      <span class="w-2 h-2 rounded-full bg-amber-400"></span>
-                      THE CORE CHALLENGE & OUR SOLUTION
-                    </span>
-                    <span class="text-slate-400 text-[11px]">Academic-Industry Bridge</span>
-                  </div>
-
-                  <div class="space-y-3">
-                    <div class="p-3.5 rounded-xl bg-rose-500/10 border border-rose-500/20">
-                      <div class="text-xs font-bold font-mono text-rose-300 uppercase tracking-wider mb-1 flex items-center gap-1.5">
-                        <span class="w-1.5 h-1.5 rounded-full bg-rose-400"></span>
-                        Academic Challenge Today:
-                      </div>
-                      <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                        Curriculums emphasize theoretical syllabi, leaving students unfamiliar with actual workplace expectations, client handling, corporate interview etiquette, and corporate communication hierarchies.
-                      </p>
-                    </div>
-
-                    <div class="p-3.5 rounded-xl bg-emerald-500/10 border border-emerald-500/25">
-                      <div class="text-xs font-bold font-mono text-emerald-300 uppercase tracking-wider mb-1 flex items-center gap-1.5">
-                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-                        AI Tech Industry Transformation:
-                      </div>
-                      <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                        Direct training by Trainer Pravin (26 years industrial experience), instilling modern workplace readiness, STAR-based interview performance, high-impact sales/marketing techniques, and professional behaviour.
-                      </p>
-                    </div>
-                  </div>
-
-                  <!-- Quick Institutional Highlights -->
-                  <div class="grid grid-cols-2 gap-2 mt-4 text-[11px] font-mono text-slate-300">
-                    <div class="flex items-center gap-1.5">
-                      <span class="text-amber-400">&check;</span>
-                      <span>Mock HR & Technical Panels</span>
-                    </div>
-                    <div class="flex items-center gap-1.5">
-                      <span class="text-amber-400">&check;</span>
-                      <span>Resume & CV Transformation</span>
-                    </div>
-                    <div class="flex items-center gap-1.5">
-                      <span class="text-amber-400">&check;</span>
-                      <span>Group Discussion Mastery</span>
-                    </div>
-                    <div class="flex items-center gap-1.5">
-                      <span class="text-amber-400">&check;</span>
-                      <span>Workplace Ethics & Etiquette</span>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
-                  <div class="text-xs text-slate-400">
-                    Interested in an on-campus seminar or workshop?
-                  </div>
-                  <button onclick="window.openEnquiryModal('Invite Us to Your Institution')" 
-                          class="apple-btn-gold text-xs py-2 px-4">
-                    <span>Invite Us &rarr;</span>
-                  </button>
-                </div>
-
-              </div>
-
             </div>
+
+            <!-- Right Two-Card Comparison Stack -->
+            <div class="lg:col-span-7 space-y-4">
+              <div class="flex items-center justify-between flex-wrap gap-2">
+                <span class="text-xs font-semibold text-[#6E6E73] uppercase tracking-wider">Academic–Industry Bridge</span>
+                <span class="text-xs font-medium text-[#0066CC]">Campus to Corporate</span>
+              </div>
+
+              <h2 class="apple-display text-2xl sm:text-4xl font-bold text-[#1D1D1F] tracking-tight">
+                Designed for how modern workplaces actually hire.
+              </h2>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                <div class="apple-tile-white p-5">
+                  <div class="text-xs font-semibold text-rose-600 mb-2">The Challenge</div>
+                  <p class="text-sm text-[#6E6E73] leading-relaxed">
+                    Academic syllabi prioritize theory, leaving graduates underprepared for real client handling, interviews, and workplace hierarchies.
+                  </p>
+                </div>
+                <div class="apple-tile-white p-5">
+                  <div class="text-xs font-semibold text-emerald-700 mb-2">Our Transformation</div>
+                  <p class="text-sm text-[#6E6E73] leading-relaxed">
+                    Mentorship grounded in 26 years of industrial experience — building STAR interview skills, commercial acumen, and day-one readiness.
+                  </p>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-2 gap-2.5 pt-2 text-xs font-medium text-[#1D1D1F]">
+                <div class="flex items-center gap-2"><span class="text-[#0071E3]">&check;</span> Mock HR &amp; Technical Panels</div>
+                <div class="flex items-center gap-2"><span class="text-[#0071E3]">&check;</span> ATS Resume Transformation</div>
+                <div class="flex items-center gap-2"><span class="text-[#0071E3]">&check;</span> Group Discussion Mastery</div>
+                <div class="flex items-center gap-2"><span class="text-[#0071E3]">&check;</span> Corporate Ethics &amp; Etiquette</div>
+              </div>
+            </div>
+
           </div>
         </div>
 

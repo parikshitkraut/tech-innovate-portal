@@ -15,18 +15,7 @@ This is an agency-grade, modern, and futuristic web platform built for an IT ser
 
 You have multiple convenient ways to run this website:
 
-### Method A: Immediate Zero-Installation (Recommended for Beginners)
-1. Navigate to the project folder:
-   `C:\Users\shewa\.gemini\antigravity\scratch\tech-innovate-portal\`
-2. Double-click **`index.html`** to open it directly in any web browser (Google Chrome, Microsoft Edge, Brave, Firefox, etc.).
-3. The website will load instantly with full animations, navigation, filters, and modals!
-
-### Method B: Using VS Code Live Server
-1. Open this folder in **Visual Studio Code** or **Antigravity**.
-2. If you have the **Live Server** extension installed, right-click `index.html` and choose **"Open with Live Server"**.
-3. It will run on `http://127.0.0.1:5500`.
-
-### Method C: Using Vite / Node.js (When Node.js is installed)
+### Method A: Using Vite / Node.js (Recommended)
 ```bash
 # 1. Open terminal in the project directory
 cd "C:\Users\shewa\.gemini\antigravity\scratch\tech-innovate-portal"
@@ -39,7 +28,12 @@ npm run dev
 
 # 4. Build for production
 npm run build
+
+# 5. Preview production build locally
+npm run preview
 ```
+
+> Note: Opening `index.html` directly over `file://` is blocked by browser CORS rules for ES modules (`<script type="module">`) and will not compile Tailwind CSS. Always run the site via Vite (`npm run dev` or `npm run preview`) or deploy the built `dist/` folder.
 
 ---
 

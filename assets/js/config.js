@@ -14,6 +14,31 @@ export const siteConfig = {
   subtitle: "Bridging the gap between academic education and modern industrial expectations through professional training, corporate development, and employability programs.",
   foundedYear: "2024",
 
+  // 1B. BRAND HERITAGE — THE MEANING BEHIND "AI"
+  // "AI" honors our founder's parents (NOT Artificial Intelligence).
+  // Edit `meaning` or `narrative` below anytime to add their full names.
+  brandStory: {
+    label: "The Story Behind Our Name",
+    heading: "Named With Gratitude. Built On Values.",
+    meaning: "“AI” in AI Tech does not stand for Artificial Intelligence — it is a heartfelt tribute carrying the names of our beloved parents.",
+    narrative: "Every program we deliver, every student we mentor, and every institution we partner with stands on the timeless values our parents taught us: honesty, discipline, humility, and the courage to keep learning. Carrying their names forward is our promise to serve every learner and institution with genuine care and excellence.",
+    footnote: "“AI” proudly honours our parents’ names — not Artificial Intelligence.",
+    pillars: [
+      {
+        title: "Rooted in Gratitude",
+        desc: "A lasting tribute to our parents’ love, blessings, and lifelong support."
+      },
+      {
+        title: "Guided by Values",
+        desc: "Integrity, respect, and sincerity at the heart of every training session."
+      },
+      {
+        title: "Sharing Knowledge",
+        desc: "Turning decades of real-world experience into practical wisdom for students."
+      }
+    ]
+  },
+
   // 2. MISSION & CORE OBJECTIVE
   missionStatement: "To equip students and professionals with practical, industry-aligned competencies, bridging the divide between academic curricula and actual workplace demands.",
   

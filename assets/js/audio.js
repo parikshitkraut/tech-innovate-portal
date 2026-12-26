@@ -31,7 +31,7 @@ class SoundController {
       this.init();
     }
     if (this.ctx && this.ctx.state === 'suspended') {
-      this.ctx.resume();
+      this.ctx.resume().catch(() => {});
     }
     this.enabled = !this.enabled;
     if (this.enabled) {
@@ -86,7 +86,7 @@ class SoundController {
 
   // Sci-Fi Warp Chime (for page switch / modal open)
   playWarp() {
-    if (!this.ctx) return;
+    if (!this.enabled || !this.ctx) return;
     try {
       const now = this.ctx.currentTime;
       const osc = this.ctx.createOscillator();
