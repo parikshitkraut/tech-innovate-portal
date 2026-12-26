@@ -376,11 +376,14 @@
 }
 
 .apple-blue-gradient {
-  background: linear-gradient(135deg, #111214 0%, #3F3F46 48%, #9A6F1C 100%);
+  background: linear-gradient(125deg, #0A2259 0%, #0055CC 38%, #0A7AFF 72%, #2997FF 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
   display: inline-block;
+  padding-bottom: 0.08em;
+  padding-right: 0.06em;
+  filter: drop-shadow(0 6px 18px rgba(0, 85, 204, 0.14));
 }
 
 .section-eyebrow {

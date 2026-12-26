@@ -12,7 +12,7 @@ export function renderCoursesPage() {
           <div class="section-eyebrow mb-3">Training Programs</div>
           <h1 class="apple-display text-4xl sm:text-6xl font-bold text-[#111214] tracking-tight">
             Executive programs. <br />
-            <span class="font-serif-editorial italic font-semibold gold-gradient-text">Engineered for employability.</span>
+            <span class="font-serif-editorial italic font-semibold apple-blue-gradient">Engineered for employability.</span>
           </h1>
           <p class="mt-5 text-base sm:text-xl text-[#6E6E73] leading-relaxed">
             Structured to align academic education with contemporary corporate expectations, under the mentorship of Pravin Sir (26 years of industrial experience).

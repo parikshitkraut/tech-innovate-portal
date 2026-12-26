@@ -18,7 +18,7 @@ export function renderContactPage() {
           <div class="section-eyebrow mb-3">Contact &amp; Booking</div>
           <h1 class="apple-display text-4xl sm:text-6xl font-bold text-[#111214] tracking-tight">
             Connect with our <br />
-            <span class="font-serif-editorial italic font-semibold gold-gradient-text">training desk.</span>
+            <span class="font-serif-editorial italic font-semibold apple-blue-gradient">training desk.</span>
           </h1>
           <p class="mt-5 text-base sm:text-xl text-[#6E6E73] leading-relaxed">
             Schedule an on-campus placement drive, corporate workshop, or customized training program.

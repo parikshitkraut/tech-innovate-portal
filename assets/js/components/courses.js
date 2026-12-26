@@ -12,7 +12,7 @@ export function renderCoursesSection(isFullPage = false) {
           <div class="section-eyebrow mb-3">Training Programs</div>
           <h2 class="apple-display text-3xl sm:text-5xl font-bold text-[#111214] tracking-tight">
             Five specialized tracks. <br class="sm:hidden" />
-            <span class="font-serif-editorial italic font-semibold gold-gradient-text">Engineered for employability.</span>
+            <span class="font-serif-editorial italic font-semibold apple-blue-gradient">Engineered for employability.</span>
           </h2>
           <p class="mt-4 text-base sm:text-lg text-[#6E6E73]">
             Disciplined curriculums crafted to translate academic preparation into measurable workplace performance.

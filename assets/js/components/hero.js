@@ -7,7 +7,7 @@ export function renderHero() {
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         <!-- Executive Keynote Header -->
-        <div class="text-center max-w-4xl mx-auto">
+        <div class="text-center max-w-5xl mx-auto">
           <div class="mb-5">
             <button type="button"
                  class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-[#FAF8F4] border border-amber-700/20 text-xs font-medium text-[#111214] hover:border-amber-700/40 transition-colors shadow-sm"
@@ -19,9 +19,9 @@ export function renderHero() {
             </button>
           </div>
 
-          <h1 class="apple-display text-4xl sm:text-6xl lg:text-[4.6rem] font-bold text-[#111214] tracking-tight">
-            Where academic excellence <br class="hidden sm:inline" />
-            becomes <span class="font-serif-editorial italic font-semibold gold-gradient-text">executive readiness.</span>
+          <h1 class="apple-display text-4xl sm:text-5xl lg:text-[4.15rem] font-bold text-[#111214] tracking-tight">
+            Where academic excellence <br class="hidden md:inline" />
+            becomes <span class="font-serif-editorial italic font-semibold apple-blue-gradient">executive readiness.</span>
           </h1>
 
           <p class="mt-6 text-lg sm:text-xl text-[#6E6E73] max-w-2xl mx-auto font-normal leading-relaxed tracking-tight">

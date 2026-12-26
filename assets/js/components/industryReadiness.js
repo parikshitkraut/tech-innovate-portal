@@ -47,7 +47,7 @@ export function renderIndustryReadinessSection() {
           <div class="section-eyebrow mb-3">Industry Readiness</div>
           <h2 class="apple-display text-3xl sm:text-5xl font-bold text-[#111214] tracking-tight">
             From student mindset <br class="hidden sm:inline" />
-            to <span class="font-serif-editorial italic font-semibold gold-gradient-text">seasoned professional.</span>
+            to <span class="font-serif-editorial italic font-semibold apple-blue-gradient">seasoned professional.</span>
           </h2>
           <p class="mt-4 text-base sm:text-lg text-[#6E6E73]">
             Seven foundational competencies preparing graduates for sustained performance in contemporary workplaces.
