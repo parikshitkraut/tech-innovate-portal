@@ -16,9 +16,9 @@ export function renderContactPage() {
         
         <div class="text-center max-w-3xl mx-auto mb-14">
           <div class="section-eyebrow mb-3">Contact &amp; Booking</div>
-          <h1 class="apple-display text-4xl sm:text-6xl font-bold text-[#1D1D1F] tracking-tight">
+          <h1 class="apple-display text-4xl sm:text-6xl font-bold text-[#111214] tracking-tight">
             Connect with our <br />
-            <span class="apple-blue-gradient">training desk.</span>
+            <span class="font-serif-editorial italic font-semibold gold-gradient-text">training desk.</span>
           </h1>
           <p class="mt-5 text-base sm:text-xl text-[#6E6E73] leading-relaxed">
             Schedule an on-campus placement drive, corporate workshop, or customized training program.
@@ -35,23 +35,23 @@ export function renderContactPage() {
                 P
               </div>
               <div class="space-y-0.5">
-                <div class="text-xs font-semibold text-[#6E6E73]">Senior Corporate Trainer</div>
-                <div class="text-base font-bold text-[#1D1D1F]">Trainer Pravin</div>
-                <a href="tel:${telPravin}" class="text-[#0066CC] font-semibold text-base hover:underline block pt-0.5">
+                <div class="text-xs font-semibold text-[#8A6010]">Senior Corporate Trainer &amp; Mentor</div>
+                <div class="text-base font-serif-editorial font-bold text-[#111214]">Pravin Sir</div>
+                <a href="tel:${telPravin}" class="text-[#8A6010] font-semibold text-base hover:underline block pt-0.5">
                   ${siteConfig.contact.phonePravin}
                 </a>
-                <div class="text-xs text-[#6E6E73]">26 Years Industrial Experience</div>
+                <div class="text-xs text-[#6E6E73]">Dr. Pravin Kale &bull; 26 Years Industrial Experience</div>
               </div>
             </div>
 
             <div class="apple-tile p-6 flex items-start gap-4">
-              <div class="w-12 h-12 rounded-2xl bg-[#0071E3] text-white flex items-center justify-center shrink-0 font-bold text-sm">
+              <div class="w-12 h-12 rounded-2xl bg-[#9A6F1C] text-white flex items-center justify-center shrink-0 font-bold text-sm">
                 SK
               </div>
               <div class="space-y-0.5">
                 <div class="text-xs font-semibold text-[#6E6E73]">Admissions &amp; Coordination</div>
-                <div class="text-base font-bold text-[#1D1D1F]">Dr. Sandeep Kale</div>
-                <a href="tel:${telSandeep}" class="text-[#0066CC] font-semibold text-base hover:underline block pt-0.5">
+                <div class="text-base font-bold text-[#111214]">Dr. Sandeep Kale</div>
+                <a href="tel:${telSandeep}" class="text-[#8A6010] font-semibold text-base hover:underline block pt-0.5">
                   ${siteConfig.contact.phoneSandeep}
                 </a>
                 <div class="text-xs text-[#6E6E73]">Operations &amp; Executive Liaison</div>

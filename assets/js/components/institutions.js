@@ -36,11 +36,11 @@ export function renderInstitutionsSection() {
             </p>
             <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
               <button type="button" onclick="window.openEnquiryModal('Invite Us to Your Institution')" 
-                      class="apple-btn-primary text-sm py-3 px-6 whitespace-nowrap">
+                      class="apple-btn-gold text-sm py-3 px-6 whitespace-nowrap">
                 <span>Invite Us to Your Institution</span>
               </button>
               <a href="tel:${telPravin}" class="executive-btn-light text-sm py-3 px-6 whitespace-nowrap">
-                <span>Call ${siteConfig.contact.phonePravin}</span>
+                <span>Call Pravin Sir: ${siteConfig.contact.phonePravin}</span>
               </a>
             </div>
           </div>
@@ -82,7 +82,7 @@ export function renderInstitutionCard(inst, isWide = false) {
           <ul class="space-y-2.5 text-sm text-[#1D1D1F]">
             ${inst.benefits.map(benefit => `
               <li class="flex items-start gap-2.5">
-                <span class="text-[#0071E3] font-bold shrink-0">&check;</span>
+                <span class="text-[#9A6F1C] font-bold shrink-0">&check;</span>
                 <span class="leading-snug text-[#424245]">${benefit}</span>
               </li>
             `).join('')}

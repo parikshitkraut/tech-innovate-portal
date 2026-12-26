@@ -10,9 +10,9 @@ export function renderCoursesSection(isFullPage = false) {
         
         <div class="text-center max-w-3xl mx-auto mb-12">
           <div class="section-eyebrow mb-3">Training Programs</div>
-          <h2 class="apple-display text-3xl sm:text-5xl font-bold text-[#1D1D1F] tracking-tight">
+          <h2 class="apple-display text-3xl sm:text-5xl font-bold text-[#111214] tracking-tight">
             Five tracks. <br class="sm:hidden" />
-            <span class="apple-blue-gradient">Built for employability.</span>
+            <span class="font-serif-editorial italic font-semibold gold-gradient-text">Built for employability.</span>
           </h2>
           <p class="mt-4 text-base sm:text-lg text-[#6E6E73]">
             Structured curriculums engineered to turn academic knowledge into workplace confidence.
@@ -88,14 +88,14 @@ export function renderProgramCard(program, idx = 0) {
         </p>
 
         <div class="p-4 rounded-2xl bg-white border border-black/[0.05] space-y-2.5 mb-5">
-          <div class="text-xs font-semibold text-[#1D1D1F] flex items-center gap-1.5">
-            ${getIcon('layers', 'w-3.5 h-3.5 text-[#0071E3]')}
+          <div class="text-xs font-semibold text-[#111214] flex items-center gap-1.5">
+            ${getIcon('layers', 'w-3.5 h-3.5 text-[#9A6F1C]')}
             <span>Key Modules (${program.modules.length})</span>
           </div>
           <ul class="space-y-1.5 text-xs text-[#6E6E73]">
             ${program.modules.map(module => `
               <li class="flex items-start gap-2">
-                <span class="text-[#0071E3] font-bold shrink-0">&check;</span>
+                <span class="text-[#9A6F1C] font-bold shrink-0">&check;</span>
                 <span class="leading-snug">${module}</span>
               </li>
             `).join('')}

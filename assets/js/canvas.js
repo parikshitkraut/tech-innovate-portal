@@ -92,7 +92,7 @@ export class NeuralCanvas {
         vx: (Math.random() - 0.5) * 0.7,
         vy: (Math.random() - 0.5) * 0.7,
         radius: Math.random() * 2 + 1.2,
-        baseColor: i % 3 === 0 ? 'rgba(29, 29, 31,' : (i % 3 === 1 ? 'rgba(0, 113, 227,' : 'rgba(134, 134, 139,'),
+        baseColor: i % 3 === 0 ? 'rgba(17, 18, 20,' : (i % 3 === 1 ? 'rgba(154, 111, 28,' : 'rgba(134, 134, 139,'),
         pulseAngle: Math.random() * Math.PI * 2
       });
     }
@@ -187,7 +187,7 @@ export class NeuralCanvas {
         this.ctx.beginPath();
         this.ctx.moveTo(p.x, p.y);
         this.ctx.lineTo(this.mouse.x, this.mouse.y);
-        this.ctx.strokeStyle = `rgba(0, 113, 227, ${mouseAlpha})`;
+        this.ctx.strokeStyle = `rgba(154, 111, 28, ${mouseAlpha})`;
         this.ctx.lineWidth = 0.85;
         this.ctx.stroke();
       }
@@ -211,7 +211,7 @@ export class NeuralCanvas {
         this.ctx.arc(curX, curY, 1.8, 0, Math.PI * 2);
         this.ctx.fillStyle = `${pulse.color} 0.35)`;
         this.ctx.shadowBlur = 3;
-        this.ctx.shadowColor = '#0071E3';
+        this.ctx.shadowColor = '#9A6F1C';
         this.ctx.fill();
         this.ctx.shadowBlur = 0;
       }

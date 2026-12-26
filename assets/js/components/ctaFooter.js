@@ -11,8 +11,8 @@ export function renderCTA() {
         <div class="apple-tile-dark p-8 sm:p-14 lg:p-16 text-center rounded-[2rem] text-white">
           <div class="max-w-3xl mx-auto space-y-5">
             
-            <div class="text-xs font-semibold text-[#A1A1A6] uppercase tracking-wider">
-              Partner With AI Tech
+            <div class="text-xs font-semibold text-[#F3D27A] uppercase tracking-widest">
+              Partner With AI
             </div>
 
             <h2 class="apple-display text-3xl sm:text-5xl lg:text-6xl font-bold text-white tracking-tight">
@@ -26,7 +26,7 @@ export function renderCTA() {
 
             <div class="pt-4 flex flex-wrap items-center justify-center gap-3">
               <button type="button" onclick="window.openEnquiryModal('Invite Us to Your Institution')" 
-                      class="apple-btn-primary text-sm py-3 px-6 whitespace-nowrap">
+                      class="apple-btn-gold text-sm py-3 px-6 whitespace-nowrap">
                 <span>Invite Us</span>
               </button>
               <button type="button" onclick="window.openEnquiryModal('Book a Training Session')" 
@@ -45,7 +45,7 @@ export function renderCTA() {
 
             <div class="pt-4 text-xs text-[#A1A1A6] flex flex-wrap items-center justify-center gap-3">
               <a href="tel:${telPravin}" class="hover:text-white transition-colors">
-                Trainer Pravin: <span class="text-white font-medium">${siteConfig.contact.phonePravin}</span>
+                Pravin Sir: <span class="text-white font-medium">${siteConfig.contact.phonePravin}</span>
               </a>
               <span>&bull;</span>
               <a href="tel:${telSandeep}" class="hover:text-white transition-colors">
@@ -74,10 +74,10 @@ export function renderFooter() {
           
           <div class="lg:col-span-2 space-y-3">
             <a href="#home" data-nav="home" class="flex items-center gap-2.5 no-underline w-fit">
-              <div class="w-8 h-8 rounded-lg bg-[#1D1D1F] flex items-center justify-center">
-                <span class="font-bold text-xs text-white">AI</span>
+              <div class="w-9 h-9 rounded-xl bg-[#111214] border border-amber-500/45 flex items-center justify-center">
+                <span class="font-serif-editorial font-bold text-sm text-[#F3D27A]">AI</span>
               </div>
-              <span class="font-heading font-semibold text-base text-[#1D1D1F]">
+              <span class="font-serif-editorial font-semibold text-lg text-[#111214]">
                 ${siteConfig.companyName}
               </span>
             </a>
@@ -123,10 +123,10 @@ export function renderFooter() {
                 ${siteConfig.contact.address.city}, ${siteConfig.contact.address.state}
               </div>
               <div>
-                Trainer Pravin: <a href="tel:${telPravin}" class="text-[#0066CC] hover:underline">${siteConfig.contact.phonePravin}</a>
+                Pravin Sir: <a href="tel:${telPravin}" class="text-[#8A6010] font-medium hover:underline">${siteConfig.contact.phonePravin}</a>
               </div>
               <div>
-                Dr. Sandeep Kale: <a href="tel:${telSandeep}" class="text-[#0066CC] hover:underline">${siteConfig.contact.phoneSandeep}</a>
+                Dr. Sandeep Kale: <a href="tel:${telSandeep}" class="text-[#8A6010] font-medium hover:underline">${siteConfig.contact.phoneSandeep}</a>
               </div>
             </div>
           </div>

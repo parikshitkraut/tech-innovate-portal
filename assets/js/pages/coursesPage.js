@@ -10,12 +10,12 @@ export function renderCoursesPage() {
         
         <div class="text-center max-w-3xl mx-auto mb-14">
           <div class="section-eyebrow mb-3">Training Programs</div>
-          <h1 class="apple-display text-4xl sm:text-6xl font-bold text-[#1D1D1F] tracking-tight">
+          <h1 class="apple-display text-4xl sm:text-6xl font-bold text-[#111214] tracking-tight">
             Professional programs. <br />
-            <span class="apple-blue-gradient">Built for employability.</span>
+            <span class="font-serif-editorial italic font-semibold gold-gradient-text">Built for employability.</span>
           </h1>
           <p class="mt-5 text-base sm:text-xl text-[#6E6E73] leading-relaxed">
-            Designed to bridge academic education and modern industry expectations. Led by Trainer Pravin with 26 years of industrial experience.
+            Designed to bridge academic education and modern industry expectations. Led by Pravin Sir with 26 years of industrial experience.
           </p>
         </div>
 
@@ -70,7 +70,7 @@ export function renderCoursesPage() {
                       ${getIcon('arrowRight', 'w-3.5 h-3.5')}
                     </button>
                     <a href="tel:${telPravin}" class="apple-btn-secondary text-xs py-2.5 px-4">
-                      <span>Call ${siteConfig.contact.phonePravin}</span>
+                      <span>Call Pravin Sir: ${siteConfig.contact.phonePravin}</span>
                     </a>
                   </div>
                 </div>

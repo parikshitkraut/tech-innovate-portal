@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
   <defs>
     <linearGradient id="bgSandeep" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1E293B" />
-      <stop offset="60%" stop-color="#0F2557" />
-      <stop offset="100%" stop-color="#0A1429" />
+      <stop offset="0%" stop-color="#1E2026" />
+      <stop offset="60%" stop-color="#111214" />
+      <stop offset="100%" stop-color="#090A0C" />
     </linearGradient>
     <linearGradient id="goldRingS" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F3D27A" />
+      <stop offset="0%" stop-color="#F6DC8A" />
       <stop offset="50%" stop-color="#C89B2D" />
-      <stop offset="100%" stop-color="#9A6F1C" />
+      <stop offset="100%" stop-color="#8A6010" />
     </linearGradient>
   </defs>
   <rect width="400" height="400" fill="url(#bgSandeep)" rx="32" />
-  <rect x="14" y="14" width="372" height="372" fill="none" stroke="url(#goldRingS)" stroke-opacity="0.32" stroke-width="1.5" rx="22" />
-  <circle cx="200" cy="148" r="64" fill="#0B1B42" stroke="url(#goldRingS)" stroke-width="3.5" />
-  <path d="M92 340 C 92 238, 308 238, 308 340 Z" fill="#0B1B42" stroke="url(#goldRingS)" stroke-width="3.5" />
-  <text x="200" y="165" font-family="'Space Grotesk', sans-serif" font-size="48" font-weight="700" fill="#F3D27A" text-anchor="middle">SK</text>
-  <text x="200" y="368" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="600" letter-spacing="2" fill="#E5E7EB" text-anchor="middle">DR. SANDEEP KALE</text>
+  <rect x="14" y="14" width="372" height="372" fill="none" stroke="url(#goldRingS)" stroke-opacity="0.38" stroke-width="1.5" rx="22" />
+  <circle cx="200" cy="146" r="64" fill="#17191E" stroke="url(#goldRingS)" stroke-width="3" />
+  <path d="M92 332 C 92 232, 308 232, 308 332 Z" fill="#17191E" stroke="url(#goldRingS)" stroke-width="3" />
+  <text x="200" y="164" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="700" fill="#F3D27A" text-anchor="middle">SK</text>
+  <text x="200" y="366" font-family="system-ui, sans-serif" font-size="14" font-weight="600" letter-spacing="2" fill="#E5E7EB" text-anchor="middle">DR. SANDEEP KALE</text>
 </svg>

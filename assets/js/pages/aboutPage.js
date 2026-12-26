@@ -10,9 +10,9 @@ export function renderAboutPage() {
         
         <div class="text-center max-w-3xl mx-auto mb-14">
           <div class="section-eyebrow mb-3">About ${siteConfig.companyName}</div>
-          <h1 class="apple-display text-4xl sm:text-6xl font-bold text-[#1D1D1F] tracking-tight">
+          <h1 class="apple-display text-4xl sm:text-6xl font-bold text-[#111214] tracking-tight">
             Bridging education <br />
-            <span class="apple-blue-gradient">and industry.</span>
+            <span class="font-serif-editorial italic font-semibold gold-gradient-text">and industry.</span>
           </h1>
           <p class="mt-5 text-base sm:text-xl text-[#6E6E73] leading-relaxed">
             ${siteConfig.subtitle}
@@ -46,7 +46,7 @@ export function renderAboutPage() {
                 26 years of proven industrial grounding.
               </h2>
               <p class="text-sm text-[#D2D2D7] leading-relaxed">
-                Led by Trainer Pravin with multidisciplinary degrees spanning Business Administration, Marketing, Biotech &amp; Biochemistry, Industrial Relations, and Electrical Service.
+                Led by Pravin Sir with multidisciplinary degrees spanning Business Administration, Marketing, Biotech &amp; Biochemistry, Industrial Relations, and Electrical Service.
               </p>
             </div>
           </div>

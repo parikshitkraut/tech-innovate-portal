@@ -79,7 +79,7 @@ class App {
     const pageTitles = {
       home: `${siteConfig.companyName} | Professional Training, Corporate Development & Industry Readiness`,
       about: `About Us | Bridging Academic Education & Industry - ${siteConfig.companyName}`,
-      trainer: `About Trainer Pravin | 26 Years Industrial Experience - ${siteConfig.companyName}`,
+      trainer: `About Pravin Sir | 26 Years Industrial Experience - ${siteConfig.companyName}`,
       programs: `Training Programs Offered | Soft Skills, Sales, Marketing, Placements - ${siteConfig.companyName}`,
       institutions: `Institutions We Serve | Engineering, MBA, Pharmacy, Biotech - ${siteConfig.companyName}`,
       readiness: `Industry Readiness Training | ${siteConfig.companyName}`,

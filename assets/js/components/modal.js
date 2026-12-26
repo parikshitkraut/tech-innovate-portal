@@ -130,8 +130,8 @@ export function renderEnquiryModal() {
           </div>
 
           <div class="text-[11px] text-[#6E6E73] text-center">
-            Trainer Pravin (<a href="tel:${telPravin}" class="text-[#0066CC] hover:underline">${siteConfig.contact.phonePravin}</a>) &bull;
-            Dr. Sandeep Kale (<a href="tel:${telSandeep}" class="text-[#0066CC] hover:underline">${siteConfig.contact.phoneSandeep}</a>)
+            Pravin Sir (<a href="tel:${telPravin}" class="text-[#8A6010] font-medium hover:underline">${siteConfig.contact.phonePravin}</a>) &bull;
+            Dr. Sandeep Kale (<a href="tel:${telSandeep}" class="text-[#8A6010] font-medium hover:underline">${siteConfig.contact.phoneSandeep}</a>)
           </div>
 
         </form>
@@ -144,7 +144,7 @@ export function renderEnquiryModal() {
             Enquiry Ready to Send
           </h4>
           <p class="text-sm text-[#6E6E73] max-w-sm mx-auto leading-relaxed">
-            Click below to send your details directly to Trainer Pravin on WhatsApp for the fastest response.
+            Click below to send your details directly to Pravin Sir on WhatsApp for the fastest response.
           </p>
           <div class="pt-3 flex flex-col sm:flex-row items-center justify-center gap-3">
             <a id="modalWhatsAppBtn" href="#" target="_blank" rel="noopener noreferrer" class="apple-btn-primary text-xs py-2.5 px-6">

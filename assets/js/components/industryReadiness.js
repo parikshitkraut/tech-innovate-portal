@@ -34,7 +34,7 @@ export function renderIndustryReadinessSection() {
     },
     {
       title: "Practical Knowledge",
-      desc: "Grounded in Trainer Pravin’s 26 years of operational and commercial leadership.",
+      desc: "Grounded in Pravin Sir’s 26 years of operational and commercial leadership.",
       badge: "26 Yrs Depth"
     }
   ];
@@ -45,9 +45,9 @@ export function renderIndustryReadinessSection() {
         
         <div class="text-center max-w-3xl mx-auto mb-14">
           <div class="section-eyebrow mb-3">Industry Readiness</div>
-          <h2 class="apple-display text-3xl sm:text-5xl font-bold text-[#1D1D1F] tracking-tight">
+          <h2 class="apple-display text-3xl sm:text-5xl font-bold text-[#111214] tracking-tight">
             From student mindset <br class="hidden sm:inline" />
-            to <span class="apple-blue-gradient">seasoned professional.</span>
+            to <span class="font-serif-editorial italic font-semibold gold-gradient-text">seasoned professional.</span>
           </h2>
           <p class="mt-4 text-base sm:text-lg text-[#6E6E73]">
             Seven core competencies that prepare graduates for the daily reality of modern corporate workplaces.
@@ -89,7 +89,7 @@ export function renderIndustryReadinessSection() {
             </div>
             <div class="pt-5">
               <button type="button" onclick="window.openEnquiryModal('Industry Readiness Bootcamp')" 
-                      class="apple-btn-primary text-xs py-2.5 px-4 w-full justify-center whitespace-nowrap">
+                      class="apple-btn-gold text-xs py-2.5 px-4 w-full justify-center whitespace-nowrap">
                 <span>Schedule a Drive</span>
                 ${getIcon('arrowRight', 'w-3.5 h-3.5')}
               </button>
